@@ -6,6 +6,9 @@ export type PracticeArea = {
   content: string;
   icon: string;
   order: number;
+  // Ảnh minh hoạ (đường dẫn trong /public) — không bắt buộc, chỉ hiển thị ở
+  // đầu trang chi tiết dịch vụ khi có dữ liệu.
+  image?: string;
 };
 
 export type TeamHighlight = {
