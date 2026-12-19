@@ -173,6 +173,32 @@ export const teamMembers: TeamMember[] = [
 
 export const articles: Article[] = [
   {
+    id: "18",
+    slug: "nghi-dinh-393-2026-lao-dong-nuoc-ngoai",
+    title:
+      "Nghị định 393/2026/NĐ-CP về lao động nước ngoài: Những thay đổi doanh nghiệp cần lưu ý",
+    excerpt:
+      "Từ ngày 05/12/2026, Nghị định 393/2026/NĐ-CP thay thế Nghị định 219/2025/NĐ-CP, điều chỉnh nhiều quy định về giấy phép lao động cho người nước ngoài làm việc tại Việt Nam.",
+    content:
+      "Ngày 20/10/2026, Chính phủ ban hành Nghị định 393/2026/NĐ-CP quy định về người lao động nước ngoài làm việc tại Việt Nam, có hiệu lực thi hành từ ngày 05/12/2026 và thay thế Nghị định 219/2025/NĐ-CP. Nghị định gồm 05 chương, 37 điều và 04 phụ lục, quy định điều kiện, hồ sơ, trình tự, thủ tục cấp, cấp lại, gia hạn, thu hồi giấy phép lao động và giấy xác nhận không thuộc diện cấp giấy phép lao động.\n\n## Nội dung mới đáng chú ý\n\nMở rộng các trường hợp miễn giấy phép lao động: Điều 8 của Nghị định liệt kê 18 trường hợp người lao động nước ngoài không thuộc diện cấp giấy phép lao động, tăng so với 15 trường hợp trước đây theo Nghị định 219/2025/NĐ-CP.\n\nĐiều chỉnh tiêu chí xác định chuyên gia: khoản 3 Điều 4 mở rộng tiêu chí xác định chuyên gia; lao động kỹ thuật không còn được xếp vào diện này. Giấy phép lao động đã cấp cho lao động kỹ thuật theo hình thức di chuyển trong nội bộ doanh nghiệp vẫn tiếp tục được sử dụng cho đến khi hết thời hạn.\n\nĐơn giản hóa hồ sơ gia hạn: giấy khám sức khỏe không còn là thành phần bắt buộc trong hồ sơ gia hạn giấy phép lao động hoặc gia hạn giấy xác nhận không thuộc diện cấp giấy phép lao động. Nghị định cũng bãi bỏ yêu cầu phải có điều ước quốc tế hoặc thỏa thuận công nhận lẫn nhau đối với giấy khám sức khỏe được cấp ở nước ngoài.\n\nSiết quy định cho thuê lại lao động: người sử dụng lao động phải tuyển dụng người lao động nước ngoài nhằm đáp ứng nhu cầu sử dụng trực tiếp của mình và không được cho thuê lại người lao động nước ngoài.\n\n## Đối tượng & phạm vi áp dụng\n\nNghị định tác động trực tiếp đến các doanh nghiệp, tổ chức có sử dụng lao động là người nước ngoài, nhà đầu tư nước ngoài, cũng như chính người lao động nước ngoài đang hoặc dự kiến làm việc tại Việt Nam. Doanh nghiệp cần rà soát lại quy trình tuyển dụng, hồ sơ xin cấp và gia hạn giấy phép lao động để phù hợp với quy định mới có hiệu lực từ ngày 05/12/2026.\n\n## Khuyến nghị từ NTVLaw\n\nDoanh nghiệp nên chủ động đối chiếu toàn văn Nghị định 393/2026/NĐ-CP với thực tế sử dụng lao động nước ngoài của mình, đặc biệt là việc phân loại chuyên gia, lao động kỹ thuật và các trường hợp được miễn giấy phép. Để được tư vấn cụ thể về hồ sơ, thủ tục và rủi ro pháp lý khi sử dụng lao động nước ngoài, Quý khách hàng vui lòng liên hệ NTVLaw qua hotline 0938 676 864.",
+    category: "lao-dong",
+    author: "LS. Nguyễn Thế Vũ",
+    published_at: "2026-12-19",
+  },
+  {
+    id: "19",
+    slug: "luat-dat-dai-sua-doi-2026-diem-moi",
+    title:
+      "Luật Đất đai (sửa đổi) 2026: Những điểm mới về cấp Giấy chứng nhận từ 01/7/2027",
+    excerpt:
+      "Luật Đất đai (sửa đổi) đã được Quốc hội khóa XVI thông qua, có hiệu lực từ 01/7/2027 với nhiều thay đổi quan trọng về sổ đỏ điện tử và điều kiện cấp Giấy chứng nhận.",
+    content:
+      "Luật Đất đai (sửa đổi) đã được Quốc hội khóa XVI thông qua, thay thế Luật Đất đai năm 2024. Theo thông tin từ cơ quan soạn thảo, Luật gồm 13 chương, 112 điều và có hiệu lực thi hành từ ngày 01/7/2027. Đây là văn bản có tác động sâu rộng tới quyền của người sử dụng đất, doanh nghiệp bất động sản và công tác quản lý đất đai.\n\n## Nội dung mới đáng chú ý\n\nCông nhận giá trị pháp lý của sổ đỏ điện tử: từ ngày 01/7/2027, Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất được cấp dưới hai hình thức là bản điện tử và bản giấy, theo mẫu thống nhất trên phạm vi cả nước. Sổ đỏ điện tử có giá trị pháp lý như bản giấy.\n\nMở rộng trường hợp được xem xét cấp Giấy chứng nhận: hộ gia đình, cá nhân đang sử dụng đất không có giấy tờ nhưng đã sử dụng ổn định trước ngày 01/7/2014 có thể được xem xét cấp Giấy chứng nhận nếu đáp ứng các điều kiện luật định và không thuộc trường hợp bị loại trừ.\n\nGhi nợ tiền sử dụng đất: cá nhân, hộ gia đình khi được cấp Giấy chứng nhận lần đầu được ghi nợ tiền sử dụng đất nếu có nhu cầu.\n\nVề bảng giá đất: bảng giá đất và hệ số điều chỉnh giá đất theo quy định mới dự kiến được ban hành để áp dụng từ ngày 01/01/2028.\n\n## Đối tượng & phạm vi áp dụng\n\nNhững thay đổi này liên quan trực tiếp tới người dân có nhu cầu cấp, cấp đổi Giấy chứng nhận; hộ gia đình, cá nhân đang sử dụng đất chưa có giấy tờ; cũng như doanh nghiệp hoạt động trong lĩnh vực bất động sản, đầu tư dự án có sử dụng đất. Các chủ thể cần theo dõi lộ trình có hiệu lực và các văn bản hướng dẫn đi kèm.\n\n## Khuyến nghị từ NTVLaw\n\nNgười sử dụng đất và doanh nghiệp nên rà soát hiện trạng pháp lý của thửa đất, hồ sơ, giấy tờ để chuẩn bị cho giai đoạn áp dụng quy định mới từ ngày 01/7/2027. Do nhiều nội dung sẽ được cụ thể hóa bằng nghị định, thông tư hướng dẫn, việc cập nhật kịp thời là cần thiết để bảo vệ quyền lợi. Để được tư vấn về cấp Giấy chứng nhận, tranh chấp đất đai hoặc thủ tục dự án, Quý khách hàng vui lòng liên hệ NTVLaw qua hotline 0938 676 864.",
+    category: "dat-dai",
+    author: "LS. Nguyễn Thế Vũ",
+    published_at: "2026-12-19",
+  },
+  {
     id: "1",
     slug: "diem-moi-luat-doanh-nghiep",
     title: "Những điểm cần lưu ý khi thành lập doanh nghiệp năm 2026",
