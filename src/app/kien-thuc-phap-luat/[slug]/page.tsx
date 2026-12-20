@@ -37,9 +37,16 @@ export default async function ArticleDetailPage({
   const [article, allArticles] = await Promise.all([getArticle(slug), getArticles()]);
   if (!article) notFound();
 
-  const related = allArticles
-    .filter((a) => a.slug !== article.slug && a.category === article.category)
-    .slice(0, 3);
+  // Ưu tiên bài CÙNG CHUYÊN MỤC; nếu chuyên mục có ít bài thì bổ sung thêm
+  // các bài mới nhất ở chuyên mục khác để mục này luôn gợi ý đủ bài cho độc giả.
+  const sameCategory = allArticles.filter(
+    (a) => a.slug !== article.slug && a.category === article.category,
+  );
+  const otherArticles = allArticles.filter(
+    (a) => a.slug !== article.slug && a.category !== article.category,
+  );
+  const related = [...sameCategory, ...otherArticles].slice(0, 3);
+  const hasSameCategory = sameCategory.length > 0;
 
   return (
     <>
@@ -104,7 +111,9 @@ export default async function ArticleDetailPage({
 
           {related.length > 0 ? (
             <div className="mx-auto mt-16 max-w-5xl border-t border-ink/10 pt-12">
-              <h2 className="text-xl font-bold text-ink">Bài viết liên quan</h2>
+              <h2 className="text-xl font-bold text-ink">
+                {hasSameCategory ? "Bài viết cùng chuyên mục" : "Bài viết liên quan"}
+              </h2>
               <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
                 {related.map((a, index) => (
                   <ArticleCard key={a.slug} article={a} index={index} />
