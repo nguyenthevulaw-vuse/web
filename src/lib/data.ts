@@ -242,11 +242,64 @@ export const articles: Article[] = [
     title: "Những điểm cần lưu ý khi thành lập doanh nghiệp năm 2026",
     excerpt:
       "Tổng hợp các quy định mới nhất về trình tự, thủ tục thành lập doanh nghiệp mà nhà đầu tư cần nắm rõ.",
-    content:
-      "Bài viết tổng hợp các quy định hiện hành về trình tự, thủ tục thành lập doanh nghiệp, hồ sơ đăng ký kinh doanh, các loại hình doanh nghiệp phổ biến và những lưu ý quan trọng giúp nhà đầu tư tránh sai sót trong quá trình khởi nghiệp.",
+    content: `Thành lập doanh nghiệp là bước khởi đầu quan trọng, đặt nền móng pháp lý cho toàn bộ hoạt động kinh doanh về sau. Từ ngày 01/7/2025, Luật Doanh nghiệp được sửa đổi, bổ sung và nghị định hướng dẫn mới có hiệu lực đã thay đổi nhiều quy định về hồ sơ, thủ tục và nghĩa vụ của doanh nghiệp. Bài viết tổng hợp những nội dung nhà đầu tư cần nắm rõ để khởi nghiệp đúng luật, tránh sai sót ngay từ đầu.
+
+## Các loại hình doanh nghiệp phổ biến
+
+Nhà đầu tư cần cân nhắc kỹ loại hình phù hợp với quy mô, số lượng thành viên và mức độ chịu trách nhiệm:
+
+- Công ty TNHH một thành viên: do một cá nhân hoặc một tổ chức làm chủ sở hữu, chịu trách nhiệm hữu hạn trong phạm vi vốn điều lệ, không được phát hành cổ phần.
+- Công ty TNHH hai thành viên trở lên: có từ 2 đến 50 thành viên, chịu trách nhiệm theo phần vốn góp, không được phát hành cổ phần.
+- Công ty cổ phần: tối thiểu 3 cổ đông và không giới hạn số lượng tối đa, vốn chia thành cổ phần, được phát hành cổ phần, trái phiếu và có thể niêm yết.
+- Doanh nghiệp tư nhân: do một cá nhân làm chủ, chịu trách nhiệm vô hạn bằng toàn bộ tài sản của mình, không có tư cách pháp nhân.
+- Công ty hợp danh: có ít nhất 2 thành viên hợp danh chịu trách nhiệm vô hạn, có thể có thêm thành viên góp vốn chịu trách nhiệm hữu hạn.
+
+## Hồ sơ đăng ký thành lập
+
+Tùy loại hình, hồ sơ cơ bản bao gồm:
+
+- Giấy đề nghị đăng ký doanh nghiệp theo mẫu;
+- Điều lệ công ty (trừ doanh nghiệp tư nhân);
+- Danh sách thành viên (đối với công ty TNHH hai thành viên trở lên) hoặc danh sách cổ đông sáng lập và cổ đông là nhà đầu tư nước ngoài (đối với công ty cổ phần);
+- Bản sao giấy tờ pháp lý của cá nhân (căn cước công dân, hộ chiếu) và của tổ chức góp vốn;
+- Danh sách chủ sở hữu hưởng lợi của doanh nghiệp (nội dung mới áp dụng từ ngày 01/7/2025, trừ một số trường hợp được miễn);
+- Giấy chứng nhận đăng ký đầu tư và các giấy tờ liên quan nếu có vốn đầu tư nước ngoài.
+
+## Trình tự, thủ tục và thời gian giải quyết
+
+Hồ sơ được nộp trực tuyến qua Cổng thông tin quốc gia về đăng ký doanh nghiệp. Từ ngày 01/7/2025, việc đăng nhập, xác thực khi đăng ký qua mạng được thực hiện bằng tài khoản định danh điện tử. Cơ quan tiếp nhận hồ sơ là Phòng Đăng ký kinh doanh cấp tỉnh (sau khi hợp nhất bộ máy, thuộc cơ quan tài chính cấp tỉnh).
+
+Trong thời hạn 03 ngày làm việc kể từ ngày nhận hồ sơ hợp lệ, cơ quan đăng ký kinh doanh cấp Giấy chứng nhận đăng ký doanh nghiệp; trường hợp từ chối phải thông báo bằng văn bản và nêu rõ lý do. Hồ sơ nộp qua mạng điện tử được miễn lệ phí đăng ký doanh nghiệp.
+
+## Những việc cần làm sau khi thành lập
+
+- Công bố nội dung đăng ký doanh nghiệp trên Cổng thông tin quốc gia trong thời hạn 30 ngày;
+- Khắc con dấu: doanh nghiệp tự quyết định loại, số lượng, hình thức và nội dung dấu, không còn phải thông báo mẫu dấu với cơ quan đăng ký kinh doanh;
+- Góp đủ vốn điều lệ đã cam kết trong thời hạn 90 ngày kể từ ngày được cấp Giấy chứng nhận đăng ký doanh nghiệp; nếu không góp đủ phải đăng ký điều chỉnh vốn điều lệ;
+- Mua chữ ký số, đăng ký sử dụng hóa đơn điện tử với cơ quan thuế, kê khai thuế ban đầu và treo biển hiệu tại trụ sở;
+- Mở tài khoản ngân hàng của doanh nghiệp.
+
+Một điểm mới quan trọng: từ ngày 01/01/2026, doanh nghiệp không còn phải nộp lệ phí môn bài theo Nghị quyết số 198/2025/QH15 của Quốc hội về một số cơ chế, chính sách đặc biệt phát triển kinh tế tư nhân.
+
+## Những sai sót thường gặp cần tránh
+
+- Đặt tên doanh nghiệp trùng hoặc gây nhầm lẫn với doanh nghiệp đã đăng ký trên phạm vi toàn quốc;
+- Kinh doanh ngành, nghề có điều kiện mà chưa đáp ứng điều kiện (vốn pháp định, chứng chỉ hành nghề, giấy phép con);
+- Đặt trụ sở tại căn hộ chung cư, nhà tập thể dùng để ở (không được phép làm trụ sở kinh doanh);
+- Kê khai vốn điều lệ không trung thực; kê khai khống vốn điều lệ là hành vi bị nghiêm cấm;
+- Bỏ sót nghĩa vụ kê khai thông tin chủ sở hữu hưởng lợi của doanh nghiệp theo quy định mới.
+
+## Căn cứ pháp lý
+
+Luật Doanh nghiệp năm 2020 (Luật số 59/2020/QH14), được sửa đổi, bổ sung bởi Luật số 03/2022/QH15 và Luật số 76/2025/QH15 (có hiệu lực từ ngày 01/7/2025); Nghị định số 168/2025/NĐ-CP về đăng ký doanh nghiệp (có hiệu lực từ ngày 01/7/2025) cùng các thông tư hướng dẫn; Nghị quyết số 198/2025/QH15 của Quốc hội (về việc chấm dứt thu, nộp lệ phí môn bài từ ngày 01/01/2026).
+
+## Khuyến nghị từ NTVLaw
+
+Việc lựa chọn đúng loại hình, chuẩn bị hồ sơ đầy đủ và tuân thủ các nghĩa vụ sau thành lập giúp doanh nghiệp vận hành ổn định, hạn chế rủi ro bị xử phạt. NTVLaw hỗ trợ trọn gói từ tư vấn loại hình, soạn thảo hồ sơ, đại diện nộp và nhận kết quả đến hướng dẫn tuân thủ sau thành lập. Quý khách hàng cần tư vấn vui lòng liên hệ hotline 0938 676 864.`,
     category: "doanh-nghiep",
     author: "LS. Nguyễn Thế Vũ",
     published_at: "2026-08-20",
+    image: "/kien-thuc/diem-moi-luat-doanh-nghiep.jpg",
   },
   {
     id: "2",
@@ -254,8 +307,43 @@ export const articles: Article[] = [
     title: "5 điều khoản không thể thiếu trong hợp đồng lao động",
     excerpt:
       "Hợp đồng lao động cần đảm bảo những nội dung nào để bảo vệ quyền lợi của cả người lao động và doanh nghiệp?",
-    content:
-      "Bài viết phân tích các điều khoản bắt buộc trong hợp đồng lao động theo quy định pháp luật hiện hành, giúp doanh nghiệp và người lao động hiểu rõ quyền, nghĩa vụ của mình khi giao kết hợp đồng.",
+    content: `Hợp đồng lao động là cơ sở pháp lý quan trọng nhất ràng buộc quyền và nghĩa vụ giữa người lao động và người sử dụng lao động. Một hợp đồng thiếu nội dung bắt buộc, ký sai loại hoặc giao kết không đúng hình thức có thể khiến doanh nghiệp bị xử phạt và mất lợi thế khi xảy ra tranh chấp. Bài viết điểm lại những điều khoản không thể thiếu và các quy định mà cả hai bên cần nắm rõ khi giao kết hợp đồng lao động.
+
+## Năm nhóm điều khoản không thể thiếu
+
+Theo Điều 21 Bộ luật Lao động năm 2019, hợp đồng lao động phải có đầy đủ các nội dung chủ yếu. Trong đó, năm nhóm điều khoản sau là quan trọng nhất và thường phát sinh tranh chấp nếu thỏa thuận không rõ ràng:
+
+- Công việc và địa điểm làm việc: mô tả rõ công việc phải làm và nơi làm việc, tránh ghi chung chung dẫn đến tranh chấp khi điều chuyển.
+- Thời hạn của hợp đồng: xác định rõ loại hợp đồng và thời điểm bắt đầu, kết thúc.
+- Mức lương, hình thức trả lương, thời hạn trả lương, phụ cấp lương và các khoản bổ sung khác.
+- Thời giờ làm việc, thời giờ nghỉ ngơi.
+- Bảo hiểm xã hội, bảo hiểm y tế và bảo hiểm thất nghiệp.
+
+Ngoài năm nhóm trên, hợp đồng còn phải thể hiện thông tin các bên, chế độ nâng bậc, nâng lương, trang bị bảo hộ lao động và chế độ đào tạo, bồi dưỡng nâng cao trình độ, kỹ năng nghề.
+
+## Các loại hợp đồng và quy tắc ký lại
+
+Bộ luật Lao động năm 2019 chỉ quy định hai loại hợp đồng (Điều 20): hợp đồng không xác định thời hạn và hợp đồng xác định thời hạn (tối đa 36 tháng). Khi hợp đồng xác định thời hạn hết hạn mà người lao động vẫn tiếp tục làm việc, trong thời hạn 30 ngày hai bên phải ký hợp đồng mới; quá thời hạn này mà không ký thì hợp đồng đương nhiên trở thành hợp đồng không xác định thời hạn. Hợp đồng xác định thời hạn chỉ được ký thêm tối đa 01 lần, sau đó nếu người lao động tiếp tục làm việc thì phải ký hợp đồng không xác định thời hạn (trừ một số trường hợp đặc biệt luật định).
+
+## Hình thức giao kết
+
+Hợp đồng lao động được giao kết bằng văn bản, lập thành hai bản. Hợp đồng giao kết qua phương tiện điện tử dưới hình thức thông điệp dữ liệu có giá trị như hợp đồng bằng văn bản. Chỉ được giao kết bằng lời nói đối với hợp đồng có thời hạn dưới 01 tháng, trừ một số trường hợp bắt buộc phải bằng văn bản (lao động chưa đủ 15 tuổi, lao động giúp việc gia đình, nhóm lao động ủy quyền giao kết).
+
+## Quy định về thử việc
+
+Hai bên có thể thỏa thuận thử việc, chỉ được thử việc 01 lần cho một công việc, với thời gian tối đa tùy vị trí (không quá 180 ngày với người quản lý doanh nghiệp; 60 ngày với trình độ từ cao đẳng trở lên; 30 ngày với trình độ trung cấp; 06 ngày làm việc với công việc khác). Tiền lương thử việc do hai bên thỏa thuận nhưng ít nhất bằng 85% mức lương của công việc đó. Không áp dụng thử việc đối với hợp đồng có thời hạn dưới 01 tháng.
+
+## Những thỏa thuận cần tránh
+
+Khi giao kết, thực hiện hợp đồng, người sử dụng lao động không được (Điều 17): giữ bản chính giấy tờ tùy thân, văn bằng, chứng chỉ của người lao động; buộc người lao động đặt cọc tiền hoặc tài sản; buộc người lao động thực hiện hợp đồng để trả nợ. Vi phạm các quy định về giao kết hợp đồng có thể bị xử phạt vi phạm hành chính, với mức phạt đối với doanh nghiệp gấp đôi mức áp dụng cho cá nhân.
+
+## Căn cứ pháp lý
+
+Bộ luật Lao động năm 2019 (Luật số 45/2019/QH14, có hiệu lực từ ngày 01/01/2021); Nghị định số 145/2020/NĐ-CP và Thông tư số 10/2020/TT-BLĐTBXH hướng dẫn thi hành; Nghị định số 283/2026/NĐ-CP về xử phạt vi phạm hành chính trong lĩnh vực lao động (có hiệu lực từ ngày 10/9/2026, thay thế Nghị định số 12/2022/NĐ-CP).
+
+## Khuyến nghị từ NTVLaw
+
+Một hợp đồng lao động chặt chẽ, đúng loại và đủ nội dung giúp doanh nghiệp quản trị nhân sự an toàn và bảo vệ quyền lợi của người lao động. NTVLaw hỗ trợ xây dựng, rà soát hệ thống hợp đồng lao động, nội quy, quy chế và tư vấn xử lý tranh chấp lao động. Quý khách hàng cần tư vấn vui lòng liên hệ hotline 0938 676 864.`,
     category: "lao-dong",
     author: "LS. Nguyễn Thế Vũ",
     published_at: "2026-08-12",
@@ -266,44 +354,205 @@ export const articles: Article[] = [
     slug: "thu-tuc-ly-hon-thuan-tinh",
     title: "Hướng dẫn thủ tục ly hôn thuận tình mới nhất",
     excerpt: "Quy trình, hồ sơ và thời gian giải quyết ly hôn thuận tình tại Tòa án.",
-    content:
-      "Bài viết hướng dẫn chi tiết hồ sơ, trình tự nộp đơn và thời gian giải quyết yêu cầu công nhận thuận tình ly hôn tại Tòa án nhân dân có thẩm quyền.",
+    content: `Ly hôn thuận tình là trường hợp cả hai vợ chồng cùng tự nguyện chấm dứt hôn nhân và đã thỏa thuận được về con cái, tài sản. So với ly hôn đơn phương, thủ tục thuận tình thường nhanh gọn hơn vì được giải quyết theo thủ tục việc dân sự. Từ ngày 01/7/2025, cùng với việc tổ chức lại hệ thống Tòa án, nơi nộp đơn ly hôn cũng thay đổi. Bài viết hướng dẫn điều kiện, hồ sơ, trình tự và những lưu ý mới nhất.
+
+## Điều kiện công nhận thuận tình ly hôn
+
+Theo Điều 55 Luật Hôn nhân và gia đình năm 2014, Tòa án công nhận thuận tình ly hôn khi có đủ các điều kiện:
+
+- Hai bên thật sự tự nguyện ly hôn;
+- Đã thỏa thuận được về việc chia tài sản (hoặc không yêu cầu Tòa án chia tài sản);
+- Đã thỏa thuận được về việc trông nom, nuôi dưỡng, chăm sóc, giáo dục con trên cơ sở bảo đảm quyền lợi chính đáng của vợ và con.
+
+Nếu hai bên không thỏa thuận được, hoặc có thỏa thuận nhưng không bảo đảm quyền lợi chính đáng của vợ và con, Tòa án sẽ giải quyết theo thủ tục của một vụ án ly hôn.
+
+## Nộp đơn ở Tòa án nào?
+
+Từ ngày 01/7/2025, không còn Tòa án nhân dân cấp huyện; yêu cầu công nhận thuận tình ly hôn thuộc thẩm quyền giải quyết sơ thẩm của Tòa án nhân dân khu vực. Đối với thuận tình ly hôn, hai vợ chồng được thỏa thuận lựa chọn nộp đơn tại Tòa án nhân dân khu vực nơi cư trú hoặc nơi làm việc của một trong hai người. Trường hợp vụ việc có yếu tố nước ngoài, thẩm quyền được xác định theo quy định riêng của Bộ luật Tố tụng dân sự; vì vậy, các bên nên tham khảo ý kiến luật sư để xác định đúng Tòa án có thẩm quyền.
+
+## Hồ sơ cần chuẩn bị
+
+- Đơn yêu cầu công nhận thuận tình ly hôn (có chữ ký của cả hai vợ chồng);
+- Giấy chứng nhận đăng ký kết hôn (bản chính);
+- Bản sao căn cước công dân/hộ chiếu của vợ và chồng;
+- Bản sao giấy khai sinh của con chung (nếu có con);
+- Giấy tờ về tài sản nếu có yêu cầu công nhận thỏa thuận chia tài sản chung.
+
+## Trình tự, thủ tục giải quyết
+
+Yêu cầu công nhận thuận tình ly hôn được giải quyết theo thủ tục việc dân sự:
+
+- Nộp đơn và tài liệu kèm theo tại Tòa án nhân dân khu vực có thẩm quyền;
+- Tòa án xem xét, thông báo nộp tạm ứng lệ phí và thụ lý việc dân sự;
+- Tòa án tiến hành hòa giải (thủ tục bắt buộc) nhằm giúp hai bên đoàn tụ;
+- Nếu hòa giải đoàn tụ không thành mà hai bên vẫn tự nguyện ly hôn, đồng thời thỏa thuận về con và tài sản là hợp pháp, bảo đảm quyền lợi của vợ và con, Thẩm phán ra quyết định công nhận thuận tình ly hôn và sự thỏa thuận của các đương sự.
+
+Quyết định công nhận thuận tình ly hôn có hiệu lực pháp luật ngay và không bị kháng cáo, kháng nghị theo thủ tục phúc thẩm.
+
+## Thời gian và lệ phí
+
+Trên thực tế, thủ tục thuận tình ly hôn thường được giải quyết trong khoảng 2–3 tháng kể từ ngày thụ lý, tùy từng trường hợp. Lệ phí sơ thẩm giải quyết việc dân sự về hôn nhân và gia đình là 300.000 đồng theo Nghị quyết số 326/2016/UBTVQH14; nếu có yêu cầu chia tài sản có tranh chấp về giá trị thì phần tài sản được tính án phí theo giá trị tài sản.
+
+## Căn cứ pháp lý
+
+Luật Hôn nhân và gia đình năm 2014 (Luật số 52/2014/QH13, Điều 55); Bộ luật Tố tụng dân sự năm 2015 (Luật số 92/2015/QH13) được sửa đổi, bổ sung bởi Luật số 85/2025/QH15 (có hiệu lực từ ngày 01/7/2025); Nghị quyết số 326/2016/UBTVQH14 về án phí, lệ phí Tòa án.
+
+## Khuyến nghị từ NTVLaw
+
+Dù là thuận tình, việc thỏa thuận về quyền nuôi con, cấp dưỡng và phân chia tài sản vẫn cần được soạn thảo chặt chẽ để tránh tranh chấp về sau. NTVLaw tư vấn kín đáo, hỗ trợ soạn đơn, chuẩn bị hồ sơ và hướng dẫn thủ tục ly hôn thuận tình cũng như đơn phương. Quý khách hàng cần tư vấn vui lòng liên hệ hotline 0938 676 864.`,
     category: "hon-nhan-gia-dinh",
     author: "LS. Nguyễn Thế Vũ",
     published_at: "2026-07-28",
+    image: "/kien-thuc/thu-tuc-ly-hon-thuan-tinh.jpg",
   },
   {
     id: "4",
     slug: "quy-dinh-cap-giay-chung-nhan-quyen-su-dung-dat",
     title: "Điều kiện và hồ sơ cấp Giấy chứng nhận quyền sử dụng đất",
     excerpt: "Những điều kiện cần đáp ứng và hồ sơ cần chuẩn bị khi làm sổ đỏ, sổ hồng.",
-    content:
-      "Bài viết cung cấp thông tin về điều kiện, thành phần hồ sơ và trình tự thủ tục xin cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất.",
+    content: `Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất (thường gọi là "sổ đỏ", "sổ hồng") là chứng thư pháp lý xác nhận quyền hợp pháp của người sử dụng đất. Luật Đất đai năm 2024 và các nghị định hướng dẫn, cùng việc chuyển sang mô hình chính quyền địa phương hai cấp từ ngày 01/7/2025, đã thay đổi đáng kể về điều kiện, thẩm quyền và thủ tục cấp Giấy chứng nhận lần đầu. Bài viết tổng hợp những nội dung hộ gia đình, cá nhân cần nắm rõ.
+
+## Điều kiện được cấp Giấy chứng nhận lần đầu
+
+Trường hợp có giấy tờ về quyền sử dụng đất (Điều 137 Luật Đất đai 2024): hộ gia đình, cá nhân đang sử dụng đất ổn định và có một trong các loại giấy tờ về quyền sử dụng đất theo quy định thì được cấp Giấy chứng nhận và không phải nộp tiền sử dụng đất (hoặc nộp theo quy định tùy từng trường hợp).
+
+Trường hợp không có giấy tờ nhưng sử dụng đất ổn định (Điều 138): hộ gia đình, cá nhân sử dụng đất trước ngày 01/7/2014, không vi phạm pháp luật về đất đai, không có tranh chấp, phù hợp quy hoạch và được Ủy ban nhân dân cấp xã xác nhận thì được xem xét cấp Giấy chứng nhận. Hạn mức công nhận đất ở và nghĩa vụ tài chính được xác định theo từng mốc thời gian sử dụng đất (trước ngày 18/12/1980; từ 18/12/1980 đến trước 15/10/1993; từ 15/10/1993 đến trước 01/7/2014).
+
+## Hồ sơ đề nghị cấp Giấy chứng nhận
+
+- Đơn đăng ký, cấp Giấy chứng nhận theo mẫu quy định;
+- Giấy tờ về quyền sử dụng đất (nếu thuộc trường hợp có giấy tờ) hoặc giấy tờ chứng minh việc sử dụng đất ổn định;
+- Chứng từ thực hiện nghĩa vụ tài chính hoặc giấy tờ chứng minh được miễn, giảm (nếu có);
+- Giấy tờ liên quan khác tùy từng trường hợp (thừa kế, tặng cho, nhận chuyển quyền...).
+
+## Trình tự, thủ tục và nơi nộp
+
+Hồ sơ được nộp tại Bộ phận Một cửa hoặc Văn phòng đăng ký đất đai (chi nhánh), hoặc qua cổng dịch vụ công. Ủy ban nhân dân cấp xã xác nhận hiện trạng sử dụng đất, tình trạng tranh chấp và sự phù hợp quy hoạch; Văn phòng đăng ký đất đai kiểm tra, xác nhận đủ điều kiện và xác định nghĩa vụ tài chính; người sử dụng đất nhận Giấy chứng nhận sau khi hoàn thành nghĩa vụ tài chính (trừ trường hợp được ghi nợ tiền sử dụng đất).
+
+Một điểm mới quan trọng: từ ngày 01/7/2025, do không còn cấp huyện, thẩm quyền cấp Giấy chứng nhận lần đầu cho cá nhân, cộng đồng dân cư được chuyển về Chủ tịch Ủy ban nhân dân cấp xã; nhiều thủ tục đất đai nay được giải quyết ngay tại cấp xã.
+
+## Nghĩa vụ tài chính khi cấp Giấy chứng nhận
+
+Tùy từng trường hợp, người sử dụng đất có thể phải nộp: tiền sử dụng đất; lệ phí trước bạ; lệ phí cấp Giấy chứng nhận; phí thẩm định hồ sơ và chi phí đo đạc, trích lục bản đồ địa chính. Trường hợp đủ điều kiện, người dân có thể được ghi nợ tiền sử dụng đất khi nhận Giấy chứng nhận.
+
+## Điểm mới đáng chú ý
+
+Giấy chứng nhận được cấp theo mẫu mới thống nhất trên cả nước, có in mã QR để tra cứu thông tin; Giấy chứng nhận đã cấp trước đây vẫn có giá trị pháp lý và không bắt buộc phải đổi sang mẫu mới. Việc số hóa dữ liệu đất đai đang được đẩy mạnh nhằm rút ngắn thời gian và tăng tính minh bạch.
+
+## Căn cứ pháp lý
+
+Luật Đất đai năm 2024 (Luật số 31/2024/QH15, có hiệu lực từ ngày 01/8/2024); Nghị định số 101/2024/NĐ-CP về đăng ký, cấp Giấy chứng nhận quyền sử dụng đất; Nghị định số 151/2025/NĐ-CP về phân định, phân cấp thẩm quyền và Nghị định số 226/2025/NĐ-CP sửa đổi, bổ sung các nghị định hướng dẫn Luật Đất đai.
+
+## Khuyến nghị từ NTVLaw
+
+Việc xác định đúng điều kiện, mốc thời gian sử dụng đất và nghĩa vụ tài chính có ý nghĩa quyết định đến khả năng được cấp Giấy chứng nhận và chi phí phải nộp. NTVLaw hỗ trợ kiểm tra pháp lý thửa đất, chuẩn bị hồ sơ, đại diện thực hiện thủ tục và giải quyết tranh chấp đất đai. Quý khách hàng cần tư vấn vui lòng liên hệ hotline 0938 676 864.`,
     category: "dat-dai",
     author: "LS. Nguyễn Thế Vũ",
     published_at: "2026-07-15",
+    image: "/kien-thuc/quy-dinh-cap-giay-chung-nhan-quyen-su-dung-dat.jpg",
   },
   {
     id: "5",
     slug: "dang-ky-bao-ho-nhan-hieu",
     title: "Quy trình đăng ký bảo hộ nhãn hiệu cho doanh nghiệp",
     excerpt: "Các bước cần thực hiện để bảo hộ thương hiệu, tránh bị xâm phạm quyền sở hữu trí tuệ.",
-    content:
-      "Bài viết trình bày quy trình tra cứu, nộp đơn và theo dõi hồ sơ đăng ký bảo hộ nhãn hiệu tại Cục Sở hữu trí tuệ, cùng những lưu ý giúp tăng khả năng đơn đăng ký được chấp thuận.",
+    content: `Nhãn hiệu là tài sản trí tuệ gắn liền với uy tín và giá trị thương hiệu của doanh nghiệp. Đăng ký bảo hộ nhãn hiệu giúp doanh nghiệp độc quyền sử dụng và có cơ sở pháp lý để xử lý hành vi xâm phạm. Bài viết trình bày quy trình đăng ký, hồ sơ và những lưu ý quan trọng theo quy định hiện hành.
+
+## Điều kiện bảo hộ nhãn hiệu
+
+Theo các Điều 72, 73, 74 Luật Sở hữu trí tuệ, nhãn hiệu được bảo hộ khi đáp ứng điều kiện:
+
+- Là dấu hiệu nhìn thấy được dưới dạng chữ cái, từ ngữ, hình vẽ, hình ảnh, hình ba chiều hoặc sự kết hợp, thể hiện bằng một hoặc nhiều màu sắc, hoặc là dấu hiệu âm thanh thể hiện được dưới dạng đồ họa;
+- Có khả năng phân biệt hàng hóa, dịch vụ của chủ sở hữu với hàng hóa, dịch vụ của chủ thể khác;
+- Không thuộc các dấu hiệu bị loại trừ (trùng hoặc tương tự gây nhầm lẫn với quốc kỳ, quốc huy, biểu tượng cơ quan nhà nước, nhãn hiệu nổi tiếng, chỉ dẫn địa lý đang được bảo hộ...).
+
+## Quy trình đăng ký nhãn hiệu
+
+- Tra cứu khả năng bảo hộ (không bắt buộc nhưng rất nên thực hiện) để đánh giá nguy cơ trùng, tương tự với nhãn hiệu đã có;
+- Phân nhóm hàng hóa, dịch vụ theo Bảng phân loại Nice; phí, lệ phí tính theo số nhóm;
+- Nộp đơn tại Cục Sở hữu trí tuệ (thuộc Bộ Khoa học và Công nghệ) và được ghi nhận ngày nộp đơn;
+- Thẩm định hình thức: trong thời hạn 01 tháng kể từ ngày nộp đơn;
+- Công bố đơn: trong thời hạn 02 tháng kể từ ngày đơn được chấp nhận hợp lệ;
+- Thẩm định nội dung: không quá 09 tháng kể từ ngày công bố đơn;
+- Cấp Giấy chứng nhận đăng ký nhãn hiệu nếu đáp ứng điều kiện và người nộp đơn nộp đủ phí, lệ phí.
+
+## Hồ sơ đăng ký
+
+- Tờ khai đăng ký nhãn hiệu theo mẫu;
+- Mẫu nhãn hiệu (nêu rõ màu sắc nếu đăng ký nhãn hiệu màu);
+- Danh mục hàng hóa, dịch vụ mang nhãn hiệu, phân nhóm theo Bảng phân loại Nice;
+- Chứng từ nộp phí, lệ phí;
+- Giấy ủy quyền (nếu nộp đơn thông qua tổ chức đại diện sở hữu công nghiệp);
+- Tài liệu chứng minh quyền ưu tiên hoặc quy chế sử dụng (đối với nhãn hiệu tập thể, nhãn hiệu chứng nhận), nếu có.
+
+## Hiệu lực văn bằng và nguyên tắc nộp đơn đầu tiên
+
+Giấy chứng nhận đăng ký nhãn hiệu có hiệu lực từ ngày cấp đến hết 10 năm kể từ ngày nộp đơn và được gia hạn nhiều lần liên tiếp, mỗi lần 10 năm. Pháp luật Việt Nam áp dụng nguyên tắc nộp đơn đầu tiên: khi nhiều đơn đăng ký cho nhãn hiệu trùng hoặc tương tự dùng cho hàng hóa, dịch vụ trùng hoặc tương tự, văn bằng chỉ cấp cho đơn có ngày nộp đơn hoặc ngày ưu tiên sớm nhất. Vì vậy, doanh nghiệp nên đăng ký càng sớm càng tốt; việc sử dụng trước nhưng nộp đơn muộn vẫn có thể bị mất quyền vào tay người nộp đơn trước.
+
+## Căn cứ pháp lý
+
+Luật Sở hữu trí tuệ năm 2005 (Luật số 50/2005/QH11), được sửa đổi, bổ sung nhiều lần, gần nhất bởi Luật số 07/2022/QH15 và Luật số 131/2025/QH15 (có hiệu lực từ ngày 01/4/2026); Nghị định số 65/2023/NĐ-CP về sở hữu công nghiệp và các văn bản sửa đổi, hướng dẫn thi hành.
+
+## Khuyến nghị từ NTVLaw
+
+Một chiến lược bảo hộ nhãn hiệu bài bản, bắt đầu từ việc tra cứu và đăng ký sớm, giúp doanh nghiệp bảo vệ thương hiệu và phòng ngừa tranh chấp. NTVLaw hỗ trợ tra cứu, phân nhóm, soạn và theo dõi đơn đăng ký, cũng như xử lý hành vi xâm phạm nhãn hiệu. Quý khách hàng cần tư vấn vui lòng liên hệ hotline 0938 676 864.`,
     category: "doanh-nghiep",
     author: "LS. Nguyễn Thế Vũ",
     published_at: "2026-06-30",
+    image: "/kien-thuc/dang-ky-bao-ho-nhan-hieu.jpg",
   },
   {
     id: "6",
     slug: "trach-nhiem-hinh-su-phap-nhan",
     title: "Trách nhiệm hình sự của pháp nhân thương mại: Những điều cần biết",
     excerpt: "Doanh nghiệp có thể phải chịu trách nhiệm hình sự trong những trường hợp nào?",
-    content:
-      "Bài viết phân tích các quy định về trách nhiệm hình sự của pháp nhân thương mại, các tội danh pháp nhân có thể bị truy cứu và biện pháp phòng ngừa rủi ro pháp lý cho doanh nghiệp.",
+    content: `Từ Bộ luật Hình sự năm 2015, pháp nhân thương mại (doanh nghiệp, tổ chức kinh tế có mục tiêu lợi nhuận) có thể bị truy cứu trách nhiệm hình sự, không chỉ dừng ở xử phạt hành chính. Đây là chế định quan trọng mà người quản lý doanh nghiệp cần hiểu rõ để chủ động phòng ngừa rủi ro. Bài viết phân tích điều kiện, phạm vi chịu trách nhiệm hình sự, các hình phạt và khuyến nghị phòng ngừa cho doanh nghiệp.
+
+## Điều kiện chịu trách nhiệm hình sự của pháp nhân thương mại
+
+Theo Điều 75 Bộ luật Hình sự, pháp nhân thương mại chỉ phải chịu trách nhiệm hình sự khi có đủ bốn điều kiện:
+
+- Hành vi phạm tội được thực hiện nhân danh pháp nhân thương mại;
+- Hành vi phạm tội được thực hiện vì lợi ích của pháp nhân thương mại;
+- Hành vi phạm tội được thực hiện có sự chỉ đạo, điều hành hoặc chấp thuận của pháp nhân thương mại;
+- Chưa hết thời hiệu truy cứu trách nhiệm hình sự.
+
+Một nguyên tắc quan trọng: việc pháp nhân thương mại chịu trách nhiệm hình sự không loại trừ trách nhiệm hình sự của cá nhân trực tiếp thực hiện hành vi phạm tội.
+
+## Phạm vi chịu trách nhiệm hình sự
+
+Pháp nhân thương mại không chịu trách nhiệm hình sự về mọi tội phạm, mà chỉ về các tội được liệt kê giới hạn tại Điều 76 Bộ luật Hình sự (gồm 33 tội danh), tập trung vào ba nhóm:
+
+- Các tội xâm phạm trật tự quản lý kinh tế: buôn lậu; vận chuyển trái phép hàng hóa, tiền tệ qua biên giới; sản xuất, buôn bán hàng giả; trốn thuế; thao túng thị trường chứng khoán...;
+- Các tội phạm về môi trường: gây ô nhiễm môi trường; vi phạm quy định về quản lý chất thải nguy hại; hủy hoại nguồn lợi thủy sản, rừng...;
+- Một số tội xâm phạm an toàn công cộng, trật tự công cộng: tài trợ khủng bố; rửa tiền.
+
+## Các hình phạt áp dụng đối với pháp nhân thương mại
+
+Mỗi tội phạm, pháp nhân thương mại chỉ bị áp dụng một hình phạt chính và có thể kèm một hoặc một số hình phạt bổ sung:
+
+- Hình phạt chính: phạt tiền; đình chỉ hoạt động có thời hạn (từ 06 tháng đến 03 năm); đình chỉ hoạt động vĩnh viễn (áp dụng khi gây thiệt hại nghiêm trọng hoặc pháp nhân được thành lập chỉ để phạm tội);
+- Hình phạt bổ sung: cấm kinh doanh, cấm hoạt động trong một số lĩnh vực nhất định; cấm huy động vốn; phạt tiền (khi không áp dụng là hình phạt chính);
+- Ngoài ra, pháp nhân có thể bị áp dụng các biện pháp tư pháp như buộc khôi phục lại tình trạng ban đầu, buộc thực hiện biện pháp khắc phục, ngăn chặn hậu quả (đặc biệt với các tội về môi trường).
+
+## Khuyến nghị phòng ngừa rủi ro cho doanh nghiệp
+
+- Xây dựng chương trình tuân thủ (compliance) nội bộ bằng văn bản về thuế, hải quan, chứng khoán, môi trường và phòng, chống rửa tiền;
+- Thiết lập cơ chế kiểm soát nội bộ, phân quyền và lưu vết quyết định rõ ràng;
+- Tuân thủ nghiêm các lĩnh vực rủi ro cao thuộc phạm vi Điều 76 (nghĩa vụ thuế, xuất nhập khẩu, hàng hóa, công bố thông tin chứng khoán, bảo vệ môi trường);
+- Đào tạo pháp luật định kỳ cho cán bộ quản lý và các bộ phận nghiệp vụ; khi có dấu hiệu vi phạm, chủ động khắc phục hậu quả và tham vấn luật sư kịp thời.
+
+## Căn cứ pháp lý
+
+Bộ luật Hình sự năm 2015 (Luật số 100/2015/QH13), được sửa đổi, bổ sung bởi Luật số 12/2017/QH14 và Luật số 86/2025/QH15 (có hiệu lực từ ngày 01/7/2025); các điều từ Điều 75 đến Điều 82 về trách nhiệm hình sự của pháp nhân thương mại.
+
+## Khuyến nghị từ NTVLaw
+
+Phòng ngừa rủi ro hình sự cho pháp nhân đòi hỏi doanh nghiệp xây dựng hệ thống tuân thủ ngay từ khi chưa phát sinh vấn đề. NTVLaw tư vấn xây dựng chương trình tuân thủ, rà soát rủi ro pháp lý và bào chữa, bảo vệ quyền lợi cho doanh nghiệp, cá nhân trong các vụ án hình sự. Quý khách hàng cần tư vấn vui lòng liên hệ hotline 0938 676 864.`,
     category: "hinh-su",
     author: "LS. Nguyễn Thế Vũ",
     published_at: "2026-06-18",
+    image: "/kien-thuc/trach-nhiem-hinh-su-phap-nhan.jpg",
   },
   {
     id: "7",
