@@ -347,7 +347,7 @@ Một hợp đồng lao động chặt chẽ, đúng loại và đủ nội dung
     category: "lao-dong",
     author: "LS. Nguyễn Thế Vũ",
     published_at: "2026-08-12",
-    image: "/lao-dong/lao-dong.jpg",
+    image: "/kien-thuc/hop-dong-lao-dong-dieu-khoan.jpg",
   },
   {
     id: "3",
@@ -634,7 +634,7 @@ Thông tư 90/2026/TT-BTC của Bộ Tài chính, Chương II (Điều 19 và c�
     category: "thue",
     author: "LS. Nguyễn Thế Vũ",
     published_at: "2026-08-26",
-    image: "/thue/thue.jpg",
+    image: "/kien-thuc/ma-so-thue-sap-nhap-doanh-nghiep.jpg",
   },
   {
     id: "9",
@@ -676,7 +676,7 @@ Thông tư 90/2026/TT-BTC của Bộ Tài chính, Chương III quy định về 
     category: "thue",
     author: "LS. Nguyễn Thế Vũ",
     published_at: "2026-08-27",
-    image: "/thue/thue.jpg",
+    image: "/kien-thuc/ho-kinh-doanh-ma-so-thue.jpg",
   },
   {
     id: "10",
@@ -710,7 +710,7 @@ Thông tư 90/2026/TT-BTC của Bộ Tài chính (Điều 4, Điều 5, Điều 
     category: "thue",
     author: "LS. Nguyễn Thế Vũ",
     published_at: "2026-08-28",
-    image: "/thue/thue.jpg",
+    image: "/kien-thuc/ma-so-thue-tmdt.jpg",
   },
   {
     id: "11",
@@ -723,7 +723,7 @@ Thông tư 90/2026/TT-BTC của Bộ Tài chính (Điều 4, Điều 5, Điều 
     category: "lao-dong",
     author: "LS. Nguyễn Thế Vũ",
     published_at: "2026-09-01",
-    image: "/lao-dong/lao-dong.jpg",
+    image: "/kien-thuc/hop-dong-lao-dong-dien-tu.jpg",
   },
   {
     id: "12",
@@ -749,7 +749,7 @@ Thông tư 90/2026/TT-BTC của Bộ Tài chính (Điều 4, Điều 5, Điều 
     category: "lao-dong",
     author: "LS. Nguyễn Thế Vũ",
     published_at: "2026-09-03",
-    image: "/lao-dong/lao-dong.jpg",
+    image: "/kien-thuc/noi-quy-lao-dong.jpg",
   },
   {
     id: "14",
@@ -762,7 +762,7 @@ Thông tư 90/2026/TT-BTC của Bộ Tài chính (Điều 4, Điều 5, Điều 
     category: "lao-dong",
     author: "LS. Nguyễn Thế Vũ",
     published_at: "2026-09-04",
-    image: "/lao-dong/lao-dong.jpg",
+    image: "/kien-thuc/xu-phat-lao-dong-283.jpg",
   },
   {
     id: "15",
@@ -974,7 +974,7 @@ Luật Công đoàn số 50/2024/QH15 (hiệu lực 1/7/2025); Nghị định 10
     category: "lao-dong",
     author: "LS. Nguyễn Thế Vũ",
     published_at: "2026-09-07",
-    image: "/lao-dong/lao-dong.jpg",
+    image: "/kien-thuc/cong-doan-nguoi-lao-dong.jpg",
   },
   {
     id: "17",
@@ -1066,6 +1066,496 @@ Nghị định số 301/2026/NĐ-CP ngày 30/7/2026 của Chính phủ (sửa đ
     author: "LS. Nguyễn Thế Vũ",
     published_at: "2026-09-15",
     image: "/dan-su/khai-sinh-lien-thong-vneid.jpg",
+  },
+  {
+    id: "22",
+    slug: "chia-tai-san-chung-vo-chong-khi-ly-hon",
+    title: "Chia tài sản chung của vợ chồng khi ly hôn: Nguyên tắc và những điều cần biết",
+    excerpt:
+      "Tài sản chung của vợ chồng khi ly hôn được chia theo nguyên tắc chia đôi nhưng có tính đến công sức đóng góp, hoàn cảnh và lỗi của mỗi bên theo Điều 59 Luật Hôn nhân và gia đình 2014.",
+    content: `Chia tài sản là một trong những nội dung phức tạp và dễ phát sinh tranh chấp nhất khi vợ chồng ly hôn. Hiểu đúng quy định pháp luật về tài sản chung, tài sản riêng và nguyên tắc phân chia sẽ giúp các bên bảo vệ quyền lợi chính đáng của mình và hạn chế tranh chấp kéo dài.
+
+## Phân biệt tài sản chung và tài sản riêng
+
+Theo Điều 33 Luật Hôn nhân và gia đình 2014 (Luật số 52/2014/QH13), tài sản chung của vợ chồng gồm tài sản do vợ, chồng tạo ra, thu nhập do lao động, hoạt động sản xuất, kinh doanh, hoa lợi, lợi tức phát sinh từ tài sản riêng và thu nhập hợp pháp khác trong thời kỳ hôn nhân; tài sản mà vợ chồng được thừa kế chung hoặc được tặng cho chung. Quyền sử dụng đất có được sau khi kết hôn là tài sản chung, trừ trường hợp được thừa kế riêng, tặng cho riêng hoặc có được thông qua giao dịch bằng tài sản riêng.
+
+Điều 43 quy định tài sản riêng gồm tài sản mỗi người có trước khi kết hôn; tài sản được thừa kế riêng, tặng cho riêng trong thời kỳ hôn nhân; tài sản phục vụ nhu cầu thiết yếu và tài sản được hình thành từ tài sản riêng.
+
+Một nguyên tắc rất quan trọng tại khoản 3 Điều 33: trong trường hợp không có căn cứ để chứng minh tài sản đang tranh chấp là tài sản riêng của mỗi bên thì tài sản đó được coi là tài sản chung. Đây là lý do nhiều khách hàng nhầm lẫn rằng "tài sản đứng tên ai là của người đó", trong khi tài sản hình thành trong thời kỳ hôn nhân vẫn được coi là tài sản chung nếu không chứng minh được là riêng.
+
+## Hai con đường giải quyết tài sản khi ly hôn
+
+Điều 59 Luật Hôn nhân và gia đình 2014 ưu tiên sự thỏa thuận của vợ chồng. Nếu hai bên tự thỏa thuận được việc phân chia, Tòa án ghi nhận thỏa thuận đó; cách này nhanh gọn và tiết kiệm án phí. Chỉ khi không thỏa thuận được, Tòa án mới giải quyết theo quy định của pháp luật.
+
+## Nguyên tắc chia đôi có tính đến nhiều yếu tố
+
+Khi Tòa án giải quyết, tài sản chung về nguyên tắc được chia đôi, nhưng có tính đến các yếu tố:
+
+- Hoàn cảnh của gia đình và của vợ, chồng;
+- Công sức đóng góp của vợ, chồng vào việc tạo lập, duy trì và phát triển khối tài sản chung. Lao động của vợ, chồng trong gia đình được coi như lao động có thu nhập;
+- Bảo vệ lợi ích chính đáng của mỗi bên trong sản xuất, kinh doanh và nghề nghiệp để các bên có điều kiện tiếp tục lao động tạo thu nhập;
+- Lỗi của mỗi bên trong vi phạm quyền, nghĩa vụ của vợ chồng.
+
+Quy định "lao động trong gia đình được coi như lao động có thu nhập" là điểm nhân văn quan trọng, bảo vệ người vợ (hoặc chồng) đã dành thời gian nội trợ, chăm sóc con cái mà không có thu nhập bằng tiền. Khoản 5 Điều 59 cũng đặt ra yêu cầu bảo vệ quyền, lợi ích hợp pháp của vợ, con chưa thành niên, con đã thành niên mất năng lực hành vi dân sự hoặc không có khả năng lao động.
+
+Về cách chia, tài sản chung được chia bằng hiện vật; nếu không chia được bằng hiện vật thì chia theo giá trị, bên nào nhận phần tài sản bằng hiện vật có giá trị lớn hơn phần mình được hưởng thì phải thanh toán phần chênh lệch cho bên kia.
+
+## Chia quyền sử dụng đất, nhà ở và quyền lưu cư
+
+Điều 62 quy định việc chia quyền sử dụng đất tùy theo loại đất. Đối với đất nông nghiệp trồng cây hàng năm, nuôi trồng thủy sản, nếu chỉ một bên có nhu cầu và điều kiện trực tiếp sử dụng thì bên đó tiếp tục sử dụng nhưng phải thanh toán cho bên kia phần giá trị mà họ được hưởng. Đất ở, đất nông nghiệp trồng cây lâu năm, đất lâm nghiệp được chia theo nguyên tắc tại Điều 59.
+
+Điều 63 ghi nhận quyền lưu cư: nhà ở thuộc sở hữu riêng của một bên đã đưa vào sử dụng chung thì khi ly hôn vẫn thuộc sở hữu riêng của bên đó; nhưng nếu bên kia có khó khăn về chỗ ở thì được quyền lưu cư trong thời hạn 06 tháng kể từ ngày quan hệ hôn nhân chấm dứt, trừ trường hợp các bên có thỏa thuận khác.
+
+Ngoài ra, nghĩa vụ tài sản chung, nợ chung của vợ chồng cũng phải được giải quyết khi ly hôn theo Điều 60; nhiều người chỉ quan tâm đến phần tài sản được chia mà quên trách nhiệm đối với các khoản nợ chung.
+
+## Án phí khi chia tài sản
+
+Theo Nghị quyết 326/2016/UBTVQH14, yêu cầu ly hôn không có tranh chấp về tài sản chịu án phí 300.000 đồng. Khi có tranh chấp về chia tài sản, đây là vụ việc có giá ngạch, án phí được tính lũy tiến theo giá trị phần tài sản tranh chấp. Mỗi bên chịu án phí tương ứng với giá trị phần tài sản mà mình được chia. Vì vậy, việc định giá tài sản (đặc biệt là bất động sản) có ảnh hưởng trực tiếp đến mức án phí.
+
+## Khuyến nghị từ NTVLaw
+
+Để bảo vệ quyền lợi khi chia tài sản, các bên nên chuẩn bị đầy đủ chứng cứ về nguồn gốc và công sức đóng góp đối với từng tài sản, cân nhắc phương án thỏa thuận để tiết kiệm thời gian và chi phí, đồng thời lưu ý giải quyết cả các khoản nợ chung. NTVLaw hỗ trợ khách hàng tư vấn, thu thập chứng cứ, định giá tài sản và tham gia bảo vệ quyền lợi trong các vụ việc ly hôn, chia tài sản chung. Quý khách hàng cần tư vấn vui lòng liên hệ hotline 0938 676 864.`,
+    category: "hon-nhan-gia-dinh",
+    author: "LS. Nguyễn Thế Vũ",
+    published_at: "2026-12-17",
+    image: "/kien-thuc/chia-tai-san-ly-hon.jpg",
+  },
+  {
+    id: "23",
+    slug: "quyen-nuoi-con-nghia-vu-cap-duong-sau-ly-hon",
+    title: "Quyền nuôi con và nghĩa vụ cấp dưỡng sau ly hôn",
+    excerpt:
+      "Sau ly hôn, việc giao con cho ai trực tiếp nuôi căn cứ vào quyền lợi về mọi mặt của con; con dưới 36 tháng tuổi được ưu tiên giao cho mẹ, con từ đủ 7 tuổi phải xem xét nguyện vọng theo Luật Hôn nhân và gia đình 2014.",
+    content: `Quyền nuôi con và nghĩa vụ cấp dưỡng là vấn đề được cha mẹ quan tâm hàng đầu khi ly hôn. Pháp luật hướng đến mục tiêu cao nhất là bảo đảm quyền lợi về mọi mặt của con, đồng thời duy trì trách nhiệm của cả cha và mẹ sau khi hôn nhân chấm dứt.
+
+## Ai được quyền trực tiếp nuôi con
+
+Theo Điều 81 Luật Hôn nhân và gia đình 2014 (Luật số 52/2014/QH13), vợ chồng thỏa thuận về người trực tiếp nuôi con; nếu không thỏa thuận được thì Tòa án quyết định giao con cho một bên trực tiếp nuôi căn cứ vào quyền lợi về mọi mặt của con. Có ba mốc tuổi pháp lý cần lưu ý:
+
+- Con dưới 36 tháng tuổi được giao cho mẹ trực tiếp nuôi, trừ trường hợp người mẹ không đủ điều kiện để trực tiếp trông nom, chăm sóc, nuôi dưỡng, giáo dục con hoặc cha mẹ có thỏa thuận khác phù hợp với lợi ích của con;
+- Con từ đủ 07 tuổi trở lên thì phải xem xét nguyện vọng của con;
+- Con đã thành niên (đủ 18 tuổi) thường chấm dứt việc cấp dưỡng, trừ khi con mất năng lực hành vi dân sự hoặc không có khả năng lao động và không có tài sản để tự nuôi mình.
+
+Trên thực tế, "quyền lợi về mọi mặt của con" được Tòa án xem xét dựa trên cả điều kiện vật chất (thu nhập, chỗ ở) lẫn điều kiện tinh thần (thời gian chăm sóc, môi trường sống, sự gắn bó, đạo đức, lối sống). Người có thu nhập cao hơn không đương nhiên được quyền nuôi con nếu bên kia chứng minh bảo đảm tốt hơn cho sự phát triển toàn diện của con.
+
+## Nghĩa vụ cấp dưỡng của người không trực tiếp nuôi con
+
+Điều 82 quy định cha, mẹ không trực tiếp nuôi con có nghĩa vụ cấp dưỡng cho con. Về mức cấp dưỡng, Điều 116 xác định mức cấp dưỡng do người có nghĩa vụ và người được cấp dưỡng (hoặc người giám hộ) thỏa thuận, căn cứ vào thu nhập, khả năng thực tế của người có nghĩa vụ cấp dưỡng và nhu cầu thiết yếu của người được cấp dưỡng; nếu không thỏa thuận được thì yêu cầu Tòa án giải quyết.
+
+Pháp luật không ấn định một mức cấp dưỡng cố định bằng con số cụ thể. Tòa án quyết định trên cơ sở thu nhập của người cấp dưỡng và nhu cầu thực tế của con. Khi có lý do chính đáng, mức cấp dưỡng có thể được thay đổi theo thỏa thuận hoặc theo quyết định của Tòa án. Về phương thức, theo Điều 117, việc cấp dưỡng có thể thực hiện định kỳ hằng tháng, hằng quý, nửa năm, hằng năm hoặc một lần.
+
+## Quyền thăm nom con
+
+Người không trực tiếp nuôi con có quyền, nghĩa vụ thăm nom con mà không ai được cản trở (Điều 82). Ngược lại, người trực tiếp nuôi con không được cản trở người kia thăm nom, chăm sóc, nuôi dưỡng, giáo dục con (Điều 83). Nếu người không trực tiếp nuôi con lạm dụng việc thăm nom để cản trở hoặc gây ảnh hưởng xấu đến việc trông nom, chăm sóc, giáo dục con thì người trực tiếp nuôi con có quyền yêu cầu Tòa án hạn chế quyền thăm nom.
+
+Cấp dưỡng và thăm nom là hai quyền, nghĩa vụ độc lập. Việc một bên chậm hoặc không cấp dưỡng không làm mất quyền thăm con; tuy nhiên, trốn tránh nghĩa vụ cấp dưỡng có thể bị cưỡng chế thi hành án, xử phạt hành chính, thậm chí bị xem xét trách nhiệm hình sự trong trường hợp luật định.
+
+## Thay đổi người trực tiếp nuôi con
+
+Sau khi ly hôn, theo Điều 84, người trực tiếp nuôi con có thể được thay đổi khi cha mẹ thỏa thuận thay đổi phù hợp với lợi ích của con, hoặc khi người đang trực tiếp nuôi con không còn đủ điều kiện trực tiếp trông nom, chăm sóc, nuôi dưỡng, giáo dục con. Việc thay đổi cũng phải xem xét nguyện vọng của con từ đủ 07 tuổi trở lên. Ngoài cha mẹ, người thân thích, cơ quan quản lý nhà nước về gia đình, về trẻ em và Hội Liên hiệp Phụ nữ cũng có quyền yêu cầu thay đổi người trực tiếp nuôi con trong các trường hợp luật định.
+
+## Thẩm quyền giải quyết
+
+Từ ngày 01/7/2025, theo mô hình tổ chức Tòa án mới, vụ việc ly hôn, tranh chấp về nuôi con, cấp dưỡng ở cấp sơ thẩm thuộc thẩm quyền của Tòa án nhân dân khu vực. Người có yêu cầu cần xác định đúng Tòa án có thẩm quyền theo nơi cư trú, làm việc của các bên để tránh bị trả lại đơn.
+
+## Khuyến nghị từ NTVLaw
+
+Để giành và giữ quyền nuôi con, cha hoặc mẹ cần chuẩn bị chứng cứ chứng minh điều kiện nuôi dưỡng tốt nhất cho con về cả vật chất lẫn tinh thần. Về cấp dưỡng, nên thỏa thuận rõ mức và phương thức, đồng thời lưu giữ chứng từ thực hiện. NTVLaw hỗ trợ khách hàng tư vấn và tham gia giải quyết các tranh chấp về quyền nuôi con, cấp dưỡng, thay đổi người trực tiếp nuôi con. Quý khách hàng cần tư vấn vui lòng liên hệ hotline 0938 676 864.`,
+    category: "hon-nhan-gia-dinh",
+    author: "LS. Nguyễn Thế Vũ",
+    published_at: "2026-12-15",
+    image: "/kien-thuc/quyen-nuoi-con-sau-ly-hon.jpg",
+  },
+  {
+    id: "24",
+    slug: "dieu-kien-thu-tuc-huong-an-treo",
+    title: "Điều kiện và thủ tục hưởng án treo theo quy định hiện hành",
+    excerpt:
+      "Án treo là biện pháp miễn chấp hành hình phạt tù có điều kiện, chỉ áp dụng khi người bị kết án đáp ứng đầy đủ các điều kiện theo Điều 65 Bộ luật Hình sự 2015 và Nghị quyết 02/2018/NQ-HĐTP (sửa đổi bởi Nghị quyết 01/2022/NQ-HĐTP).",
+    content: `Án treo là chế định thể hiện chính sách khoan hồng của pháp luật hình sự. Tuy nhiên, không phải trường hợp nào bị phạt tù cũng được hưởng án treo. Việc hiểu đúng bản chất và điều kiện hưởng án treo giúp người bị buộc tội và gia đình có định hướng phù hợp.
+
+## Án treo là gì
+
+Án treo không phải là một hình phạt, mà là biện pháp miễn chấp hành hình phạt tù có điều kiện. Khi cho hưởng án treo, Tòa án ấn định một thời gian thử thách; nếu người được hưởng án treo chấp hành tốt trong thời gian thử thách thì không phải chấp hành hình phạt tù đã tuyên.
+
+Căn cứ pháp lý là Điều 65 Bộ luật Hình sự 2015 (Luật số 100/2015/QH13, sửa đổi, bổ sung năm 2017), được hướng dẫn chi tiết tại Nghị quyết 02/2018/NQ-HĐTP của Hội đồng Thẩm phán Tòa án nhân dân tối cao, sửa đổi, bổ sung bởi Nghị quyết 01/2022/NQ-HĐTP.
+
+## Các điều kiện để được hưởng án treo
+
+Theo hướng dẫn hiện hành, người bị xử phạt tù được xem xét cho hưởng án treo khi có đủ các điều kiện:
+
+- Bị xử phạt tù không quá 03 năm;
+- Có nhân thân tốt. Ngoài lần phạm tội này, người phạm tội chấp hành chính sách, pháp luật và thực hiện đầy đủ nghĩa vụ của công dân ở nơi cư trú, nơi làm việc. Một số trường hợp nhân thân chưa thật sự tốt vẫn có thể được xem xét theo hướng dẫn bổ sung;
+- Có từ 02 tình tiết giảm nhẹ trách nhiệm hình sự trở lên, trong đó có ít nhất 01 tình tiết giảm nhẹ quy định tại khoản 1 Điều 51 Bộ luật Hình sự và không có tình tiết tăng nặng. Trường hợp có tình tiết tăng nặng thì số tình tiết giảm nhẹ phải nhiều hơn số tình tiết tăng nặng từ 02 tình tiết trở lên;
+- Có nơi cư trú rõ ràng hoặc nơi làm việc ổn định để cơ quan, tổ chức có thẩm quyền giám sát, giáo dục;
+- Xét thấy không cần phải bắt chấp hành hình phạt tù nếu người phạm tội có khả năng tự cải tạo và việc cho hưởng án treo không gây nguy hiểm cho xã hội, không ảnh hưởng xấu đến an ninh, trật tự, an toàn xã hội.
+
+Cần lưu ý, "02 tình tiết giảm nhẹ" không chỉ là số lượng đơn thuần: bắt buộc phải có ít nhất một tình tiết thuộc khoản 1 Điều 51 (tình tiết luật định), tình tiết do Tòa án tự ghi nhận không thay thế được yêu cầu này.
+
+## Thời gian thử thách
+
+Thời gian thử thách của án treo bằng hai lần mức hình phạt tù, nhưng không được dưới 01 năm và không được quá 05 năm. Thời gian thử thách được tính từ ngày tuyên án sơ thẩm cho hưởng án treo. Trong thời gian thử thách, nếu đã chấp hành được một phần hai thời gian thử thách và có nhiều tiến bộ, người được hưởng án treo có thể được xem xét rút ngắn thời gian thử thách.
+
+## Các trường hợp không cho hưởng án treo
+
+Hướng dẫn hiện hành liệt kê nhiều trường hợp không cho hưởng án treo, trong đó có: người chủ mưu, cầm đầu, chỉ huy, ngoan cố chống đối, côn đồ, dùng thủ đoạn xảo quyệt, phạm tội có tính chất chuyên nghiệp, lợi dụng chức vụ quyền hạn để trục lợi; người phạm tội bỏ trốn và đã bị bắt theo quyết định truy nã (trừ trường hợp đã ra đầu thú trước khi có quyết định đưa vụ án ra xét xử); người được hưởng án treo phạm tội mới trong thời gian thử thách; người bị xét xử cùng một lần về nhiều tội hoặc phạm tội nhiều lần (trừ một số ngoại lệ); người tái phạm, tái phạm nguy hiểm.
+
+## Hậu quả khi vi phạm thời gian thử thách
+
+Trong thời gian thử thách, nếu người được hưởng án treo cố ý vi phạm nghĩa vụ từ 02 lần trở lên thì Tòa án có thể buộc họ phải chấp hành hình phạt tù của bản án đã cho hưởng án treo. Trường hợp phạm tội mới trong thời gian thử thách, họ phải chấp hành hình phạt của bản án mới tổng hợp với hình phạt tù của bản án trước.
+
+## Khuyến nghị từ NTVLaw
+
+Ngay cả khi đáp ứng đủ các điều kiện hình thức, việc cho hưởng án treo vẫn thuộc thẩm quyền cân nhắc của Tòa án chứ không đương nhiên. Vì vậy, việc thu thập đầy đủ tình tiết giảm nhẹ và trình bày thuyết phục có vai trò quan trọng. NTVLaw hỗ trợ khách hàng đánh giá khả năng được hưởng án treo, chuẩn bị tài liệu về nhân thân và tình tiết giảm nhẹ, tham gia bào chữa tại các giai đoạn tố tụng. Quý khách hàng cần tư vấn vui lòng liên hệ hotline 0938 676 864.`,
+    category: "hinh-su",
+    author: "LS. Nguyễn Thế Vũ",
+    published_at: "2026-12-12",
+    image: "/kien-thuc/dieu-kien-huong-an-treo.jpg",
+  },
+  {
+    id: "25",
+    slug: "quyen-bao-chua-moi-luat-su-khi-bi-khoi-to-tam-giam",
+    title: "Quyền bào chữa và mời luật sư khi bị khởi tố, tạm giữ, tạm giam",
+    excerpt:
+      "Quyền bào chữa là quyền hiến định, phát sinh ngay từ khi một người bị bắt, tạm giữ chứ không chờ đến khi ra tòa. Người bị buộc tội và người thân có quyền mời luật sư tham gia bào chữa theo Bộ luật Tố tụng hình sự 2015.",
+    content: `Khi một người bị bắt, tạm giữ, khởi tố, việc mời luật sư sớm có ý nghĩa quan trọng để bảo vệ quyền và lợi ích hợp pháp của họ. Pháp luật tố tụng hình sự Việt Nam ghi nhận quyền bào chữa là một trong những quyền cơ bản của người bị buộc tội.
+
+## Quyền bào chữa là quyền hiến định
+
+Điều 31 Hiến pháp 2013 khẳng định người bị bắt, tạm giữ, tạm giam, khởi tố, điều tra, truy tố, xét xử có quyền tự bào chữa, nhờ luật sư hoặc người khác bào chữa. Nguyên tắc này được cụ thể hóa tại Điều 16 Bộ luật Tố tụng hình sự 2015 (Luật số 101/2015/QH13, sửa đổi, bổ sung năm 2021): người bị buộc tội có quyền tự bào chữa, nhờ luật sư hoặc người khác bào chữa.
+
+Như vậy, quyền bào chữa phát sinh rất sớm, ngay từ khi một người bị bắt hoặc bị tạm giữ, chứ không phải chờ đến giai đoạn xét xử.
+
+## Ai có thể làm người bào chữa
+
+Theo Điều 72, người bào chữa có thể là luật sư, người đại diện của người bị buộc tội, bào chữa viên nhân dân hoặc trợ giúp viên pháp lý trong trường hợp người bị buộc tội thuộc đối tượng được trợ giúp pháp lý. Điều luật cũng quy định những người không được làm người bào chữa.
+
+Người bị buộc tội có quyền tự mình mời người bào chữa. Trong trường hợp người bị tạm giữ, tạm giam chưa thể tự mình thực hiện, người thân thích (cha, mẹ, vợ, chồng…) có thể đứng ra mời luật sư.
+
+## Thời điểm luật sư tham gia tố tụng
+
+Điều 74 quy định thời điểm người bào chữa tham gia tố tụng. Theo nguyên tắc chung, người bào chữa tham gia từ khi khởi tố bị can. Trường hợp bắt, tạm giữ người thì người bào chữa tham gia từ khi người bị bắt có mặt tại trụ sở của Cơ quan điều tra hoặc từ khi có quyết định tạm giữ — tức là sớm hơn cả thời điểm khởi tố bị can. Riêng đối với một số tội xâm phạm an ninh quốc gia cần giữ bí mật điều tra, việc tham gia của người bào chữa có thể được quyết định từ khi kết thúc điều tra.
+
+## Thủ tục đăng ký bào chữa
+
+Theo Điều 78, để tham gia tố tụng, người bào chữa phải thực hiện thủ tục đăng ký bào chữa, xuất trình các giấy tờ theo quy định (đối với luật sư là thẻ luật sư kèm giấy yêu cầu hoặc giấy giới thiệu). Trong thời hạn 24 giờ kể từ khi nhận đủ giấy tờ hợp lệ, cơ quan có thẩm quyền tiến hành tố tụng kiểm tra và nếu không thuộc trường hợp từ chối thì vào sổ đăng ký bào chữa, gửi văn bản thông báo người bào chữa. Văn bản này có giá trị trong suốt quá trình tham gia tố tụng, không phải đăng ký lại ở từng giai đoạn, trừ trường hợp bị hủy bỏ hoặc thay đổi theo quy định.
+
+## Các quyền cốt lõi của người bào chữa
+
+Điều 73 quy định người bào chữa có nhiều quyền, trong đó quan trọng nhất gồm: gặp, hỏi người bị buộc tội; có mặt khi lấy lời khai của người bị bắt, người bị tạm giữ, khi hỏi cung bị can và sau mỗi lần lấy lời khai, hỏi cung được hỏi lại thân chủ; có mặt trong hoạt động đối chất, nhận dạng, nhận biết giọng nói; đọc, ghi chép, sao chụp tài liệu trong hồ sơ vụ án liên quan đến việc bào chữa kể từ khi kết thúc điều tra; thu thập, đưa ra chứng cứ, tài liệu, đồ vật, yêu cầu; đề nghị thay đổi người tiến hành tố tụng; khiếu nại và tham gia kháng cáo theo quy định.
+
+Cần lưu ý, quyền đọc và sao chụp hồ sơ chỉ phát sinh từ khi kết thúc điều tra. Trong giai đoạn điều tra, vai trò của luật sư chủ yếu là gặp thân chủ, có mặt khi hỏi cung và đưa ra kiến nghị.
+
+## Các trường hợp bắt buộc có người bào chữa
+
+Theo Điều 76, nếu người bị buộc tội, người đại diện hoặc người thân thích của họ không mời người bào chữa thì cơ quan có thẩm quyền tiến hành tố tụng phải chỉ định người bào chữa trong các trường hợp: bị can, bị cáo về tội mà Bộ luật Hình sự quy định mức cao nhất của khung hình phạt là 20 năm tù, tù chung thân hoặc tử hình; người bị buộc tội có nhược điểm về thể chất mà không thể tự bào chữa, người có nhược điểm về tâm thần hoặc là người dưới 18 tuổi. Người được chỉ định bào chữa vẫn có quyền yêu cầu thay đổi hoặc từ chối người bào chữa, và chi phí trong các trường hợp này do Nhà nước chi trả.
+
+## Khuyến nghị từ NTVLaw
+
+Lời khuyên quan trọng nhất là nên mời luật sư càng sớm càng tốt, ngay từ khi bị tạm giữ, bởi giai đoạn đầu của quá trình tố tụng có ý nghĩa then chốt. Người thân có thể chủ động liên hệ luật sư khi người bị tạm giữ, tạm giam chưa thể tự thực hiện. NTVLaw cung cấp dịch vụ bào chữa, bảo vệ quyền và lợi ích hợp pháp cho người bị buộc tội trong các giai đoạn điều tra, truy tố, xét xử. Quý khách hàng cần hỗ trợ vui lòng liên hệ hotline 0938 676 864.`,
+    category: "hinh-su",
+    author: "LS. Nguyễn Thế Vũ",
+    published_at: "2026-12-10",
+    image: "/kien-thuc/quyen-bao-chua-moi-luat-su.jpg",
+  },
+  {
+    id: "26",
+    slug: "thu-tuc-khoi-kien-vu-an-dan-su",
+    title: "Thủ tục khởi kiện vụ án dân sự: Hồ sơ, án phí và nộp đơn ở đâu sau cải cách 2025",
+    excerpt:
+      "Từ ngày 01/7/2025, vụ án dân sự ở cấp sơ thẩm chủ yếu thuộc thẩm quyền của Tòa án nhân dân khu vực. Bài viết hướng dẫn điều kiện khởi kiện, hồ sơ, trình tự thụ lý và án phí theo Bộ luật Tố tụng dân sự 2015 (sửa đổi năm 2025).",
+    content: `Khởi kiện là bước đầu tiên để yêu cầu Tòa án bảo vệ quyền, lợi ích hợp pháp bị xâm phạm. Sau cải cách tổ chức Tòa án năm 2025, nhiều quy định về thẩm quyền và nơi nộp đơn đã thay đổi, người dân cần nắm rõ để tránh nhầm lẫn.
+
+## Ai có quyền khởi kiện và điều kiện khởi kiện
+
+Theo Điều 186 Bộ luật Tố tụng dân sự 2015 (Luật số 92/2015/QH13), cơ quan, tổ chức, cá nhân có quyền tự mình hoặc thông qua người đại diện hợp pháp khởi kiện để yêu cầu Tòa án bảo vệ quyền, lợi ích hợp pháp của mình. Điều 187 cho phép một số cơ quan, tổ chức khởi kiện để bảo vệ quyền, lợi ích của người khác hoặc lợi ích công cộng, lợi ích của Nhà nước.
+
+Để khởi kiện hiệu quả, người khởi kiện cần lưu ý: vụ việc còn trong thời hiệu khởi kiện; thuộc thẩm quyền giải quyết của Tòa án; và chưa được giải quyết bằng bản án, quyết định đã có hiệu lực pháp luật.
+
+## Nộp đơn ở Tòa án nào sau cải cách 01/7/2025
+
+Đây là nội dung thay đổi quan trọng nhất. Từ ngày 01/7/2025, hệ thống Tòa án không còn Tòa án nhân dân cấp huyện; thay vào đó, việc giải quyết sơ thẩm vụ án dân sự chủ yếu thuộc thẩm quyền của Tòa án nhân dân khu vực. Bộ luật Tố tụng dân sự đã được sửa đổi, bổ sung bởi Luật số 85/2025/QH15 (hiệu lực 01/7/2025) để phù hợp với mô hình tổ chức mới.
+
+Về thẩm quyền theo lãnh thổ (Điều 39), nguyên tắc chung là Tòa án nơi bị đơn cư trú, làm việc (hoặc nơi có trụ sở nếu bị đơn là tổ chức) có thẩm quyền giải quyết; đối với tranh chấp về bất động sản thì Tòa án nơi có bất động sản có thẩm quyền. Các bên cũng có thể thỏa thuận bằng văn bản yêu cầu Tòa án nơi nguyên đơn cư trú giải quyết trong một số trường hợp. Khi ghi tên Tòa án trong đơn, cần ghi đúng tên Tòa án nhân dân khu vực, tránh dùng tên Tòa án cấp huyện cũ đã không còn.
+
+## Hồ sơ khởi kiện
+
+Theo Điều 189, đơn khởi kiện phải có các nội dung chính: ngày, tháng, năm làm đơn; tên Tòa án nhận đơn; tên, nơi cư trú, địa chỉ của người khởi kiện, người bị kiện, người có quyền lợi, nghĩa vụ liên quan; quyền, lợi ích hợp pháp bị xâm phạm và những yêu cầu cụ thể đề nghị Tòa án giải quyết. Kèm theo đơn, người khởi kiện phải gửi các tài liệu, chứng cứ chứng minh cho yêu cầu của mình là có căn cứ và hợp pháp.
+
+## Trình tự nộp đơn và thụ lý
+
+Người khởi kiện có thể nộp đơn trực tiếp tại Tòa án, gửi qua dịch vụ bưu chính hoặc gửi trực tuyến qua Cổng dịch vụ công của Tòa án. Sau khi nhận đơn, Tòa án xem xét và có thể yêu cầu sửa đổi, bổ sung đơn, trả lại đơn hoặc tiến hành thụ lý.
+
+Theo Điều 195, khi vụ án thuộc thẩm quyền, Thẩm phán dự tính số tiền tạm ứng án phí và thông báo cho người khởi kiện nộp. Người khởi kiện nộp tạm ứng án phí trong thời hạn 07 ngày kể từ ngày nhận được giấy báo; Tòa án thụ lý vụ án kể từ ngày người khởi kiện nộp biên lai thu tiền tạm ứng án phí (trường hợp được miễn hoặc không phải nộp thì Tòa án thụ lý khi nhận được đơn và tài liệu kèm theo).
+
+## Án phí và thời hiệu
+
+Theo Nghị quyết 326/2016/UBTVQH14, án phí dân sự sơ thẩm đối với vụ việc không có giá ngạch là 300.000 đồng (riêng tranh chấp kinh doanh, thương mại là 3.000.000 đồng). Đối với vụ việc có giá ngạch, án phí được tính lũy tiến theo giá trị tài sản tranh chấp. Tiền tạm ứng án phí đối với vụ án có giá ngạch bằng 50% mức án phí mà Tòa án dự tính.
+
+Về thời hiệu, cần lưu ý một số mốc: thời hiệu khởi kiện tranh chấp hợp đồng là 03 năm, bồi thường thiệt hại ngoài hợp đồng là 03 năm kể từ ngày người có quyền biết hoặc phải biết quyền, lợi ích của mình bị xâm phạm (theo Bộ luật Dân sự 2015). Tòa án chỉ áp dụng quy định về thời hiệu khi có yêu cầu của một bên trước khi Tòa án cấp sơ thẩm ra bản án.
+
+## Khuyến nghị từ NTVLaw
+
+Chuẩn bị đầy đủ chứng cứ ngay từ đầu, xác định đúng Tòa án có thẩm quyền và nộp tạm ứng án phí đúng hạn là những yếu tố quyết định để vụ án được thụ lý thuận lợi. NTVLaw hỗ trợ khách hàng đánh giá khả năng thắng kiện, soạn đơn khởi kiện, thu thập chứng cứ và tham gia tố tụng. Quý khách hàng cần tư vấn vui lòng liên hệ hotline 0938 676 864.`,
+    category: "toa-an",
+    author: "LS. Nguyễn Thế Vũ",
+    published_at: "2026-12-08",
+    image: "/kien-thuc/thu-tuc-khoi-kien-dan-su.jpg",
+  },
+  {
+    id: "27",
+    slug: "thu-tuc-khang-cao-khang-nghi-ban-an-so-tham",
+    title: "Kháng cáo, kháng nghị bản án sơ thẩm: Thời hạn và thủ tục phúc thẩm",
+    excerpt:
+      "Đương sự có quyền kháng cáo bản án sơ thẩm chưa có hiệu lực trong thời hạn 15 ngày kể từ ngày tuyên án; Viện kiểm sát có quyền kháng nghị. Bài viết hướng dẫn thủ tục phúc thẩm theo Bộ luật Tố tụng dân sự 2015 và mô hình Tòa án mới từ 01/7/2025.",
+    content: `Khi không đồng ý với bản án, quyết định sơ thẩm, đương sự có quyền kháng cáo để yêu cầu Tòa án cấp trên xét xử lại. Nắm vững thời hạn và thủ tục kháng cáo là điều kiện tiên quyết để bảo vệ quyền lợi ở giai đoạn phúc thẩm.
+
+## Phúc thẩm là gì
+
+Phúc thẩm là việc Tòa án cấp trên trực tiếp xét xử lại vụ án mà bản án, quyết định sơ thẩm chưa có hiệu lực pháp luật bị kháng cáo hoặc kháng nghị. Theo mô hình tổ chức Tòa án từ ngày 01/7/2025, bản án sơ thẩm do Tòa án nhân dân khu vực tuyên sẽ do Tòa án nhân dân cấp tỉnh xét xử phúc thẩm khi có kháng cáo, kháng nghị.
+
+## Ai có quyền kháng cáo, ai kháng nghị
+
+Theo Điều 271 Bộ luật Tố tụng dân sự 2015, đương sự, người đại diện hợp pháp của đương sự, cơ quan, tổ chức, cá nhân khởi kiện có quyền kháng cáo bản án, quyết định tạm đình chỉ, đình chỉ giải quyết vụ án của Tòa án cấp sơ thẩm để yêu cầu Tòa án cấp phúc thẩm giải quyết lại.
+
+Bên cạnh quyền kháng cáo của đương sự, Viện kiểm sát có quyền kháng nghị. Theo mô hình mới, bản án do Tòa án nhân dân khu vực tuyên thì Viện kiểm sát cùng cấp là Viện kiểm sát khu vực, Viện kiểm sát cấp trên trực tiếp là Viện kiểm sát cấp tỉnh có quyền kháng nghị theo thẩm quyền.
+
+## Thời hạn kháng cáo, kháng nghị
+
+Đây là nội dung quan trọng nhất cần ghi nhớ:
+
+- Thời hạn kháng cáo đối với bản án sơ thẩm là 15 ngày kể từ ngày tuyên án. Đối với đương sự không có mặt tại phiên tòa hoặc không có mặt khi tuyên án thì thời hạn tính từ ngày họ nhận được bản án hoặc bản án được niêm yết;
+- Thời hạn kháng cáo đối với quyết định tạm đình chỉ, đình chỉ giải quyết vụ án là 07 ngày kể từ ngày đương sự nhận được quyết định hoặc kể từ ngày quyết định được niêm yết;
+- Thời hạn kháng nghị của Viện kiểm sát cùng cấp đối với bản án sơ thẩm là 15 ngày, của Viện kiểm sát cấp trên trực tiếp là 01 tháng kể từ ngày tuyên án.
+
+Trường hợp kháng cáo quá hạn, theo Điều 275, có thể được xem xét chấp nhận nếu có lý do chính đáng.
+
+## Cách nộp đơn kháng cáo
+
+Một điểm người dân thường nhầm lẫn: đơn kháng cáo được nộp tại Tòa án đã xét xử sơ thẩm (tức Tòa án nhân dân khu vực đã ra bản án), chứ không nộp thẳng lên Tòa án cấp phúc thẩm. Tòa án sơ thẩm kiểm tra rồi chuyển hồ sơ lên Tòa án nhân dân cấp tỉnh để xét xử phúc thẩm. Như vậy, cần phân biệt "nơi nộp đơn kháng cáo" (Tòa án khu vực) và "nơi xét xử phúc thẩm" (Tòa án cấp tỉnh).
+
+Khi gửi đơn kháng cáo qua dịch vụ bưu chính, ngày kháng cáo được xác định theo ngày đóng dấu của tổ chức bưu chính nơi gửi. Vì vậy, nên giữ lại biên lai, vận đơn để chứng minh đã nộp đơn đúng hạn.
+
+## Hậu quả của kháng cáo, kháng nghị
+
+Phần bản án, quyết định sơ thẩm bị kháng cáo, kháng nghị thì chưa được đưa ra thi hành, trừ trường hợp pháp luật quy định cho thi hành ngay. Phần bản án, quyết định không bị kháng cáo, kháng nghị thì có hiệu lực pháp luật và được thi hành. Tòa án cấp phúc thẩm chỉ xem xét lại phần của bản án, quyết định sơ thẩm có kháng cáo, kháng nghị hoặc có liên quan đến việc xem xét nội dung kháng cáo, kháng nghị. Do đó, đương sự cần cân nhắc kháng cáo toàn bộ hay chỉ một phần bản án.
+
+## Án phí phúc thẩm
+
+Theo Nghị quyết 326/2016/UBTVQH14, án phí phúc thẩm là mức cố định, không tính theo giá ngạch. Người kháng cáo phải nộp tạm ứng án phí phúc thẩm theo thông báo của Tòa án. Về nghĩa vụ chịu án phí, người kháng cáo phải chịu án phí phúc thẩm nếu Tòa án cấp phúc thẩm giữ nguyên bản án sơ thẩm; nếu bản án sơ thẩm bị sửa hoặc bị hủy thì người kháng cáo không phải chịu án phí phúc thẩm.
+
+## Khuyến nghị từ NTVLaw
+
+Thời hạn kháng cáo 15 ngày là rất ngắn và dễ bị bỏ lỡ. Ngay khi nhận được bản án sơ thẩm, đương sự nên khẩn trương đánh giá căn cứ kháng cáo và chuẩn bị đơn. NTVLaw hỗ trợ khách hàng đánh giá bản án sơ thẩm, soạn đơn kháng cáo và tham gia bảo vệ quyền lợi tại phiên tòa phúc thẩm. Quý khách hàng cần tư vấn vui lòng liên hệ hotline 0938 676 864.`,
+    category: "toa-an",
+    author: "LS. Nguyễn Thế Vũ",
+    published_at: "2026-12-05",
+    image: "/kien-thuc/thu-tuc-khang-cao-phuc-tham.jpg",
+  },
+  {
+    id: "28",
+    slug: "lap-di-chuc-hop-phap-chia-thua-ke",
+    title: "Lập di chúc hợp pháp và chia thừa kế: Những quy định cần biết",
+    excerpt:
+      "Di chúc chỉ có hiệu lực khi đáp ứng điều kiện về người lập, tính tự nguyện, nội dung và hình thức theo Bộ luật Dân sự 2015. Khi không có di chúc hợp pháp, di sản được chia theo pháp luật theo ba hàng thừa kế.",
+    content: `Lập di chúc và chia thừa kế là vấn đề gắn liền với mỗi gia đình. Việc hiểu đúng điều kiện để di chúc hợp pháp và thứ tự chia thừa kế theo pháp luật giúp bảo vệ ý nguyện của người để lại di sản và hạn chế tranh chấp giữa những người thừa kế.
+
+## Ai được lập di chúc và điều kiện hợp pháp
+
+Theo Điều 625 Bộ luật Dân sự 2015 (Luật số 91/2015/QH13), người thành niên, minh mẫn, sáng suốt trong khi lập di chúc, không bị lừa dối, đe dọa, cưỡng ép có quyền lập di chúc. Người từ đủ 15 tuổi đến chưa đủ 18 tuổi được lập di chúc nếu được cha, mẹ hoặc người giám hộ đồng ý về việc lập di chúc.
+
+Điều 630 quy định di chúc hợp pháp phải đáp ứng: người lập di chúc minh mẫn, sáng suốt, không bị lừa dối, đe dọa, cưỡng ép; nội dung không vi phạm điều cấm của luật, không trái đạo đức xã hội; hình thức không trái quy định của luật. Lưu ý một số trường hợp đặc biệt: di chúc của người bị hạn chế về thể chất hoặc của người không biết chữ phải được người làm chứng lập thành văn bản và có công chứng hoặc chứng thực.
+
+## Các hình thức di chúc
+
+Theo Điều 627, di chúc phải được lập thành văn bản; nếu không thể lập được di chúc bằng văn bản thì có thể di chúc miệng. Điều 628 quy định di chúc bằng văn bản gồm bốn loại: di chúc không có người làm chứng; di chúc có người làm chứng; di chúc có công chứng; di chúc có chứng thực.
+
+Đối với di chúc miệng (Điều 629), chỉ áp dụng khi tính mạng một người bị cái chết đe dọa và không thể lập di chúc bằng văn bản. Di chúc miệng được coi là hợp pháp nếu người lập thể hiện ý chí cuối cùng trước mặt ít nhất hai người làm chứng, và ngay sau đó những người làm chứng ghi chép lại, cùng ký tên hoặc điểm chỉ; trong thời hạn 05 ngày làm việc, di chúc phải được công chứng viên hoặc cơ quan có thẩm quyền chứng thực xác nhận chữ ký hoặc điểm chỉ của người làm chứng. Sau 03 tháng kể từ thời điểm lập di chúc miệng mà người đó còn sống, minh mẫn, sáng suốt thì di chúc miệng mặc nhiên bị hủy bỏ.
+
+Di chúc viết tay không công chứng, chứng thực vẫn có thể hợp pháp nếu đáp ứng các điều kiện về nội dung và hình thức, nhưng dễ bị tranh chấp về tính xác thực. Vì vậy, nên công chứng hoặc chứng thực để tăng giá trị chứng cứ.
+
+## Người thừa kế không phụ thuộc vào nội dung di chúc
+
+Đây là quy định quan trọng tại Điều 644. Những người sau đây vẫn được hưởng phần di sản bằng hai phần ba suất của một người thừa kế theo pháp luật, ngay cả khi không được người lập di chúc cho hưởng hoặc chỉ cho hưởng phần ít hơn: con chưa thành niên, cha, mẹ, vợ, chồng; con thành niên mà không có khả năng lao động. Quy định này nhằm bảo vệ những người thân phụ thuộc, trừ trường hợp họ từ chối nhận di sản hoặc không có quyền hưởng di sản theo luật.
+
+## Chia thừa kế theo pháp luật
+
+Khi không có di chúc, di chúc không hợp pháp, hoặc người thừa kế theo di chúc không còn, di sản được chia theo pháp luật theo Điều 650 và Điều 651. Những người thừa kế theo pháp luật được quy định theo ba hàng:
+
+- Hàng thừa kế thứ nhất: vợ, chồng, cha đẻ, mẹ đẻ, cha nuôi, mẹ nuôi, con đẻ, con nuôi của người chết;
+- Hàng thừa kế thứ hai: ông nội, bà nội, ông ngoại, bà ngoại, anh ruột, chị ruột, em ruột của người chết; cháu ruột của người chết mà người chết là ông nội, bà nội, ông ngoại, bà ngoại;
+- Hàng thừa kế thứ ba: cụ nội, cụ ngoại; bác ruột, chú ruột, cậu ruột, cô ruột, dì ruột; cháu ruột, chắt ruột theo quan hệ luật định.
+
+Những người thừa kế cùng hàng được hưởng phần di sản bằng nhau. Người ở hàng thừa kế sau chỉ được hưởng thừa kế nếu không còn ai ở hàng thừa kế trước do đã chết, không có quyền hưởng, bị truất quyền hoặc từ chối nhận di sản.
+
+## Thời hiệu thừa kế
+
+Theo Điều 623, thời hiệu để người thừa kế yêu cầu chia di sản là 30 năm đối với bất động sản và 10 năm đối với động sản, kể từ thời điểm mở thừa kế. Hết thời hạn này thì di sản thuộc về người thừa kế đang quản lý di sản đó. Thời hiệu để người thừa kế yêu cầu xác nhận hoặc bác bỏ quyền thừa kế của người khác là 10 năm kể từ thời điểm mở thừa kế. Nhiều tranh chấp đất đai kéo dài nhiều thế hệ dễ bỏ lỡ các mốc thời hiệu này.
+
+## Khuyến nghị từ NTVLaw
+
+Để di chúc phát huy hiệu lực và tránh tranh chấp, nên lập di chúc rõ ràng về nội dung, bảo đảm đúng hình thức và cân nhắc công chứng, chứng thực. Khi chia thừa kế, cần xác định đúng di sản, hàng thừa kế và thời hiệu. NTVLaw hỗ trợ khách hàng soạn thảo di chúc, tư vấn và giải quyết tranh chấp thừa kế. Quý khách hàng cần tư vấn vui lòng liên hệ hotline 0938 676 864.`,
+    category: "dan-su",
+    author: "LS. Nguyễn Thế Vũ",
+    published_at: "2026-12-03",
+    image: "/kien-thuc/lap-di-chuc-chia-thua-ke.jpg",
+  },
+  {
+    id: "29",
+    slug: "thu-tuc-cong-chung-hop-dong-giao-dich-2025",
+    title: "Thủ tục công chứng hợp đồng, giao dịch theo Luật Công chứng 2024",
+    excerpt:
+      "Luật Công chứng 2024 có hiệu lực từ 01/7/2025 bổ sung chế định công chứng điện tử và khẳng định giá trị chứng cứ của văn bản công chứng. Nhiều giao dịch về nhà đất vẫn bắt buộc công chứng hoặc chứng thực.",
+    content: `Công chứng là một bước pháp lý quan trọng bảo đảm an toàn cho các hợp đồng, giao dịch. Luật Công chứng 2024 đã thay thế Luật Công chứng 2014 với nhiều điểm mới, trong đó đáng chú ý nhất là chế định công chứng điện tử.
+
+## Luật Công chứng 2024 và giá trị pháp lý của văn bản công chứng
+
+Luật Công chứng 2024 (Luật số 46/2024/QH15) có hiệu lực từ ngày 01/7/2025, thay thế Luật Công chứng 2014. Theo Điều 6, văn bản công chứng có hiệu lực kể từ thời điểm được công chứng viên ký và tổ chức hành nghề công chứng đóng dấu. Hợp đồng, giao dịch được công chứng có giá trị thực hiện đối với các bên liên quan; đồng thời có giá trị chứng cứ: những tình tiết, sự kiện trong văn bản công chứng không phải chứng minh, trừ trường hợp bị Tòa án tuyên bố là vô hiệu.
+
+Chính giá trị chứng cứ này là lý do nên công chứng hợp đồng ngay cả khi pháp luật không bắt buộc: khi xảy ra tranh chấp, các tình tiết đã được công chứng không phải chứng minh lại, tạo lợi thế lớn cho các bên.
+
+## Một số điểm mới nổi bật
+
+Luật Công chứng 2024 có nhiều điểm mới đáng chú ý:
+
+- Bổ sung chế định công chứng điện tử, áp dụng từ 01/7/2025, với hai hình thức là công chứng điện tử trực tiếp (các bên ký trước mặt công chứng viên và được chứng nhận bằng chữ ký số) và công chứng điện tử trực tuyến (các bên giao kết tại các địa điểm khác nhau dưới sự chứng kiến trực tuyến của công chứng viên);
+- Bảo hiểm trách nhiệm nghề nghiệp của công chứng viên là loại hình bảo hiểm bắt buộc;
+- Quy định về độ tuổi hành nghề của công chứng viên và các điều khoản chuyển tiếp;
+- Chuyển việc chứng nhận bản dịch sang hình thức chứng thực chữ ký người dịch.
+
+Công chứng điện tử trực tuyến mở ra khả năng công chứng từ xa, hữu ích cho khách hàng ở xa hoặc ở nước ngoài, song điều kiện và phạm vi áp dụng cụ thể được hướng dẫn bởi văn bản dưới luật.
+
+## Phân biệt công chứng và chứng thực
+
+Nhiều người nhầm lẫn giữa công chứng và chứng thực:
+
+- Công chứng do công chứng viên của tổ chức hành nghề công chứng (Phòng công chứng, Văn phòng công chứng) thực hiện; chứng nhận tính xác thực, hợp pháp của nội dung hợp đồng, giao dịch; công chứng viên chịu trách nhiệm về nội dung và văn bản công chứng có giá trị chứng cứ;
+- Chứng thực do cơ quan nhà nước có thẩm quyền thực hiện; chủ yếu xác nhận bản sao đúng với bản chính, chữ ký đúng là của người ký, thời gian, địa điểm giao kết, mà không chịu trách nhiệm về nội dung của giao dịch.
+
+Từ ngày 01/7/2025, cùng với việc tổ chức chính quyền địa phương hai cấp, Ủy ban nhân dân cấp xã có thẩm quyền chứng thực hợp đồng, giao dịch, bản sao, chữ ký theo quy định. Khi nêu địa chỉ, tên cơ quan trong hồ sơ, cần sử dụng tên đơn vị hành chính cấp xã, phường mới.
+
+## Những giao dịch bắt buộc công chứng, chứng thực
+
+Việc một giao dịch có bắt buộc công chứng hay không do pháp luật chuyên ngành quy định, chủ yếu là pháp luật đất đai và nhà ở. Theo quy định hiện hành, các hợp đồng chuyển nhượng, tặng cho, thế chấp, góp vốn bằng quyền sử dụng đất (hoặc quyền sử dụng đất và tài sản gắn liền với đất) giữa cá nhân với nhau phải được công chứng hoặc chứng thực; hợp đồng mua bán, tặng cho nhà ở giữa cá nhân cũng thuộc diện này. Trường hợp một bên là tổ chức kinh doanh bất động sản thì việc công chứng, chứng thực thực hiện theo yêu cầu của các bên.
+
+## Cập nhật: Luật Công chứng sửa đổi có hiệu lực từ 01/01/2027
+
+Người đọc cần lưu ý, Luật sửa đổi, bổ sung một số điều của Luật Công chứng (Luật số 04/2026/QH16) có hiệu lực từ ngày 01/01/2027, theo hướng thu hẹp phạm vi một số giao dịch bắt buộc công chứng và điều chỉnh một số nội dung liên quan. Vì vậy, khi thực hiện giao dịch, các bên nên cập nhật quy định tại thời điểm giao kết. Tính đến hiện tại, quy định đang áp dụng vẫn là Luật Công chứng 2024.
+
+## Khuyến nghị từ NTVLaw
+
+Công chứng hợp đồng không chỉ là thủ tục bắt buộc trong nhiều trường hợp mà còn là biện pháp bảo vệ quyền lợi nhờ giá trị chứng cứ của văn bản công chứng. NTVLaw hỗ trợ khách hàng soạn thảo, rà soát hợp đồng, tư vấn về yêu cầu công chứng, chứng thực đối với từng loại giao dịch. Quý khách hàng cần tư vấn vui lòng liên hệ hotline 0938 676 864.`,
+    category: "dan-su",
+    author: "LS. Nguyễn Thế Vũ",
+    published_at: "2026-12-01",
+    image: "/kien-thuc/thu-tuc-cong-chung-2024.jpg",
+  },
+  {
+    id: "30",
+    slug: "thu-tuc-chuyen-nhuong-quyen-su-dung-dat-mua-ban-nha-dat",
+    title: "Thủ tục chuyển nhượng quyền sử dụng đất, mua bán nhà đất",
+    excerpt:
+      "Giao dịch chuyển nhượng quyền sử dụng đất giữa cá nhân phải đáp ứng điều kiện theo Luật Đất đai 2024, bắt buộc công chứng hoặc chứng thực và thực hiện đăng ký biến động. Bài viết hướng dẫn trình tự, thuế phí và những rủi ro cần tránh.",
+    content: `Mua bán, chuyển nhượng nhà đất là giao dịch có giá trị lớn và tiềm ẩn nhiều rủi ro pháp lý. Nắm rõ điều kiện, trình tự và nghĩa vụ tài chính giúp các bên thực hiện giao dịch an toàn, tránh tranh chấp về sau.
+
+## Điều kiện để được chuyển nhượng
+
+Theo Điều 45 Luật Đất đai 2024 (Luật số 31/2024/QH15), người sử dụng đất được thực hiện quyền chuyển nhượng khi có đủ các điều kiện: có Giấy chứng nhận quyền sử dụng đất (trừ một số trường hợp luật định); đất không có tranh chấp hoặc tranh chấp đã được giải quyết bằng bản án, quyết định đã có hiệu lực; quyền sử dụng đất không bị kê biên, không bị áp dụng biện pháp khác để bảo đảm thi hành án; đất còn trong thời hạn sử dụng; và quyền sử dụng đất không bị áp dụng biện pháp khẩn cấp tạm thời.
+
+## Hợp đồng phải công chứng hoặc chứng thực
+
+Theo quy định của Luật Đất đai 2024, hợp đồng chuyển nhượng quyền sử dụng đất, quyền sử dụng đất và tài sản gắn liền với đất giữa cá nhân với nhau phải được công chứng hoặc chứng thực. Trường hợp một bên hoặc các bên là tổ chức kinh doanh bất động sản thì việc công chứng, chứng thực thực hiện theo yêu cầu của các bên.
+
+## Trình tự thực hiện
+
+Giao dịch chuyển nhượng nhà đất thường gồm ba bước chính:
+
+- Công chứng hoặc chứng thực hợp đồng chuyển nhượng tại tổ chức hành nghề công chứng hoặc Ủy ban nhân dân cấp xã;
+- Kê khai và nộp thuế, phí liên quan đến giao dịch;
+- Nộp hồ sơ đăng ký biến động (sang tên) và nhận Giấy chứng nhận đã cập nhật thông tin người sử dụng đất mới.
+
+Hồ sơ đăng ký biến động cơ bản gồm đơn đăng ký biến động theo mẫu, hợp đồng chuyển nhượng đã được công chứng, chứng thực, bản gốc Giấy chứng nhận, cùng tờ khai thuế, lệ phí và giấy tờ nhân thân của các bên.
+
+## Các khoản thuế, phí phải nộp
+
+Khi chuyển nhượng nhà đất, các bên có nghĩa vụ nộp:
+
+- Thuế thu nhập cá nhân: 2% trên giá chuyển nhượng. Giao dịch chuyển nhượng bất động sản giữa những người có quan hệ thân thích theo quy định (như giữa vợ với chồng, cha mẹ với con…) thuộc trường hợp được miễn thuế;
+- Lệ phí trước bạ: 0,5% tính trên giá tính lệ phí trước bạ theo quy định;
+- Phí thẩm định hồ sơ và lệ phí cấp Giấy chứng nhận: do Hội đồng nhân dân cấp tỉnh quy định, nên mức thu khác nhau giữa các địa phương.
+
+Các bên nên thỏa thuận rõ trong hợp đồng về việc ai chịu khoản thuế, phí nào. Việc kê khai giá chuyển nhượng thấp hơn giá thực tế nhằm giảm thuế là hành vi có rủi ro pháp lý, có thể bị truy thu và xử phạt về thuế; đồng thời, nếu xảy ra tranh chấp, Tòa án xử lý theo giá ghi trong hợp đồng khiến bên mua chịu thiệt.
+
+## Thời gian giải quyết và nơi nộp hồ sơ
+
+Thời gian giải quyết thủ tục đăng ký biến động khi chuyển nhượng quyền sử dụng đất theo quy định là không quá 10 ngày làm việc, không tính thời gian thực hiện nghĩa vụ tài chính của người sử dụng đất. Từ ngày 01/7/2025, cùng với việc tổ chức chính quyền địa phương hai cấp, người dân nộp hồ sơ tại bộ phận một cửa, Văn phòng đăng ký đất đai hoặc chi nhánh theo quy định, hoặc nộp qua cổng dịch vụ công trực tuyến.
+
+## Những rủi ro cần tránh
+
+- Mua bán bằng giấy viết tay không công chứng: hợp đồng chuyển nhượng giữa cá nhân bắt buộc công chứng hoặc chứng thực; giao dịch bằng giấy tay không được cơ quan đăng ký đất đai sang tên, bên mua không có đầy đủ quyền pháp lý và rủi ro tranh chấp rất cao;
+- Không kiểm tra quy hoạch trước khi đặt cọc: cần tra cứu thửa đất có thuộc quy hoạch, có thông báo thu hồi, có nằm trong hành lang bảo vệ công trình hay không;
+- Đặt cọc thiếu chặt chẽ: nên lập hợp đồng đặt cọc rõ số tiền, thời hạn ký hợp đồng công chứng và điều khoản phạt cọc; hạn chế đặt cọc số tiền lớn khi chưa kiểm tra xong tình trạng pháp lý;
+- Không kiểm tra tình trạng "sạch" của thửa đất: cần xác minh Giấy chứng nhận thật, đất không đang thế chấp, không bị kê biên, không tranh chấp và còn thời hạn sử dụng.
+
+## Khuyến nghị từ NTVLaw
+
+Kiểm tra pháp lý kỹ lưỡng trước khi đặt cọc và thực hiện đúng trình tự công chứng, nộp thuế, sang tên là cách tốt nhất để bảo đảm an toàn cho giao dịch nhà đất. NTVLaw hỗ trợ khách hàng kiểm tra pháp lý thửa đất, soạn thảo hợp đồng đặt cọc, hợp đồng chuyển nhượng và thực hiện thủ tục sang tên. Quý khách hàng cần tư vấn vui lòng liên hệ hotline 0938 676 864.`,
+    category: "dat-dai",
+    author: "LS. Nguyễn Thế Vũ",
+    published_at: "2026-11-28",
+    image: "/kien-thuc/thu-tuc-chuyen-nhuong-nha-dat.jpg",
+  },
+  {
+    id: "31",
+    slug: "ho-kinh-doanh-chuyen-doi-thanh-doanh-nghiep-2026",
+    title: "Hộ kinh doanh chuyển đổi thành doanh nghiệp năm 2026: Thủ tục và ưu đãi",
+    excerpt:
+      "Từ 01/01/2026, chính sách bỏ thuế khoán và bỏ lệ phí môn bài cùng nhiều ưu đãi khuyến khích hộ kinh doanh chuyển đổi thành doanh nghiệp. Bài viết phân tích lợi ích, loại hình phù hợp và thủ tục chuyển đổi.",
+    content: `Năm 2026 đánh dấu nhiều thay đổi về chính sách thuế đối với hộ kinh doanh, đồng thời mở ra các ưu đãi khuyến khích hộ kinh doanh "lớn lên" thành doanh nghiệp. Đây là thời điểm nhiều hộ kinh doanh cân nhắc chuyển đổi mô hình hoạt động.
+
+## Bối cảnh năm 2026
+
+Thực hiện chủ trương phát triển kinh tế tư nhân, Nghị quyết 198/2025/QH15 của Quốc hội về một số cơ chế, chính sách đặc biệt phát triển kinh tế tư nhân đã đặt ra nhiều chính sách quan trọng, trong đó có việc chấm dứt phương thức thuế khoán đối với hộ kinh doanh, cá nhân kinh doanh từ ngày 01/01/2026 (chuyển sang tự kê khai, nộp thuế theo quy định), và chấm dứt việc thu, nộp lệ phí môn bài từ ngày 01/01/2026.
+
+Việc bỏ thuế khoán đòi hỏi hộ kinh doanh phải minh bạch hóa sổ sách, kê khai doanh thu, chi phí. Trong bối cảnh đó, chuyển đổi thành doanh nghiệp là hướng đi được khuyến khích và đi kèm nhiều ưu đãi.
+
+## Vì sao nên cân nhắc chuyển đổi
+
+Hộ kinh doanh và doanh nghiệp tư nhân chịu trách nhiệm vô hạn bằng toàn bộ tài sản của chủ. Khi hoạt động mở rộng, nhu cầu xuất hóa đơn giá trị gia tăng, huy động vốn, mở chi nhánh và giới hạn rủi ro trở nên cấp thiết. Chuyển đổi lên mô hình công ty trách nhiệm hữu hạn giúp chủ sở hữu giới hạn trách nhiệm trong phạm vi vốn góp, đây là lý do pháp lý cốt lõi để chuyển đổi chứ không chỉ là "đổi tên".
+
+## Chọn loại hình doanh nghiệp phù hợp
+
+Theo Luật Doanh nghiệp 2020 (Luật số 59/2020/QH14, được sửa đổi, bổ sung bởi Luật số 76/2025/QH15), hộ kinh doanh có thể cân nhắc các loại hình:
+
+- Doanh nghiệp tư nhân: do một cá nhân làm chủ, chịu trách nhiệm vô hạn, gần với mô hình hộ kinh doanh nhất;
+- Công ty trách nhiệm hữu hạn một thành viên: do một tổ chức hoặc một cá nhân làm chủ, chịu trách nhiệm hữu hạn trong phạm vi vốn điều lệ;
+- Công ty trách nhiệm hữu hạn hai thành viên trở lên: có từ 2 đến 50 thành viên, phù hợp khi có nhiều người cùng góp vốn.
+
+Việc lựa chọn loại hình nên căn cứ vào số lượng người góp vốn, nhu cầu giới hạn trách nhiệm và định hướng phát triển.
+
+## Thủ tục chuyển đổi và cơ quan tiếp nhận
+
+Thủ tục đăng ký thành lập doanh nghiệp trên cơ sở chuyển đổi từ hộ kinh doanh được thực hiện theo pháp luật về đăng ký doanh nghiệp. Hồ sơ cơ bản gồm hồ sơ đăng ký thành lập doanh nghiệp tương ứng với loại hình lựa chọn và bản sao Giấy chứng nhận đăng ký hộ kinh doanh. Nguyên tắc chung là hộ kinh doanh chấm dứt hoạt động kể từ thời điểm doanh nghiệp chuyển đổi được cấp Giấy chứng nhận đăng ký doanh nghiệp.
+
+Sau khi sắp xếp lại bộ máy, cơ quan đăng ký kinh doanh đối với doanh nghiệp là Phòng Đăng ký kinh doanh thuộc Sở Tài chính cấp tỉnh. Do quy định về tổ chức bộ máy và đăng ký kinh doanh có thể tiếp tục được điều chỉnh, các bên nên tra cứu trên Cổng thông tin quốc gia về đăng ký doanh nghiệp hoặc liên hệ cơ quan tại địa phương để xác nhận nơi nộp hồ sơ.
+
+## Các ưu đãi khi chuyển đổi
+
+Pháp luật dành nhiều chính sách hỗ trợ cho doanh nghiệp nhỏ và vừa chuyển đổi từ hộ kinh doanh. Theo Luật Hỗ trợ doanh nghiệp nhỏ và vừa 2017 (Luật số 04/2017/QH14) và Nghị định 80/2021/NĐ-CP, điều kiện để được hưởng hỗ trợ là hộ kinh doanh đã đăng ký và hoạt động liên tục ít nhất 01 năm tính đến ngày được cấp Giấy chứng nhận đăng ký doanh nghiệp lần đầu. Các hỗ trợ gồm: tư vấn, hướng dẫn miễn phí về hồ sơ, thủ tục thành lập doanh nghiệp; miễn lệ phí đăng ký doanh nghiệp và phí công bố nội dung đăng ký doanh nghiệp lần đầu; miễn phí thẩm định, lệ phí cấp phép lần đầu đối với ngành, nghề kinh doanh có điều kiện; tư vấn, hướng dẫn miễn phí về thủ tục hành chính thuế và chế độ kế toán trong thời hạn nhất định.
+
+Về thuế thu nhập doanh nghiệp, pháp luật hiện hành có chính sách miễn thuế thu nhập doanh nghiệp cho doanh nghiệp thành lập mới từ hộ kinh doanh trong một thời gian theo quy định. Do có nhiều căn cứ ưu đãi với điều kiện áp dụng khác nhau, doanh nghiệp nên trao đổi với cơ quan thuế để xác định chính sách áp dụng phù hợp cho trường hợp của mình. Ngoài ra, từ 01/01/2026, việc bỏ lệ phí môn bài áp dụng chung cho mọi đối tượng.
+
+## Nghĩa vụ kế toán, thuế sau chuyển đổi
+
+Sau khi chuyển đổi, doanh nghiệp phải thực hiện chế độ kế toán, sử dụng hóa đơn điện tử, kê khai thuế thu nhập doanh nghiệp, thuế giá trị gia tăng và tham gia bảo hiểm xã hội bắt buộc cho người lao động. Gánh nặng tuân thủ tăng lên so với mô hình hộ kinh doanh, song cũng có các công cụ hỗ trợ như nền tảng số, phần mềm kế toán dùng chung theo chính sách hỗ trợ. Trước khi đóng mã số thuế hộ kinh doanh, cần hoàn tất nghĩa vụ quyết toán thuế và xử lý hóa đơn, hàng tồn.
+
+## Khuyến nghị từ NTVLaw
+
+Chuyển đổi từ hộ kinh doanh thành doanh nghiệp là bước đi phù hợp xu hướng, nhưng cần chuẩn bị kỹ về loại hình, thủ tục và năng lực tuân thủ kế toán, thuế. NTVLaw hỗ trợ khách hàng tư vấn lựa chọn loại hình, thực hiện thủ tục chuyển đổi, đăng ký doanh nghiệp và tư vấn tuân thủ sau chuyển đổi. Quý khách hàng cần tư vấn vui lòng liên hệ hotline 0938 676 864.`,
+    category: "doanh-nghiep",
+    author: "LS. Nguyễn Thế Vũ",
+    published_at: "2026-11-25",
+    image: "/kien-thuc/ho-kinh-doanh-len-doanh-nghiep.jpg",
   },
 ];
 
