@@ -54,6 +54,31 @@ body {
 .prose-legal {
   color: var(--color-ink);
   line-height: 1.8;
+  /* Canh đều hai bên cho toàn bộ nội dung văn bản. */
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Tiêu đề mục bên trong nội dung: đồng nhất CỠ CHỮ với phần thân (1rem),
+   chỉ in đậm vừa phải (semibold) để phân mục, canh trái để không bị kéo
+   giãn như đoạn văn justify. Ghi đè các lớp text-xl/text-lg/font-bold cũ. */
+.prose-legal h2,
+.prose-legal h3,
+.prose-legal h4 {
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.6;
+  text-align: left;
+  margin-top: 1.75rem;
+}
+
+/* Khoảng cách đồng nhất giữa các khối nội dung liền kề. */
+.prose-legal > * + * {
+  margin-top: 1.1rem;
+}
+
+.prose-legal > :is(h2, h3, h4):first-child {
+  margin-top: 0;
 }
 
 /* Chữ chạy ngang cho thanh "Tin mới" — trượt từ mép phải sang hết mép
@@ -71,6 +96,3 @@ body {
   animation: marquee var(--marquee-duration, 14s) linear 1;
 }
 
-.prose-legal p + p {
-  margin-top: 1.1rem;
-}
