@@ -181,6 +181,34 @@ export const teamMembers: TeamMember[] = [
 
 export const articles: Article[] = [
   {
+    id: "20",
+    slug: "thue-gtgt-8-phan-tram-het-hieu-luc-2026",
+    title:
+      "Thuế GTGT 8% kết thúc ngày 31/12/2026: Doanh nghiệp cần chuẩn bị gì cho năm 2027?",
+    excerpt:
+      "Chính sách giảm thuế GTGT xuống 8% theo Nghị quyết 204/2025/QH15 chỉ áp dụng đến hết ngày 31/12/2026; nếu không gia hạn, thuế suất trở lại 10% từ ngày 01/01/2027.",
+    content:
+      "Chính sách giảm thuế giá trị gia tăng (GTGT) từ 10% xuống 8% theo Nghị quyết số 204/2025/QH15 của Quốc hội chỉ được áp dụng đến hết ngày 31/12/2026. Nếu Quốc hội không ban hành chính sách gia hạn, từ ngày 01/01/2027 các hàng hóa, dịch vụ đang được giảm sẽ trở lại mức thuế suất 10%.\n\n## Căn cứ pháp lý\nNghị quyết số 204/2025/QH15 giảm 2% thuế suất thuế GTGT đối với các nhóm hàng hóa, dịch vụ đang áp dụng mức 10% theo Luật Thuế giá trị gia tăng số 48/2024/QH15, có hiệu lực từ ngày 01/7/2025 đến hết ngày 31/12/2026. Chính phủ đã ban hành Nghị định số 174/2025/NĐ-CP ngày 30/6/2025 để hướng dẫn thực hiện.\n\n## Những nhóm không được giảm\nMột số nhóm hàng hóa, dịch vụ không thuộc diện được giảm và vẫn giữ mức 10%, trong đó có: viễn thông, hoạt động tài chính, ngân hàng, chứng khoán, bảo hiểm, kinh doanh bất động sản, kim loại và sản phẩm từ kim loại, sản phẩm khai khoáng, và hàng hóa, dịch vụ chịu thuế tiêu thụ đặc biệt (trừ xăng).\n\n## Doanh nghiệp cần chuẩn bị gì\n- Rà soát hợp đồng, báo giá và đơn hàng có thời điểm xuất hóa đơn chuyển tiếp qua mốc 31/12/2026 để áp dụng đúng thuế suất\n- Cập nhật phần mềm kế toán, hóa đơn điện tử về mức 10% cho giao dịch phát sinh từ ngày 01/01/2027 nếu không có chính sách gia hạn\n- Lưu ý nguyên tắc thuế suất áp dụng theo thời điểm xuất hóa đơn; hóa đơn lập trong thời gian được giảm thì áp dụng 8%\n- Theo dõi văn bản mới của Quốc hội, Chính phủ về khả năng gia hạn chính sách cho năm 2027\n\n## Khuyến nghị từ NTVLaw\nViệc xác định đúng thời điểm và đối tượng áp dụng thuế suất GTGT ảnh hưởng trực tiếp đến nghĩa vụ thuế và giá trị hợp đồng. NTVLaw hỗ trợ doanh nghiệp rà soát hợp đồng, điều khoản giá và thuế, cũng như xử lý các tình huống hóa đơn chuyển tiếp cuối năm. Quý khách hàng cần tư vấn vui lòng liên hệ hotline 0938 676 864.",
+    category: "thue",
+    author: "LS. Nguyễn Thế Vũ",
+    published_at: "2026-12-20",
+    image: "/kien-thuc/thue-gtgt-8-phan-tram-het-hieu-luc-2026.jpg",
+  },
+  {
+    id: "21",
+    slug: "giam-tru-gia-canh-moi-2026-quyet-toan-tncn",
+    title:
+      "Giảm trừ gia cảnh mới 15,5 triệu đồng/tháng: Lưu ý khi quyết toán thuế TNCN năm 2026",
+    excerpt:
+      "Từ kỳ tính thuế năm 2026, giảm trừ gia cảnh cho bản thân tăng lên 15,5 triệu đồng/tháng và 6,2 triệu đồng/tháng cho mỗi người phụ thuộc theo Nghị quyết 110/2025/UBTVQH15.",
+    content:
+      "Từ kỳ tính thuế năm 2026, mức giảm trừ gia cảnh khi tính thuế thu nhập cá nhân (TNCN) đối với thu nhập từ tiền lương, tiền công được điều chỉnh tăng: 15,5 triệu đồng/tháng cho bản thân người nộp thuế (tương đương 186 triệu đồng/năm) và 6,2 triệu đồng/tháng cho mỗi người phụ thuộc.\n\n## Mức giảm trừ gia cảnh mới\n- Giảm trừ cho bản thân người nộp thuế: 15,5 triệu đồng/tháng (trước đây là 11 triệu đồng/tháng)\n- Giảm trừ cho mỗi người phụ thuộc: 6,2 triệu đồng/tháng (trước đây là 4,4 triệu đồng/tháng)\n- Công thức giảm trừ: 15,5 triệu + 6,2 triệu × số người phụ thuộc\n\n## Căn cứ pháp lý\nMức giảm trừ mới được điều chỉnh theo Nghị quyết số 110/2025/UBTVQH15 của Ủy ban Thường vụ Quốc hội (thông qua ngày 17/10/2025), áp dụng từ kỳ tính thuế năm 2026, thay cho mức cũ tại Nghị quyết số 954/2020/UBTVQH14. Đây là lần điều chỉnh tăng khoảng 41% so với mức giảm trừ trước đó.\n\n## Lưu ý khi quyết toán thuế TNCN năm 2026\n- Kỳ quyết toán thuế TNCN năm 2026 áp dụng mức giảm trừ gia cảnh mới nêu trên\n- Người nộp thuế cần đăng ký người phụ thuộc đúng thời hạn để được tính giảm trừ\n- Doanh nghiệp chi trả thu nhập cần cập nhật mức giảm trừ khi tạm khấu trừ thuế hằng tháng và khi quyết toán thay cho người lao động\n\n## Khuyến nghị từ NTVLaw\nMức giảm trừ gia cảnh tăng giúp giảm nghĩa vụ thuế cho người nộp thuế, nhưng việc kê khai, đăng ký người phụ thuộc và quyết toán vẫn cần thực hiện đúng quy định để tránh rủi ro bị truy thu, xử phạt. NTVLaw hỗ trợ cá nhân và doanh nghiệp về thủ tục đăng ký người phụ thuộc, quyết toán thuế TNCN và xử lý vướng mắc với cơ quan thuế. Liên hệ hotline 0938 676 864 để được tư vấn.",
+    category: "thue",
+    author: "LS. Nguyễn Thế Vũ",
+    published_at: "2026-12-20",
+    image: "/kien-thuc/giam-tru-gia-canh-moi-2026-quyet-toan-tncn.jpg",
+  },
+  {
     id: "18",
     slug: "nghi-dinh-393-2026-lao-dong-nuoc-ngoai",
     title:
