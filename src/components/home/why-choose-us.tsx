@@ -61,7 +61,7 @@ export function WhyChooseUs() {
                 <reason.icon className="h-6 w-6" />
               </span>
               <h3 className="mt-5 text-base font-bold text-ink">{reason.title}</h3>
-              <p className="mt-2 text-sm leading-relaxed text-ink/60">{reason.description}</p>
+              <p className="mt-2 text-justify text-sm leading-relaxed text-ink/60">{reason.description}</p>
             </div>
           ))}
         </div>
