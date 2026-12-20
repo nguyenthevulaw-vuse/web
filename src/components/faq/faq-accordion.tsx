@@ -31,7 +31,7 @@ export function FaqAccordion({ items }: { items: FaqItem[] }) {
               />
             </button>
             {isOpen ? (
-              <div className="px-5 pb-5 text-sm leading-relaxed text-ink/60 sm:px-6">
+              <div className="px-5 pb-5 text-sm leading-relaxed text-ink/60 text-justify sm:px-6">
                 {item.answer}
               </div>
             ) : null}
