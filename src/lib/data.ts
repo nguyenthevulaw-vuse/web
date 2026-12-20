@@ -999,7 +999,7 @@ Nghị định 301/2026/NĐ-CP được ban hành nhằm bổ sung nội dung c�
 
 ## 6 điểm mới nổi bật của Nghị định 301/2026/NĐ-CP
 
-![Quy trình 4 trong 1 thủ tục hành chính liên thông dành cho trẻ em dưới 6 tuổi: đăng ký khai sinh, đăng ký thường trú, thẻ bảo hiểm y tế và cấp thẻ căn cước công dân](/dan-su/khai-sinh-quy-trinh-4-trong-1.jpg =1536x1024)
+![Cha mẹ thực hiện thủ tục hành chính liên thông cho trẻ qua dịch vụ công trực tuyến](/dan-su/khai-sinh-quy-trinh-4-trong-1.jpg =1200x675)
 
 ## 1. Bổ sung thủ tục cấp thẻ căn cước cho trẻ dưới 6 tuổi
 
@@ -1021,7 +1021,7 @@ Khi tiếp nhận hồ sơ khai sinh, Chủ tịch Ủy ban nhân dân cấp xã
 
 Nội dung này cần được hiểu là cơ chế xem xét, giải quyết trong cùng quy trình khi đáp ứng điều kiện theo pháp luật về dân số, không phải khoản hỗ trợ tự động áp dụng cho mọi trường hợp sinh con.
 
-![Hỗ trợ tài chính khi sinh con qua ứng dụng công dân số quốc gia — chính sách của Nhà nước đồng hành cùng gia đình trẻ](/dan-su/khai-sinh-ho-tro-tai-chinh.jpg =1000x1500)
+![Chính sách hỗ trợ tài chính khi sinh con, Nhà nước đồng hành cùng gia đình trẻ](/dan-su/khai-sinh-ho-tro-tai-chinh.jpg =1200x675)
 
 ## 4. Quy định rõ thời hạn giải quyết và trách nhiệm khi chậm trả kết quả
 
