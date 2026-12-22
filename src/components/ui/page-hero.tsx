@@ -9,12 +9,16 @@ export function PageHero({
   description,
   breadcrumb,
   lang = "vi",
+  descriptionEmphasis = false,
 }: {
   eyebrow?: string;
   title: string;
   description?: string;
   breadcrumb: string;
   lang?: Lang;
+  // Căn đều hai bên, bọc ngoặc kép cong và in nghiêng đoạn mô tả (dùng cho
+  // đoạn giới thiệu dưới tiêu đề trang Giới thiệu).
+  descriptionEmphasis?: boolean;
 }) {
   return (
     <section className="relative overflow-hidden bg-white py-16 sm:py-20">
@@ -39,9 +43,21 @@ export function PageHero({
           {title}
         </h1>
         {description ? (
-          <p className="mt-3 max-w-2xl text-sm leading-snug text-ink/60 sm:text-base">
-            {description}
-          </p>
+          descriptionEmphasis ? (
+            <p className="mt-3 max-w-2xl text-justify text-sm italic leading-snug text-ink/60 sm:text-base">
+              <span aria-hidden className="mr-0.5 font-serif text-xl font-bold text-secondary">
+                “
+              </span>
+              {description}
+              <span aria-hidden className="ml-0.5 font-serif text-xl font-bold text-secondary">
+                ”
+              </span>
+            </p>
+          ) : (
+            <p className="mt-3 max-w-2xl text-sm leading-snug text-ink/60 sm:text-base">
+              {description}
+            </p>
+          )
         ) : null}
       </Container>
     </section>

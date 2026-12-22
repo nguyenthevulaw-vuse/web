@@ -25,7 +25,15 @@ export async function generateMetadata({
   const { slug } = await params;
   const member = await getTeamMember(slug);
   if (!member) return {};
-  return { title: member.name, description: member.summary };
+  return {
+    title: member.name,
+    description: member.summary,
+    alternates: {
+      canonical: `/doi-ngu/${slug}`,
+      languages: { "vi-VN": `/doi-ngu/${slug}`, en: `/en/doi-ngu/${slug}` },
+    },
+    openGraph: { url: `/doi-ngu/${slug}` },
+  };
 }
 
 export default async function TeamMemberPage({

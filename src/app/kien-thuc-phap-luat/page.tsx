@@ -10,6 +10,8 @@ import { cn } from "@/lib/utils";
 export const metadata: Metadata = {
   title: "Kiến thức pháp luật",
   description: "Cập nhật tin tức, kiến thức pháp lý hữu ích dành cho khách hàng và cộng đồng.",
+  alternates: { canonical: "/kien-thuc-phap-luat" },
+  openGraph: { url: "/kien-thuc-phap-luat" },
 };
 
 export default async function NewsListPage({

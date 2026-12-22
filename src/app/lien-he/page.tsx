@@ -8,6 +8,8 @@ import { siteConfig } from "@/lib/site-config";
 export const metadata: Metadata = {
   title: "Liên hệ",
   description: `Liên hệ với ${siteConfig.fullName} để được tư vấn pháp lý miễn phí.`,
+  alternates: { canonical: "/lien-he", languages: { "vi-VN": "/lien-he", en: "/en/lien-he" } },
+  openGraph: { url: "/lien-he" },
 };
 
 const contactItems = [

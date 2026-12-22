@@ -11,6 +11,8 @@ import { ArrowRight } from "lucide-react";
 export const metadata: Metadata = {
   title: "Hỏi đáp pháp luật",
   description: "Giải đáp những câu hỏi pháp lý thường gặp từ khách hàng.",
+  alternates: { canonical: "/hoi-dap" },
+  openGraph: { url: "/hoi-dap" },
 };
 
 export default async function FaqPage() {

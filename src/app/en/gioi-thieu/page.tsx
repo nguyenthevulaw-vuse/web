@@ -74,6 +74,7 @@ export default async function AboutPageEn() {
         description={dict.en.siteDescription}
         breadcrumb="About Us"
         lang="en"
+        descriptionEmphasis
       />
 
       <section className="py-16 sm:py-20">

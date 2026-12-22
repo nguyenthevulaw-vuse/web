@@ -6,6 +6,11 @@ import { siteConfig } from "@/lib/site-config";
 export const metadata: Metadata = {
   title: "Điều khoản sử dụng",
   description: `Điều khoản sử dụng website của ${siteConfig.fullName}.`,
+  alternates: {
+    canonical: "/dieu-khoan-su-dung",
+    languages: { "vi-VN": "/dieu-khoan-su-dung", en: "/en/dieu-khoan-su-dung" },
+  },
+  openGraph: { url: "/dieu-khoan-su-dung" },
 };
 
 export default function TermsPage() {
