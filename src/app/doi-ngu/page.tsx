@@ -7,6 +7,8 @@ import { getTeamMembers } from "@/lib/queries";
 export const metadata: Metadata = {
   title: "Đội ngũ luật sư",
   description: "Gặp gỡ đội ngũ luật sư giàu kinh nghiệm, chuyên môn sâu của chúng tôi.",
+  alternates: { canonical: "/doi-ngu", languages: { "vi-VN": "/doi-ngu", en: "/en/doi-ngu" } },
+  openGraph: { url: "/doi-ngu" },
 };
 
 export default async function TeamPage() {

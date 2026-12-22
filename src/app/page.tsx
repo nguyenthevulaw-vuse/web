@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { NewsTicker } from "@/components/home/news-ticker";
 import { ImageSlider } from "@/components/home/image-slider";
 import { Hero } from "@/components/home/hero";
@@ -9,6 +10,12 @@ import { LatestNews } from "@/components/home/latest-news";
 import { Commitments } from "@/components/home/commitments";
 import { CtaBanner } from "@/components/home/cta-banner";
 import { getLatestArticles, getPracticeAreas, getTeamMembers } from "@/lib/queries";
+
+export const metadata: Metadata = {
+  title: { absolute: "Công ty Luật Nguyễn Thế Vũ (NTVLaw) | Luật sư tại TP.HCM" },
+  alternates: { canonical: "/", languages: { "vi-VN": "/", en: "/en" } },
+  openGraph: { url: "/" },
+};
 
 export default async function HomePage() {
   const [areas, members, articles] = await Promise.all([

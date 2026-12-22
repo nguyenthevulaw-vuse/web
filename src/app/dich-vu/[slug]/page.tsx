@@ -24,7 +24,15 @@ export async function generateMetadata({
   const { slug } = await params;
   const area = await getPracticeArea(slug);
   if (!area) return {};
-  return { title: area.title, description: area.summary };
+  return {
+    title: area.title,
+    description: area.summary,
+    alternates: {
+      canonical: `/dich-vu/${slug}`,
+      languages: { "vi-VN": `/dich-vu/${slug}`, en: `/en/dich-vu/${slug}` },
+    },
+    openGraph: { url: `/dich-vu/${slug}` },
+  };
 }
 
 export default async function ServiceDetailPage({
