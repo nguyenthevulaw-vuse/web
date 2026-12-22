@@ -8,6 +8,8 @@ import { Container } from "@/components/ui/container";
 import { Badge } from "@/components/ui/badge";
 import { ArticleCard } from "@/components/news/article-card";
 import { RichText } from "@/components/ui/rich-text";
+import { JsonLd } from "@/components/seo/json-ld";
+import { articleLd, breadcrumbLd } from "@/lib/structured-data";
 import { getArticle, getArticles } from "@/lib/queries";
 import { categoryLabels } from "@/lib/types";
 import { formatDate } from "@/lib/utils";
@@ -25,7 +27,27 @@ export async function generateMetadata({
   const { slug } = await params;
   const article = await getArticle(slug);
   if (!article) return {};
-  return { title: article.title, description: article.excerpt };
+  const path = `/kien-thuc-phap-luat/${article.slug}`;
+  return {
+    title: article.title,
+    description: article.excerpt,
+    alternates: { canonical: path },
+    openGraph: {
+      type: "article",
+      title: article.title,
+      description: article.excerpt,
+      url: path,
+      publishedTime: article.published_at,
+      authors: [article.author],
+      ...(article.image ? { images: [{ url: article.image }] } : {}),
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: article.title,
+      description: article.excerpt,
+      ...(article.image ? { images: [article.image] } : {}),
+    },
+  };
 }
 
 export default async function ArticleDetailPage({
@@ -50,6 +72,14 @@ export default async function ArticleDetailPage({
 
   return (
     <>
+      <JsonLd data={articleLd(article)} />
+      <JsonLd
+        data={breadcrumbLd([
+          { name: "Trang chủ", path: "/" },
+          { name: "Kiến thức pháp luật", path: "/kien-thuc-phap-luat" },
+          { name: article.title, path: `/kien-thuc-phap-luat/${article.slug}` },
+        ])}
+      />
       <PageHero
         eyebrow={categoryLabels[article.category]}
         title={article.title}
