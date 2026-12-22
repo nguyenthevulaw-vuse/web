@@ -704,7 +704,7 @@ Thông tư 90/2026/TT-BTC của Bộ Tài chính, Chương II (Điều 19 và c�
 
 Chương III của Thông tư 90/2026 dành trọn cho hộ kinh doanh, hộ gia đình và cá nhân kinh doanh. Đây là tín hiệu cho thấy nhóm đối tượng này được quản lý ngày càng bài bản, đặc biệt trong bối cảnh chuyển đổi cách tính thuế và số hóa mạnh mẽ.
 
-![Tiểu thương trong cửa hàng tạp hóa nhỏ](/kien-thuc/ho-kinh-doanh-ma-so-thue-bi-khoa-mh.jpg =1200x675)
+![Kệ hàng hóa trong cửa hàng tạp hóa nhỏ](/kien-thuc/ho-kinh-doanh-ma-so-thue-bi-khoa-mh.jpg =1200x675)
 
 ## Đăng ký lần đầu: nộp ở đâu?
 
@@ -837,7 +837,7 @@ Thông tư 90/2026/TT-BTC của Bộ Tài chính (Điều 4, Điều 5, Điều 
 
 Bài viết này giúp bạn hình dung toàn cảnh hệ thống toà án hiện hành một cách dễ hiểu nhất: toà án làm gì, có mấy cấp, một vụ án đi qua những chặng nào, ai là người ngồi ghế xét xử, và khi có tranh chấp thì bạn nên gõ cửa toà nào.
 
-![Trụ sở tòa án với kiến trúc cột lớn, biểu tượng của hoạt động xét xử](/kien-thuc/he-thong-toa-an-nhan-dan-sau-cai-cach-2025-mh.jpg =1200x675)
+![Cán cân công lý, biểu tượng của hoạt động xét xử](/kien-thuc/he-thong-toa-an-nhan-dan-sau-cai-cach-2025-mh.jpg =1200x675)
 
 ## Vì sao bạn cần hiểu về hệ thống toà án?
 
