@@ -8,7 +8,7 @@ import { dict } from "@/lib/i18n";
 
 export const metadata: Metadata = {
   title: "Contact",
-  description: `Contact ${siteConfig.fullName} for a free legal consultation.`,
+  description: `Contact ${dict.en.company.full} for a free legal consultation.`,
   alternates: { canonical: "/en/lien-he", languages: { "vi-VN": "/lien-he", en: "/en/lien-he" } },
 };
 

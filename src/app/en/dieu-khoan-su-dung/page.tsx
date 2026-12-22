@@ -2,10 +2,11 @@ import type { Metadata } from "next";
 import { PageHero } from "@/components/ui/page-hero";
 import { Container } from "@/components/ui/container";
 import { siteConfig } from "@/lib/site-config";
+import { dict } from "@/lib/i18n";
 
 export const metadata: Metadata = {
   title: "Terms of Use",
-  description: `The website terms of use of ${siteConfig.fullName}.`,
+  description: `The website terms of use of ${dict.en.company.full}.`,
   alternates: {
     canonical: "/en/dieu-khoan-su-dung",
     languages: { "vi-VN": "/dieu-khoan-su-dung", en: "/en/dieu-khoan-su-dung" },
@@ -20,7 +21,7 @@ export default function TermsPageEn() {
         <Container>
           <div className="prose-legal mx-auto max-w-3xl text-base">
             <p>
-              By accessing and using the website of {siteConfig.fullName}, you agree to comply with
+              By accessing and using the website of {dict.en.company.full}, you agree to comply with
               the following terms of use.
             </p>
             <h2 className="mt-8 text-lg font-bold text-ink">1. Purpose of the information</h2>
@@ -33,7 +34,7 @@ export default function TermsPageEn() {
             <h2 className="mt-8 text-lg font-bold text-ink">2. Intellectual property</h2>
             <p>
               All content, images, logos, and designs on this website are owned by{" "}
-              {siteConfig.fullName}, unless otherwise noted. Copying or redistributing the content
+              {dict.en.company.full}, unless otherwise noted. Copying or redistributing the content
               without prior written consent is strictly prohibited.
             </p>
             <h2 className="mt-8 text-lg font-bold text-ink">3. Limitation of liability</h2>

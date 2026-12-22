@@ -124,10 +124,10 @@ export function Footer() {
         <Container className="flex flex-col items-center justify-between gap-2 text-xs sm:flex-row">
           <div className="text-center sm:text-left">
             <p>
-              © {year} {siteConfig.fullName}. {t.footer.rights}
+              © {year} {t.company.full}. {t.footer.rights}
             </p>
             <p className="mt-1 text-ink/50">
-              {t.footer.license(siteConfig.license.number, siteConfig.license.issuer)}
+              {t.footer.license(siteConfig.license.number, t.licenseIssuer)}
             </p>
           </div>
           <div className="flex items-center gap-5">

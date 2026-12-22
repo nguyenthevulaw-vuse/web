@@ -44,6 +44,10 @@ export function switchLangHref(pathname: string, to: Lang): string {
 type Dict = {
   nav: { href: string; label: string }[];
   siteDescription: string;
+  // Tên công ty và cơ quan cấp phép theo ngôn ngữ (bản tiếng Anh dùng tên
+  // giao dịch tiếng Anh thay cho tên pháp nhân tiếng Việt).
+  company: { full: string; short: string };
+  licenseIssuer: string;
   cta: { book: string };
   header: { hours: string; openMenu: string; langVi: string; langEn: string };
   footer: {
@@ -84,6 +88,11 @@ export const dict: Record<Lang, Dict> = {
     nav: navVi,
     siteDescription:
       "NTVLaw đồng hành cùng doanh nghiệp và cá nhân bằng giải pháp pháp lý hiệu quả, tư vấn, tham gia tố tụng và đại diện ngoài tố tụng theo đúng nhu cầu của từng khách hàng, đồng thời chia sẻ kiến thức pháp luật hữu ích tới cộng đồng.",
+    company: {
+      full: "Công ty Luật Trách nhiệm hữu hạn Một thành viên Nguyễn Thế Vũ",
+      short: "Công ty Luật TNHH MTV Nguyễn Thế Vũ",
+    },
+    licenseIssuer: "Sở Tư pháp Thành phố Hồ Chí Minh",
     cta: { book: "Đặt lịch tư vấn" },
     header: {
       hours: "Thứ 2 - Thứ 6: 8:00 - 17:30 | Thứ 7: 8:00 - 12:00",
@@ -115,6 +124,11 @@ export const dict: Record<Lang, Dict> = {
     nav: navEn,
     siteDescription:
       "NTVLaw accompanies businesses and individuals with effective legal solutions — advisory services, litigation, and out-of-court representation tailored to each client's needs — while sharing useful legal knowledge with the community.",
+    company: {
+      full: "Nguyen The Vu Law Firm (NTVLaw)",
+      short: "Nguyen The Vu Law Firm (NTVLaw)",
+    },
+    licenseIssuer: "Department of Justice of Ho Chi Minh City",
     cta: { book: "Book a Consultation" },
     header: {
       hours: "Mon - Fri: 8:00 - 17:30 | Sat: 8:00 - 12:00",
