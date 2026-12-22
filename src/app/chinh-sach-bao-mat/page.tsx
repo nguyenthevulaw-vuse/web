@@ -6,6 +6,11 @@ import { siteConfig } from "@/lib/site-config";
 export const metadata: Metadata = {
   title: "Chính sách bảo mật",
   description: `Chính sách bảo mật thông tin khách hàng của ${siteConfig.fullName}.`,
+  alternates: {
+    canonical: "/chinh-sach-bao-mat",
+    languages: { "vi-VN": "/chinh-sach-bao-mat", en: "/en/chinh-sach-bao-mat" },
+  },
+  openGraph: { url: "/chinh-sach-bao-mat" },
 };
 
 export default function PrivacyPolicyPage() {

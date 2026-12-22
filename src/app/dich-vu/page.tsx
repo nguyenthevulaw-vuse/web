@@ -17,6 +17,8 @@ export const metadata: Metadata = {
   title: "Dịch vụ pháp lý",
   description:
     "Danh sách các lĩnh vực dịch vụ pháp lý mà chúng tôi cung cấp cho doanh nghiệp và cá nhân.",
+  alternates: { canonical: "/dich-vu", languages: { "vi-VN": "/dich-vu", en: "/en/dich-vu" } },
+  openGraph: { url: "/dich-vu" },
 };
 
 export default async function ServicesPage() {

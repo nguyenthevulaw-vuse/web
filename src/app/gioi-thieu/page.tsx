@@ -11,6 +11,8 @@ import { cn } from "@/lib/utils";
 export const metadata: Metadata = {
   title: "Giới thiệu",
   description: `Tìm hiểu về ${siteConfig.fullName} - sứ mệnh, tầm nhìn và giá trị cốt lõi.`,
+  alternates: { canonical: "/gioi-thieu" },
+  openGraph: { url: "/gioi-thieu" },
 };
 
 // Nền icon luân phiên xanh lá - cam - xanh dương thay vì một màu cố định
@@ -67,6 +69,7 @@ export default async function AboutPage() {
         title="Giới thiệu"
         description={siteConfig.description}
         breadcrumb="Giới thiệu"
+        descriptionEmphasis
       />
 
       <section className="py-16 sm:py-20">
