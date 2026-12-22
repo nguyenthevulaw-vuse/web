@@ -181,6 +181,19 @@ export const teamMembers: TeamMember[] = [
 
 export const articles: Article[] = [
   {
+    id: "22",
+    slug: "giam-30-phan-tram-thue-tncn-tndn-2026-2027",
+    title:
+      "Giảm 30% thuế TNCN, TNDN cho doanh thu dưới 10 tỷ đồng: Áp dụng cho kỳ tính thuế 2026 và 2027",
+    excerpt:
+      "Theo Nghị quyết 43/2026/QH16 và Nghị định 398/2026/NĐ-CP, cá nhân kinh doanh và doanh nghiệp có doanh thu năm không quá 10 tỷ đồng được giảm 30% số thuế thu nhập phải nộp của kỳ tính thuế năm 2026 và 2027.",
+    content:
+      "Quốc hội và Chính phủ đã ban hành chính sách giảm thuế thu nhập nhằm hỗ trợ cá nhân kinh doanh và doanh nghiệp quy mô nhỏ. Theo đó, số thuế thu nhập cá nhân (TNCN) và thuế thu nhập doanh nghiệp (TNDN) phải nộp được giảm 30% đối với nhóm có doanh thu năm không quá 10 tỷ đồng, áp dụng cho kỳ tính thuế năm 2026 và năm 2027.\n\nCăn cứ pháp lý là Nghị quyết số 43/2026/QH16 của Quốc hội khóa XVI (thông qua tại kỳ họp không thường lệ thứ nhất, có hiệu lực thi hành từ ngày 24/8/2026) và Nghị định số 398/2026/NĐ-CP ngày 29/10/2026 của Chính phủ quy định chi tiết thi hành Nghị quyết, có hiệu lực từ ngày ký ban hành.\n\n## Nội dung mới đáng chú ý\n- Giảm 30% số thuế TNCN phải nộp đối với cá nhân cư trú có thu nhập từ hoạt động sản xuất, kinh doanh (bao gồm cả hộ kinh doanh), áp dụng cho mọi phương pháp tính thuế.\n- Giảm 30% số thuế TNDN phải nộp đối với doanh nghiệp, tổ chức được thành lập theo pháp luật Việt Nam có thu nhập từ hoạt động sản xuất, kinh doanh.\n- Mức giảm áp dụng cho số thuế phải nộp của kỳ tính thuế năm 2026 và kỳ tính thuế năm 2027.\n- Đối với doanh nghiệp đang được hưởng ưu đãi thuế TNDN, mức giảm 30% được tính trên số thuế phải nộp sau khi đã trừ phần ưu đãi.\n- Quy định chống lợi dụng: không áp dụng giảm thuế đối với doanh nghiệp hình thành từ việc chia, tách doanh nghiệp sau ngày Nghị quyết có hiệu lực, nếu tổng doanh thu của các doanh nghiệp sau chia, tách trong năm 2026 hoặc năm 2027 vượt quá 10 tỷ đồng.\n\n## Đối tượng & phạm vi áp dụng\nChính sách hướng đến cá nhân cư trú có thu nhập từ kinh doanh, hộ kinh doanh và các doanh nghiệp, hợp tác xã, tổ chức có thu nhập chịu thuế TNDN, với điều kiện doanh thu của năm 2026 và năm 2027 không quá 10 tỷ đồng. Điều kiện về ngưỡng doanh thu được xác định theo từng năm; người nộp thuế cần theo dõi doanh thu thực tế để xác định đúng quyền được giảm và kê khai cho phù hợp. Đây là điều kiện áp dụng có ràng buộc, không phải mức giảm áp dụng cho mọi đối tượng.\n\n## Khuyến nghị từ NTVLaw\nĐể hưởng đúng và đủ mức giảm, cá nhân kinh doanh và doanh nghiệp nên rà soát doanh thu dự kiến năm 2026, 2027, xác định phương pháp tính thuế và cập nhật việc kê khai, quyết toán theo hướng dẫn tại Nghị định 398/2026/NĐ-CP. Riêng doanh nghiệp đang hưởng ưu đãi thuế hoặc có phát sinh chia, tách cần đặc biệt lưu ý thứ tự tính giảm và điều kiện loại trừ để tránh rủi ro kê khai sai, bị truy thu. NTVLaw hỗ trợ doanh nghiệp và cá nhân rà soát điều kiện áp dụng, phương án kê khai và xử lý vướng mắc với cơ quan thuế. Quý khách hàng cần tư vấn vui lòng liên hệ hotline 0938 676 864.",
+    category: "thue",
+    author: "LS. Nguyễn Thế Vũ",
+    published_at: "2026-12-22",
+  },
+  {
     id: "20",
     slug: "thue-gtgt-8-phan-tram-het-hieu-luc-2026",
     title:
