@@ -1,4 +1,4 @@
-import type { Article, FaqItem, PracticeArea, TeamMember } from "./types";
+import type { Article, FaqItem, GuideVideo, PracticeArea, TeamMember } from "./types";
 
 /**
  * Dữ liệu mẫu (fallback data).
@@ -1556,6 +1556,18 @@ Chuyển đổi từ hộ kinh doanh thành doanh nghiệp là bước đi phù 
     author: "LS. Nguyễn Thế Vũ",
     published_at: "2026-11-25",
     image: "/kien-thuc/ho-kinh-doanh-len-doanh-nghiep.jpg",
+  },
+];
+
+// Video hướng dẫn pháp luật — hiển thị ở bảng video dọc bên phải mọi trang.
+// Video mới thêm vào đầu danh sách sẽ hiện lên trước. Mỗi mục chỉ cần ID
+// video trên YouTube (phần sau "youtu.be/" hoặc "watch?v=").
+export const guideVideos: GuideVideo[] = [
+  {
+    id: "1",
+    title: "Luật Sở hữu trí tuệ",
+    youtubeId: "zDyGMqf9E-Y",
+    topic: "Sở hữu trí tuệ",
   },
 ];
 

@@ -4,6 +4,7 @@ import "./globals.css";
 import { Header } from "@/components/layout/header";
 import { Footer } from "@/components/layout/footer";
 import { FloatingActions } from "@/components/layout/floating-actions";
+import { VideoGuideRail } from "@/components/layout/video-guide-rail";
 import { siteConfig } from "@/lib/site-config";
 
 const beVietnamPro = Be_Vietnam_Pro({
@@ -36,6 +37,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <Header />
         <main className="flex-1">{children}</main>
         <Footer />
+        <VideoGuideRail />
         <FloatingActions />
       </body>
     </html>

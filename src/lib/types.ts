@@ -73,6 +73,15 @@ export type ContactSubmission = {
   message: string;
 };
 
+export type GuideVideo = {
+  id: string;
+  title: string;
+  // ID video trên YouTube — phần sau "watch?v=" hoặc sau "youtu.be/".
+  youtubeId: string;
+  // Chủ đề ngắn hiển thị dạng nhãn (ví dụ "Sở hữu trí tuệ") — không bắt buộc.
+  topic?: string;
+};
+
 // Thuế đặt đầu tiên vì là chủ đề được khách hàng quan tâm, tìm đọc nhiều
 // nhất — thứ tự khai báo ở đây quyết định thứ tự hiển thị của tab lọc danh
 // mục và lưới chủ đề ở trang Kiến thức pháp luật.
