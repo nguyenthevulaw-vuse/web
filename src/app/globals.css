@@ -96,3 +96,30 @@ body {
   animation: marquee var(--marquee-duration, 14s) linear 1;
 }
 
+
+/* Cột "Video hướng dẫn pháp luật" cố định bên phải (chỉ ở màn hình lớn).
+   Từ 1280px trở lên, chừa một khoảng trống bên phải cho phần nội dung
+   (chỉ áp dụng cho nội dung trong <main>, không ảnh hưởng Header/Footer),
+   để cột video không đè lên chữ. Nền dải màu full-width vẫn giữ nguyên. */
+@media (min-width: 1280px) {
+  main .container-page {
+    padding-inline-end: calc(2rem + 16rem);
+  }
+}
+
+/* Vị trí cột video: cố định, canh giữa chiều dọc, nằm sát mép phải của
+   khung nội dung (container) để luôn thẳng hàng với phần chữ. */
+.video-rail {
+  position: fixed;
+  top: 50%;
+  right: 1rem;
+  width: 15rem;
+  transform: translateY(-50%);
+  z-index: 30;
+}
+
+@media (min-width: 1280px) {
+  .video-rail {
+    right: max(1rem, calc((100vw - 80rem) / 2 + 1rem));
+  }
+}

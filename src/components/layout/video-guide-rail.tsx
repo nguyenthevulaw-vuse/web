@@ -1,28 +1,32 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useState, type ReactNode } from "react";
 import { Play, Video, X } from "lucide-react";
 import { guideVideos } from "@/lib/data";
+import type { GuideVideo } from "@/lib/types";
 import { cn } from "@/lib/utils";
 
 /**
- * Bảng "Video hướng dẫn pháp luật" đặt dọc theo cạnh phải mọi trang.
+ * Cột "Video hướng dẫn pháp luật".
  *
- * - Ở trạng thái thu gọn: một tab dọc nhỏ nằm sát cạnh phải, giữa màn hình.
- * - Khi mở: trượt ra một bảng liệt kê video theo chiều dọc (ảnh thu nhỏ +
- *   tiêu đề + chủ đề). Bấm vào một video sẽ mở trình phát YouTube dạng cửa
- *   sổ nổi; iframe chỉ được tải khi người xem thực sự bấm phát (nhẹ trang).
+ * - Màn hình lớn (≥1280px): một cột cố định LUÔN hiển thị ở bên phải, nằm
+ *   trong khoảng trống đã được chừa sẵn (xem .video-rail và phần chừa lề
+ *   trong globals.css) nên không đè lên nội dung. Người đọc thấy ngay là
+ *   có video.
+ * - Màn hình nhỏ: một nút nhỏ ở cạnh phải, bấm để mở bảng video dạng trượt.
+ * - Bấm một video sẽ mở trình phát YouTube dạng cửa sổ nổi; iframe chỉ tải
+ *   khi người xem bấm phát nên không làm nặng trang (dùng youtube-nocookie).
  *
- * Đặt trong layout gốc nên hiển thị trên toàn bộ website. Tab thu gọn nằm
- * ở giữa chiều dọc, không đè lên thanh nút liên hệ nổi ở góc dưới bên phải.
+ * Cột tự ẩn khi người dùng cuộn tới Footer để không che chân trang.
  */
 export function VideoGuideRail() {
-  const [open, setOpen] = useState(false);
+  const [open, setOpen] = useState(false); // bảng trượt ở màn hình nhỏ
   const [activeId, setActiveId] = useState<string | null>(null);
+  const [hidden, setHidden] = useState(false); // ẩn khi tới Footer
 
   const activeVideo = guideVideos.find((v) => v.youtubeId === activeId) ?? null;
 
-  // Phím Esc: ưu tiên đóng trình phát trước, sau đó mới đóng bảng danh sách.
+  // Phím Esc: ưu tiên đóng trình phát, sau đó đóng bảng trượt.
   useEffect(() => {
     function onKey(e: KeyboardEvent) {
       if (e.key !== "Escape") return;
@@ -33,17 +37,45 @@ export function VideoGuideRail() {
     return () => window.removeEventListener("keydown", onKey);
   }, [activeId, open]);
 
+  // Ẩn cột video cố định khi Footer lọt vào khung nhìn, tránh che chân trang.
+  useEffect(() => {
+    const footer = document.querySelector("footer");
+    if (!footer) return;
+    const observer = new IntersectionObserver(
+      ([entry]) => setHidden(entry.isIntersecting),
+      { rootMargin: "0px 0px -20% 0px" },
+    );
+    observer.observe(footer);
+    return () => observer.disconnect();
+  }, []);
+
   if (guideVideos.length === 0) return null;
 
   return (
     <>
-      {/* Tab thu gọn ở cạnh phải, giữa chiều dọc */}
+      {/* ===== Màn hình lớn: cột video cố định luôn hiển thị ===== */}
+      <aside
+        aria-label="Video hướng dẫn pháp luật"
+        className={cn(
+          "video-rail hidden max-h-[80vh] flex-col overflow-hidden rounded-2xl bg-white shadow-xl shadow-ink/15 ring-1 ring-ink/10 transition-opacity duration-300 xl:flex",
+          hidden ? "pointer-events-none opacity-0" : "opacity-100",
+        )}
+      >
+        <PanelHeader />
+        <div className="flex flex-col gap-4 overflow-y-auto p-4">
+          {guideVideos.map((video) => (
+            <VideoThumb key={video.id} video={video} onPlay={setActiveId} />
+          ))}
+        </div>
+      </aside>
+
+      {/* ===== Màn hình nhỏ: nút mở + bảng trượt ===== */}
       <button
         type="button"
         onClick={() => setOpen(true)}
         aria-label="Mở danh sách video hướng dẫn pháp luật"
         className={cn(
-          "fixed right-0 top-1/2 z-30 -translate-y-1/2 rounded-l-xl bg-primary py-4 pl-3 pr-2.5 text-white shadow-lg shadow-ink/20 transition-all hover:brightness-95",
+          "fixed right-0 top-1/2 z-30 -translate-y-1/2 rounded-l-xl bg-primary py-4 pl-3 pr-2.5 text-white shadow-lg shadow-ink/20 transition-all hover:brightness-95 xl:hidden",
           open ? "pointer-events-none translate-x-full opacity-0" : "opacity-100",
         )}
       >
@@ -55,74 +87,31 @@ export function VideoGuideRail() {
         </span>
       </button>
 
-      {/* Lớp nền mờ khi mở bảng (bấm để đóng) */}
       <div
         onClick={() => setOpen(false)}
         aria-hidden
         className={cn(
-          "fixed inset-0 z-40 bg-ink/20 transition-opacity",
+          "fixed inset-0 z-40 bg-ink/20 transition-opacity xl:hidden",
           open ? "opacity-100" : "pointer-events-none opacity-0",
         )}
       />
 
-      {/* Bảng danh sách video dọc bên phải */}
       <aside
         aria-label="Video hướng dẫn pháp luật"
         className={cn(
-          "fixed right-0 top-1/2 z-50 flex max-h-[82vh] w-[340px] max-w-[85vw] -translate-y-1/2 flex-col overflow-hidden rounded-l-2xl bg-white shadow-2xl shadow-ink/25 ring-1 ring-ink/10 transition-transform duration-300",
+          "fixed right-0 top-1/2 z-50 flex max-h-[82vh] w-[340px] max-w-[85vw] -translate-y-1/2 flex-col overflow-hidden rounded-l-2xl bg-white shadow-2xl shadow-ink/25 ring-1 ring-ink/10 transition-transform duration-300 xl:hidden",
           open ? "translate-x-0" : "translate-x-full",
         )}
       >
-        <div className="flex items-center justify-between gap-2 bg-primary px-4 py-3 text-white">
-          <span className="flex items-center gap-2 text-sm font-bold">
-            <Video className="h-4 w-4" /> Video hướng dẫn pháp luật
-          </span>
-          <button
-            type="button"
-            onClick={() => setOpen(false)}
-            aria-label="Đóng"
-            className="rounded-full p-1 transition-colors hover:bg-white/15"
-          >
-            <X className="h-4 w-4" />
-          </button>
-        </div>
-
+        <PanelHeader onClose={() => setOpen(false)} />
         <div className="flex flex-col gap-4 overflow-y-auto p-4">
           {guideVideos.map((video) => (
-            <button
-              key={video.id}
-              type="button"
-              onClick={() => setActiveId(video.youtubeId)}
-              className="group text-left"
-            >
-              <span className="relative block overflow-hidden rounded-xl ring-1 ring-ink/10">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img
-                  src={`https://img.youtube.com/vi/${video.youtubeId}/hqdefault.jpg`}
-                  alt={video.title}
-                  loading="lazy"
-                  className="aspect-video w-full object-cover transition-transform duration-300 group-hover:scale-105"
-                />
-                <span className="absolute inset-0 flex items-center justify-center bg-ink/10 transition-colors group-hover:bg-ink/25">
-                  <span className="flex h-11 w-11 items-center justify-center rounded-full bg-white/90 text-primary shadow-md">
-                    <Play className="h-5 w-5 translate-x-0.5 fill-current" />
-                  </span>
-                </span>
-              </span>
-              <span className="mt-2 block text-sm font-semibold text-ink transition-colors group-hover:text-primary">
-                {video.title}
-              </span>
-              {video.topic ? (
-                <span className="mt-1 inline-block rounded-full bg-primary/10 px-2 py-0.5 text-[11px] font-medium text-primary">
-                  {video.topic}
-                </span>
-              ) : null}
-            </button>
+            <VideoThumb key={video.id} video={video} onPlay={setActiveId} />
           ))}
         </div>
       </aside>
 
-      {/* Trình phát video dạng cửa sổ nổi — iframe chỉ tải khi bấm phát */}
+      {/* ===== Trình phát video (mọi kích thước) ===== */}
       {activeVideo ? (
         <div
           onClick={() => setActiveId(null)}
@@ -156,5 +145,60 @@ export function VideoGuideRail() {
         </div>
       ) : null}
     </>
+  );
+}
+
+function PanelHeader({ onClose }: { onClose?: () => void }): ReactNode {
+  return (
+    <div className="flex items-center justify-between gap-2 bg-primary px-4 py-3 text-white">
+      <span className="flex items-center gap-2 text-sm font-bold">
+        <Video className="h-4 w-4" /> Video hướng dẫn pháp luật
+      </span>
+      {onClose ? (
+        <button
+          type="button"
+          onClick={onClose}
+          aria-label="Đóng"
+          className="rounded-full p-1 transition-colors hover:bg-white/15"
+        >
+          <X className="h-4 w-4" />
+        </button>
+      ) : null}
+    </div>
+  );
+}
+
+function VideoThumb({
+  video,
+  onPlay,
+}: {
+  video: GuideVideo;
+  onPlay: (youtubeId: string) => void;
+}): ReactNode {
+  return (
+    <button type="button" onClick={() => onPlay(video.youtubeId)} className="group text-left">
+      <span className="relative block overflow-hidden rounded-xl ring-1 ring-ink/10">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          src={`https://img.youtube.com/vi/${video.youtubeId}/hqdefault.jpg`}
+          alt={video.title}
+          loading="lazy"
+          className="aspect-video w-full object-cover transition-transform duration-300 group-hover:scale-105"
+        />
+        <span className="absolute inset-0 flex items-center justify-center bg-ink/10 transition-colors group-hover:bg-ink/25">
+          <span className="flex h-11 w-11 items-center justify-center rounded-full bg-white/90 text-primary shadow-md">
+            <Play className="h-5 w-5 translate-x-0.5 fill-current" />
+          </span>
+        </span>
+      </span>
+      <span className="mt-2 block text-sm font-semibold text-ink transition-colors group-hover:text-primary">
+        {video.title}
+      </span>
+      {video.topic ? (
+        <span className="mt-1 inline-block rounded-full bg-primary/10 px-2 py-0.5 text-[11px] font-medium text-primary">
+          {video.topic}
+        </span>
+      ) : null}
+    </button>
   );
 }
