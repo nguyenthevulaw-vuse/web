@@ -12,7 +12,7 @@ import { cn } from "@/lib/utils";
 
 export const metadata: Metadata = {
   title: "About Us",
-  description: `Learn about ${siteConfig.fullName} — our mission, vision, and core values.`,
+  description: `Learn about ${dict.en.company.full} — our mission, vision, and core values.`,
   alternates: {
     canonical: "/en/gioi-thieu",
     languages: { "vi-VN": "/gioi-thieu", en: "/en/gioi-thieu" },
@@ -82,7 +82,7 @@ export default async function AboutPageEn() {
           <div className="max-w-2xl">
             <SectionHeading eyebrow="Our story" title="Our journey" />
             <p className="prose-legal mt-6 text-base">
-              {siteConfig.fullName} was established with the aspiration of becoming a trusted legal
+              {dict.en.company.full} was established with the aspiration of becoming a trusted legal
               partner for businesses and individuals in Vietnam. Over many years of operation, we
               have continuously expanded our team and deepened our expertise to meet our clients&apos;
               increasingly diverse legal needs.
@@ -96,7 +96,7 @@ export default async function AboutPageEn() {
             <div className="mt-6 rounded-2xl border border-ink/10 bg-primary-dark/[0.03] p-5 text-sm text-ink/70">
               <p>
                 <span className="font-semibold text-ink">Operating license:</span> No.{" "}
-                {siteConfig.license.number}, issued by {siteConfig.license.issuer}, first issued on{" "}
+                {siteConfig.license.number}, issued by {dict.en.licenseIssuer}, first issued on{" "}
                 {siteConfig.license.issuedFirstDate} and last amended on{" "}
                 {siteConfig.license.lastAmendedDate}.
               </p>

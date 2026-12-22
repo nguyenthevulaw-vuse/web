@@ -40,7 +40,7 @@ export function Header() {
               className="h-12 w-auto shrink-0 sm:h-14"
             />
             <span className="block text-lg font-extrabold uppercase tracking-tight text-white sm:text-xl">
-              {siteConfig.shortLegalName}
+              {t.company.short}
             </span>
           </Link>
 

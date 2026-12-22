@@ -2,10 +2,11 @@ import type { Metadata } from "next";
 import { PageHero } from "@/components/ui/page-hero";
 import { Container } from "@/components/ui/container";
 import { siteConfig } from "@/lib/site-config";
+import { dict } from "@/lib/i18n";
 
 export const metadata: Metadata = {
   title: "Privacy Policy",
-  description: `The client information privacy policy of ${siteConfig.fullName}.`,
+  description: `The client information privacy policy of ${dict.en.company.full}.`,
   alternates: {
     canonical: "/en/chinh-sach-bao-mat",
     languages: { "vi-VN": "/chinh-sach-bao-mat", en: "/en/chinh-sach-bao-mat" },
@@ -20,7 +21,7 @@ export default function PrivacyPolicyPageEn() {
         <Container>
           <div className="prose-legal mx-auto max-w-3xl text-base">
             <p>
-              {siteConfig.fullName} (&quot;we&quot;) is committed to respecting and protecting the
+              {dict.en.company.full} (&quot;we&quot;) is committed to respecting and protecting the
               privacy of the personal information of clients who access and use this website. This
               policy explains how we collect, use, and protect your information.
             </p>
