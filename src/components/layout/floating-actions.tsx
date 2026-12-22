@@ -1,8 +1,10 @@
 "use client";
 
 import { useEffect, useState, type ComponentType } from "react";
+import { usePathname } from "next/navigation";
 import { CalendarCheck, Phone, ArrowUp } from "lucide-react";
 import { siteConfig } from "@/lib/site-config";
+import { langFromPathname, localizedHref, dict } from "@/lib/i18n";
 import { cn } from "@/lib/utils";
 import { ZaloIcon } from "@/components/icons/zalo-icon";
 
@@ -20,38 +22,41 @@ type ActionItem = {
   external?: boolean;
 };
 
-const actions: ActionItem[] = [
-  {
-    label: "Gọi ngay",
-    href: `tel:${siteConfig.contact.hotline.replace(/\s/g, "")}`,
-    icon: Phone,
-    className: "bg-secondary hover:bg-secondary/90",
-    iconClassName: "text-ink",
-  },
-  {
-    label: "Chat Zalo",
-    href: siteConfig.social.zalo,
-    icon: ZaloIcon,
-    className: "",
-    iconClassName: "",
-    external: true,
-  },
-  {
-    label: "Đặt lịch tư vấn",
-    href: "/lien-he",
-    icon: CalendarCheck,
-    className: "bg-primary hover:brightness-95",
-    iconClassName: "text-white",
-  },
-].filter((action) => action.href);
-
 /**
  * Thanh nút hành động nhanh nổi cố định góc dưới bên phải — gọi điện,
  * chat Zalo, đặt lịch tư vấn, và cuộn lên đầu trang. Hiển thị trên mọi
  * trang (đặt trong layout gốc).
  */
 export function FloatingActions() {
+  const pathname = usePathname();
+  const lang = langFromPathname(pathname);
+  const t = dict[lang];
   const [showBackToTop, setShowBackToTop] = useState(false);
+
+  const actions: ActionItem[] = [
+    {
+      label: t.floating.call,
+      href: `tel:${siteConfig.contact.hotline.replace(/\s/g, "")}`,
+      icon: Phone,
+      className: "bg-secondary hover:bg-secondary/90",
+      iconClassName: "text-ink",
+    },
+    {
+      label: t.floating.zalo,
+      href: siteConfig.social.zalo,
+      icon: ZaloIcon,
+      className: "",
+      iconClassName: "",
+      external: true,
+    },
+    {
+      label: t.floating.book,
+      href: localizedHref("/lien-he", lang),
+      icon: CalendarCheck,
+      className: "bg-primary hover:brightness-95",
+      iconClassName: "text-white",
+    },
+  ].filter((action) => action.href);
 
   useEffect(() => {
     function handleScroll() {
@@ -91,7 +96,7 @@ export function FloatingActions() {
       <button
         type="button"
         onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
-        aria-label="Lên đầu trang"
+        aria-label={t.floating.top}
         className={cn(
           "flex h-11 w-11 items-center justify-center rounded-full bg-white text-ink shadow-lg shadow-ink/20 ring-1 ring-ink/10 transition-all",
           showBackToTop ? "translate-y-0 opacity-100" : "pointer-events-none translate-y-2 opacity-0",

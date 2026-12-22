@@ -3,13 +3,52 @@
 import { useState } from "react";
 import { Loader2, Send, CircleCheck, AlertCircle } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import type { Lang } from "@/lib/i18n";
 
 type Status = "idle" | "loading" | "success" | "error";
 
 const inputClasses =
   "w-full rounded-xl border border-ink/15 bg-white px-4 py-3 text-sm text-ink placeholder:text-ink/40 outline-none transition-colors focus:border-primary focus:ring-2 focus:ring-primary/20";
 
-export function ContactForm() {
+const T = {
+  vi: {
+    genericError: "Có lỗi xảy ra, vui lòng thử lại.",
+    networkError: "Không thể kết nối máy chủ. Vui lòng kiểm tra mạng và thử lại.",
+    successTitle: "Gửi yêu cầu thành công!",
+    successBody: "Cảm ơn bạn đã liên hệ. Đội ngũ của chúng tôi sẽ phản hồi trong thời gian sớm nhất.",
+    sendAnother: "Gửi yêu cầu khác",
+    name: "Họ và tên",
+    namePlaceholder: "Nguyễn Văn A",
+    phone: "Số điện thoại",
+    email: "Email",
+    emailPlaceholder: "ban@email.com",
+    subject: "Chủ đề",
+    subjectPlaceholder: "Tư vấn thành lập doanh nghiệp",
+    message: "Nội dung",
+    messagePlaceholder: "Mô tả ngắn gọn vấn đề pháp lý bạn đang gặp phải...",
+    submit: "Gửi yêu cầu tư vấn",
+  },
+  en: {
+    genericError: "Something went wrong, please try again.",
+    networkError: "Could not connect to the server. Please check your connection and try again.",
+    successTitle: "Request sent successfully!",
+    successBody: "Thank you for reaching out. Our team will get back to you as soon as possible.",
+    sendAnother: "Send another request",
+    name: "Full name",
+    namePlaceholder: "Your full name",
+    phone: "Phone number",
+    email: "Email",
+    emailPlaceholder: "you@email.com",
+    subject: "Subject",
+    subjectPlaceholder: "Advice on company formation",
+    message: "Message",
+    messagePlaceholder: "Briefly describe the legal issue you are facing...",
+    submit: "Send your request",
+  },
+};
+
+export function ContactForm({ lang = "vi" }: { lang?: Lang }) {
+  const t = T[lang];
   const [status, setStatus] = useState<Status>("idle");
   const [errorMessage, setErrorMessage] = useState<string>("");
 
@@ -31,7 +70,7 @@ export function ContactForm() {
 
       if (!res.ok) {
         setStatus("error");
-        setErrorMessage(json.error ?? "Có lỗi xảy ra, vui lòng thử lại.");
+        setErrorMessage(json.error ?? t.genericError);
         return;
       }
 
@@ -39,7 +78,7 @@ export function ContactForm() {
       form.reset();
     } catch {
       setStatus("error");
-      setErrorMessage("Không thể kết nối máy chủ. Vui lòng kiểm tra mạng và thử lại.");
+      setErrorMessage(t.networkError);
     }
   }
 
@@ -47,17 +86,15 @@ export function ContactForm() {
     return (
       <div className="flex flex-col items-center gap-3 rounded-2xl border border-primary/20 bg-primary/5 px-6 py-14 text-center">
         <CircleCheck className="h-10 w-10 text-primary-dark" />
-        <h3 className="text-lg font-bold text-ink">Gửi yêu cầu thành công!</h3>
-        <p className="max-w-sm text-sm text-ink/60">
-          Cảm ơn bạn đã liên hệ. Đội ngũ của chúng tôi sẽ phản hồi trong thời gian sớm nhất.
-        </p>
+        <h3 className="text-lg font-bold text-ink">{t.successTitle}</h3>
+        <p className="max-w-sm text-sm text-ink/60">{t.successBody}</p>
         <Button
           type="button"
           variant="ghost"
           className="mt-2 ring-1 ring-ink/10"
           onClick={() => setStatus("idle")}
         >
-          Gửi yêu cầu khác
+          {t.sendAnother}
         </Button>
       </div>
     );
@@ -74,13 +111,13 @@ export function ContactForm() {
       <div className="grid gap-4 sm:grid-cols-2">
         <div>
           <label htmlFor="name" className="mb-1.5 block text-sm font-medium text-ink">
-            Họ và tên <span className="text-primary-dark">*</span>
+            {t.name} <span className="text-primary-dark">*</span>
           </label>
-          <input id="name" name="name" required className={inputClasses} placeholder="Nguyễn Văn A" />
+          <input id="name" name="name" required className={inputClasses} placeholder={t.namePlaceholder} />
         </div>
         <div>
           <label htmlFor="phone" className="mb-1.5 block text-sm font-medium text-ink">
-            Số điện thoại <span className="text-primary-dark">*</span>
+            {t.phone} <span className="text-primary-dark">*</span>
           </label>
           <input
             id="phone"
@@ -94,7 +131,7 @@ export function ContactForm() {
 
       <div>
         <label htmlFor="email" className="mb-1.5 block text-sm font-medium text-ink">
-          Email <span className="text-primary-dark">*</span>
+          {t.email} <span className="text-primary-dark">*</span>
         </label>
         <input
           id="email"
@@ -102,26 +139,26 @@ export function ContactForm() {
           type="email"
           required
           className={inputClasses}
-          placeholder="ban@email.com"
+          placeholder={t.emailPlaceholder}
         />
       </div>
 
       <div>
         <label htmlFor="subject" className="mb-1.5 block text-sm font-medium text-ink">
-          Chủ đề <span className="text-primary-dark">*</span>
+          {t.subject} <span className="text-primary-dark">*</span>
         </label>
         <input
           id="subject"
           name="subject"
           required
           className={inputClasses}
-          placeholder="Tư vấn thành lập doanh nghiệp"
+          placeholder={t.subjectPlaceholder}
         />
       </div>
 
       <div>
         <label htmlFor="message" className="mb-1.5 block text-sm font-medium text-ink">
-          Nội dung <span className="text-primary-dark">*</span>
+          {t.message} <span className="text-primary-dark">*</span>
         </label>
         <textarea
           id="message"
@@ -129,7 +166,7 @@ export function ContactForm() {
           required
           rows={5}
           className={inputClasses}
-          placeholder="Mô tả ngắn gọn vấn đề pháp lý bạn đang gặp phải..."
+          placeholder={t.messagePlaceholder}
         />
       </div>
 
@@ -146,7 +183,7 @@ export function ContactForm() {
         ) : (
           <Send className="h-4 w-4" />
         )}
-        Gửi yêu cầu tư vấn
+        {t.submit}
       </Button>
     </form>
   );

@@ -1,17 +1,20 @@
 import Link from "next/link";
 import { ChevronRight } from "lucide-react";
 import { Container } from "@/components/ui/container";
+import { type Lang, localizedHref, dict } from "@/lib/i18n";
 
 export function PageHero({
   eyebrow,
   title,
   description,
   breadcrumb,
+  lang = "vi",
 }: {
   eyebrow?: string;
   title: string;
   description?: string;
   breadcrumb: string;
+  lang?: Lang;
 }) {
   return (
     <section className="relative overflow-hidden bg-white py-16 sm:py-20">
@@ -20,8 +23,8 @@ export function PageHero({
 
       <Container className="relative">
         <nav className="flex items-center gap-1.5 text-xs text-ink/50">
-          <Link href="/" className="hover:text-primary-dark">
-            Trang chủ
+          <Link href={localizedHref("/", lang)} className="hover:text-primary-dark">
+            {dict[lang].pageHero.home}
           </Link>
           <ChevronRight className="h-3 w-3" />
           <span className="text-ink/80">{breadcrumb}</span>

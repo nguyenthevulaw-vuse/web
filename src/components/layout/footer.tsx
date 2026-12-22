@@ -1,14 +1,24 @@
+"use client";
+
 import Link from "next/link";
 import Image from "next/image";
+import { usePathname } from "next/navigation";
 import { MapPin, Phone, Mail } from "lucide-react";
 import { Container } from "@/components/ui/container";
 import { SocialIcon } from "@/components/ui/social-icon";
 import { ZaloIcon } from "@/components/icons/zalo-icon";
 import { siteConfig } from "@/lib/site-config";
 import { practiceAreas } from "@/lib/data";
+import { localizeAreas } from "@/lib/data-en";
+import { langFromPathname, localizedHref, dict } from "@/lib/i18n";
 import { cn } from "@/lib/utils";
 
 export function Footer() {
+  const pathname = usePathname();
+  const lang = langFromPathname(pathname);
+  const t = dict[lang];
+  const areas = localizeAreas(practiceAreas, lang);
+
   const year = new Date().getFullYear();
   const socialLinks = [
     { href: siteConfig.social.facebook, short: "FB", label: "Facebook" },
@@ -23,7 +33,7 @@ export function Footer() {
     <footer className="border-t border-ink/10 bg-primary/5 text-ink/70">
       <Container className="grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-4">
         <div>
-          <Link href="/" className="flex items-center">
+          <Link href={localizedHref("/", lang)} className="flex items-center">
             <Image
               src="/brand/ntvlaw-logo.png"
               alt={siteConfig.name}
@@ -32,7 +42,7 @@ export function Footer() {
               className="h-14 w-auto"
             />
           </Link>
-          <p className="mt-4 text-sm leading-relaxed">{siteConfig.description}</p>
+          <p className="mt-4 text-sm leading-relaxed">{t.siteDescription}</p>
           {socialLinks.length > 0 ? (
             <div className="mt-5 flex items-center gap-3">
               {socialLinks.map(({ href, short, label }) => (
@@ -58,12 +68,15 @@ export function Footer() {
 
         <div>
           <h3 className="text-sm font-semibold uppercase tracking-wide text-ink">
-            Dịch vụ pháp lý
+            {t.footer.services}
           </h3>
           <ul className="mt-4 space-y-2.5 text-sm">
-            {practiceAreas.slice(0, 6).map((area) => (
+            {areas.slice(0, 6).map((area) => (
               <li key={area.slug}>
-                <Link href={`/dich-vu/${area.slug}`} className="hover:text-primary-dark">
+                <Link
+                  href={localizedHref(`/dich-vu/${area.slug}`, lang)}
+                  className="hover:text-primary-dark"
+                >
                   {area.title}
                 </Link>
               </li>
@@ -73,12 +86,12 @@ export function Footer() {
 
         <div>
           <h3 className="text-sm font-semibold uppercase tracking-wide text-ink">
-            Liên kết
+            {t.footer.links}
           </h3>
           <ul className="mt-4 space-y-2.5 text-sm">
-            {siteConfig.nav.map((item) => (
+            {t.nav.map((item) => (
               <li key={item.href}>
-                <Link href={item.href} className="hover:text-primary-dark">
+                <Link href={localizedHref(item.href, lang)} className="hover:text-primary-dark">
                   {item.label}
                 </Link>
               </li>
@@ -88,7 +101,7 @@ export function Footer() {
 
         <div>
           <h3 className="text-sm font-semibold uppercase tracking-wide text-ink">
-            Thông tin liên hệ
+            {t.footer.contact}
           </h3>
           <ul className="mt-4 space-y-3 text-sm">
             <li className="flex gap-2.5">
@@ -111,15 +124,19 @@ export function Footer() {
         <Container className="flex flex-col items-center justify-between gap-2 text-xs sm:flex-row">
           <div className="text-center sm:text-left">
             <p>
-              © {year} {siteConfig.fullName}. Bảo lưu mọi quyền.
+              © {year} {siteConfig.fullName}. {t.footer.rights}
             </p>
             <p className="mt-1 text-ink/50">
-              GĐKHĐ số {siteConfig.license.number} do {siteConfig.license.issuer} cấp
+              {t.footer.license(siteConfig.license.number, siteConfig.license.issuer)}
             </p>
           </div>
           <div className="flex items-center gap-5">
-            {siteConfig.footerLegalLinks.map((link) => (
-              <Link key={link.href} href={link.href} className="hover:text-primary-dark">
+            {t.footer.legalLinks.map((link) => (
+              <Link
+                key={link.href}
+                href={localizedHref(link.href, lang)}
+                className="hover:text-primary-dark"
+              >
                 {link.label}
               </Link>
             ))}

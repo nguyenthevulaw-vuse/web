@@ -1,9 +1,11 @@
 "use client";
 
 import { useEffect, useState, type ReactNode } from "react";
+import { usePathname } from "next/navigation";
 import { Play, Video, X } from "lucide-react";
 import { guideVideos } from "@/lib/data";
 import type { GuideVideo } from "@/lib/types";
+import { langFromPathname, dict } from "@/lib/i18n";
 import { cn } from "@/lib/utils";
 
 /**
@@ -18,6 +20,8 @@ import { cn } from "@/lib/utils";
  * - Hộp tự ẩn khi cuộn tới Footer để không che chân trang.
  */
 export function VideoGuideRail() {
+  const pathname = usePathname();
+  const t = dict[langFromPathname(pathname)].videoRail;
   const [open, setOpen] = useState(false); // hộp trượt ở màn hình nhỏ
   const [activeId, setActiveId] = useState<string | null>(null);
   const [hidden, setHidden] = useState(false); // ẩn khi tới Footer
@@ -52,13 +56,13 @@ export function VideoGuideRail() {
     <>
       {/* ===== Màn hình lớn: hộp video cố định luôn hiển thị ===== */}
       <aside
-        aria-label="Video hướng dẫn pháp luật"
+        aria-label={t.title}
         className={cn(
           "video-rail hidden max-h-[84vh] flex-col overflow-hidden rounded-2xl bg-white shadow-xl shadow-ink/15 ring-1 ring-ink/10 transition-opacity duration-300 xl:flex",
           hidden ? "pointer-events-none opacity-0" : "opacity-100",
         )}
       >
-        <PanelHeader />
+        <PanelHeader title={t.title} />
         <VideoBox videos={guideVideos} onPlay={setActiveId} />
       </aside>
 
@@ -66,7 +70,7 @@ export function VideoGuideRail() {
       <button
         type="button"
         onClick={() => setOpen(true)}
-        aria-label="Mở danh sách video hướng dẫn pháp luật"
+        aria-label={t.open}
         className={cn(
           "fixed right-0 top-1/2 z-30 -translate-y-1/2 rounded-l-xl bg-primary py-4 pl-3 pr-2.5 text-white shadow-lg shadow-ink/20 transition-all hover:brightness-95 xl:hidden",
           open ? "pointer-events-none translate-x-full opacity-0" : "opacity-100",
@@ -75,7 +79,7 @@ export function VideoGuideRail() {
         <span className="flex flex-col items-center gap-2">
           <Video className="h-5 w-5" />
           <span className="text-xs font-semibold [writing-mode:vertical-rl]">
-            Video pháp luật
+            {t.short}
           </span>
         </span>
       </button>
@@ -96,7 +100,7 @@ export function VideoGuideRail() {
           open ? "translate-x-0" : "translate-x-full",
         )}
       >
-        <PanelHeader onClose={() => setOpen(false)} />
+        <PanelHeader title={t.title} closeLabel={t.close} onClose={() => setOpen(false)} />
         <VideoBox videos={guideVideos} onPlay={setActiveId} />
       </aside>
 
@@ -113,7 +117,7 @@ export function VideoGuideRail() {
             <button
               type="button"
               onClick={() => setActiveId(null)}
-              aria-label="Đóng video"
+              aria-label={t.close}
               className="absolute right-2 top-2 z-10 flex h-9 w-9 items-center justify-center rounded-full bg-white/90 text-ink shadow transition-colors hover:bg-white"
             >
               <X className="h-5 w-5" />
@@ -137,17 +141,25 @@ export function VideoGuideRail() {
   );
 }
 
-function PanelHeader({ onClose }: { onClose?: () => void }): ReactNode {
+function PanelHeader({
+  title,
+  closeLabel = "Đóng",
+  onClose,
+}: {
+  title: string;
+  closeLabel?: string;
+  onClose?: () => void;
+}): ReactNode {
   return (
     <div className="flex items-center justify-between gap-2 bg-primary px-4 py-3 text-white">
       <span className="flex items-center gap-2 text-sm font-bold leading-tight">
-        <Video className="h-4 w-4 shrink-0" /> Video hướng dẫn pháp luật
+        <Video className="h-4 w-4 shrink-0" /> {title}
       </span>
       {onClose ? (
         <button
           type="button"
           onClick={onClose}
-          aria-label="Đóng"
+          aria-label={closeLabel}
           className="rounded-full p-1 transition-colors hover:bg-white/15"
         >
           <X className="h-4 w-4" />
