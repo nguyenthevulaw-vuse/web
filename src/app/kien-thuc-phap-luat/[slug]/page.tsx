@@ -31,7 +31,13 @@ export async function generateMetadata({
   return {
     title: article.title,
     description: article.excerpt,
-    alternates: { canonical: path },
+    alternates: {
+      canonical: path,
+      languages: {
+        "vi-VN": path,
+        en: `/en/kien-thuc-phap-luat/${article.slug}`,
+      },
+    },
     openGraph: {
       type: "article",
       title: article.title,

@@ -21,11 +21,11 @@ export function enHref(path: string): string {
 
 /**
  * Áp tiền tố ngôn ngữ cho một đường dẫn "gốc" (dạng tiếng Việt, không có /en).
- * Các bài Kiến thức pháp luật chưa có bản tiếng Anh nên luôn giữ đường dẫn gốc.
+ * Bài Kiến thức pháp luật nào chưa có bản tiếng Anh thì trang /en vẫn hiển thị
+ * (hiện nội dung tiếng Việt), nên không còn giữ riêng đường dẫn gốc.
  */
 export function localizedHref(path: string, lang: Lang): string {
   if (lang === "vi") return path;
-  if (path.startsWith("/kien-thuc-phap-luat")) return path; // chưa dịch 34 bài
   return enHref(path);
 }
 
@@ -36,8 +36,6 @@ export function switchLangHref(pathname: string, to: Lang): string {
     const stripped = pathname.replace(/^\/en(?=\/|$)/, "");
     return stripped === "" ? "/" : stripped;
   }
-  // Sang tiếng Anh. Những trang chỉ có bản tiếng Việt (bài viết) → về trang chủ EN.
-  if (pathname.startsWith("/kien-thuc-phap-luat")) return "/en";
   return enHref(pathname);
 }
 
