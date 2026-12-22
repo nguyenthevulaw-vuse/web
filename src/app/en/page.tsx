@@ -11,6 +11,7 @@ import { Commitments } from "@/components/home/commitments";
 import { CtaBanner } from "@/components/home/cta-banner";
 import { getLatestArticles, getPracticeAreas, getTeamMembers } from "@/lib/queries";
 import { localizeAreas, localizeMembers } from "@/lib/data-en";
+import { localizeArticles } from "@/lib/data-en-articles";
 import { dict } from "@/lib/i18n";
 
 export const metadata: Metadata = {
@@ -20,13 +21,14 @@ export const metadata: Metadata = {
 };
 
 export default async function HomePageEn() {
-  const [areasVi, membersVi, articles] = await Promise.all([
+  const [areasVi, membersVi, articlesVi] = await Promise.all([
     getPracticeAreas(),
     getTeamMembers(),
     getLatestArticles(6),
   ]);
   const areas = localizeAreas(areasVi, "en");
   const members = localizeMembers(membersVi, "en");
+  const articles = localizeArticles(articlesVi, "en");
 
   return (
     <>

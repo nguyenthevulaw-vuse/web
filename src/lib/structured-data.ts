@@ -84,6 +84,25 @@ export function articleLd(article: Article) {
   };
 }
 
+/** Dữ liệu bài viết (Article) cho trang chi tiết tiếng Anh. */
+export function articleLdEn(article: Article) {
+  const urlPath = `${siteConfig.url}/en/kien-thuc-phap-luat/${article.slug}`;
+  return {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    headline: article.title,
+    description: article.excerpt,
+    ...(article.image ? { image: `${siteConfig.url}${article.image}` } : {}),
+    datePublished: article.published_at,
+    dateModified: article.published_at,
+    inLanguage: "en",
+    author: { "@type": "Person", name: article.author },
+    publisher: { "@id": ORG_ID },
+    mainEntityOfPage: { "@type": "WebPage", "@id": urlPath },
+    url: urlPath,
+  };
+}
+
 /** Breadcrumb cho SEO. items: [{ name, url(path tương đối) }]. */
 export function breadcrumbLd(items: { name: string; path: string }[]) {
   return {

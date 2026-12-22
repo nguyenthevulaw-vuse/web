@@ -1,10 +1,11 @@
 import type { MetadataRoute } from "next";
 import { siteConfig } from "@/lib/site-config";
 import { getArticles, getPracticeAreas, getTeamMembers } from "@/lib/queries";
+import { hasEnArticle } from "@/lib/data-en-articles";
 
 // Những đường dẫn có cả bản tiếng Việt (gốc) và bản tiếng Anh (/en) — khai báo
 // hreflang để công cụ tìm kiếm hiểu quan hệ song ngữ. Bài Kiến thức pháp luật
-// chưa có bản tiếng Anh nên không có hreflang.
+// chỉ khai báo hreflang khi đã có bản dịch tiếng Anh (hasEnArticle).
 function bilingual(
   path: string,
   lastModified: Date,
@@ -40,13 +41,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { path: "/dieu-khoan-su-dung", priority: 0.3, changeFrequency: "yearly" as const },
   ].flatMap(({ path, priority, changeFrequency }) => bilingual(path, now, priority, changeFrequency));
 
-  // Trang danh sách Kiến thức pháp luật chỉ có bản tiếng Việt.
-  staticRoutes.push({
-    url: `${siteConfig.url}/kien-thuc-phap-luat`,
-    lastModified: now,
-    changeFrequency: "daily",
-    priority: 0.9,
-  });
+  // Trang danh sách Kiến thức pháp luật có cả bản tiếng Việt và tiếng Anh.
+  staticRoutes.push(...bilingual("/kien-thuc-phap-luat", now, 0.9, "daily"));
 
   const serviceRoutes: MetadataRoute.Sitemap = areas.flatMap((area) =>
     bilingual(`/dich-vu/${area.slug}`, now, 0.8, "monthly"),
@@ -56,12 +52,22 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     bilingual(`/doi-ngu/${member.slug}`, now, 0.6, "monthly"),
   );
 
-  const articleRoutes: MetadataRoute.Sitemap = articles.map((article) => ({
-    url: `${siteConfig.url}/kien-thuc-phap-luat/${article.slug}`,
-    lastModified: new Date(article.published_at),
-    changeFrequency: "monthly",
-    priority: 0.7,
-  }));
+  // Bài đã có bản tiếng Anh → khai báo song ngữ (VI + EN) kèm hreflang; bài
+  // chưa dịch → chỉ bản tiếng Việt.
+  const articleRoutes: MetadataRoute.Sitemap = articles.flatMap((article) => {
+    const published = new Date(article.published_at);
+    if (hasEnArticle(article.slug)) {
+      return bilingual(`/kien-thuc-phap-luat/${article.slug}`, published, 0.7, "monthly");
+    }
+    return [
+      {
+        url: `${siteConfig.url}/kien-thuc-phap-luat/${article.slug}`,
+        lastModified: published,
+        changeFrequency: "monthly" as const,
+        priority: 0.7,
+      },
+    ];
+  });
 
   return [...staticRoutes, ...serviceRoutes, ...teamRoutes, ...articleRoutes];
 }
