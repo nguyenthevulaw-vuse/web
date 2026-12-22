@@ -181,6 +181,32 @@ export const teamMembers: TeamMember[] = [
 
 export const articles: Article[] = [
   {
+    id: "32",
+    slug: "nghi-quyet-63-2026-xoa-no-le-phi-mon-bai-tien-cham-nop",
+    title:
+      "Nghị quyết 63/2026/QH16: Xóa nợ lệ phí môn bài và tiền chậm nộp cho người nộp thuế",
+    excerpt:
+      "Ngày 21/11/2026, Quốc hội khóa XVI thông qua Nghị quyết 63/2026/QH16, cho phép xử lý xóa nợ lệ phí môn bài và tiền chậm nộp đối với người nộp thuế đã ngừng hoạt động hoặc không hoạt động tại địa chỉ đã đăng ký; áp dụng đến hết ngày 30/6/2028.",
+    content:
+      "Ngày 21/11/2026, tại Kỳ họp thứ 2, Quốc hội khóa XVI đã thông qua Nghị quyết số 63/2026/QH16 về xử lý một số khoản nợ lệ phí môn bài và tiền chậm nộp nhằm tháo gỡ khó khăn cho người nộp thuế. Nghị quyết có hiệu lực thi hành kể từ ngày thông qua (21/11/2026) đến hết ngày 30/6/2028.\n\n## Nội dung mới đáng chú ý\n\n- Xóa khoản tiền lệ phí môn bài còn nợ và tiền chậm nộp phát sinh từ khoản lệ phí môn bài này đối với nhóm người nộp thuế thuộc diện áp dụng.\n- Người nộp thuế thuộc diện áp dụng mà trước đây thuộc đối tượng phải nộp lệ phí môn bài nhưng chưa kê khai, chưa nộp thì không phải kê khai, không phải nộp và không bị tính tiền chậm nộp đối với khoản này.\n- Đối với việc xóa tiền chậm nộp, người nộp thuế phải nộp đủ tiền nợ gốc và tiền phạt vi phạm hành chính (nếu có); nộp hồ sơ hợp lệ đề nghị khôi phục hoặc chấm dứt hiệu lực mã số thuế và được cơ quan thuế chấp nhận; đồng thời không thuộc các trường hợp loại trừ như trốn thuế, gian lận thuế hoặc sử dụng hóa đơn, chứng từ không hợp pháp.\n- Người nộp thuế không phải lập hồ sơ đề nghị xóa nợ; cơ quan thuế chủ động rà soát, xử lý dựa trên dữ liệu của hệ thống thông tin quản lý thuế.\n\n## Đối tượng & phạm vi áp dụng\n\n- Chính sách áp dụng cho người nộp thuế đã ngừng hoạt động nhưng chưa hoàn thành thủ tục chấm dứt hiệu lực mã số thuế, hoặc không còn hoạt động tại địa chỉ đã đăng ký; tình trạng được cơ quan thuế xác định đến hết ngày 23/10/2026.\n- Nghị quyết giúp xử lý dứt điểm các khoản nợ lệ phí môn bài tồn đọng kéo dài, tạo điều kiện cho hộ kinh doanh, cá nhân và doanh nghiệp thực hiện thủ tục khôi phục hoạt động hoặc đóng mã số thuế.\n- Lưu ý về thời hạn: để được xóa tiền chậm nộp, hồ sơ khôi phục hoặc chấm dứt hiệu lực mã số thuế và việc thanh toán nợ gốc cần được hoàn tất trong thời hạn Nghị quyết có hiệu lực, tức đến hết ngày 30/6/2028.\n\n## Khuyến nghị từ NTVLaw\n\nNgười nộp thuế đang ở tình trạng ngừng hoạt động hoặc không hoạt động tại địa chỉ đã đăng ký nên chủ động rà soát tình trạng mã số thuế và các khoản nợ để tận dụng chính sách trong thời hạn áp dụng. NTVLaw hỗ trợ cá nhân, hộ kinh doanh và doanh nghiệp kiểm tra nghĩa vụ thuế, chuẩn bị hồ sơ khôi phục hoặc chấm dứt hiệu lực mã số thuế đúng quy định. Quý khách hàng cần tư vấn vui lòng liên hệ hotline 0938 676 864.",
+    category: "thue",
+    author: "LS. Nguyễn Thế Vũ",
+    published_at: "2026-12-22",
+  },
+  {
+    id: "33",
+    slug: "luong-toi-thieu-vung-2027-nghi-dinh-399-2026",
+    title:
+      "Lương tối thiểu vùng năm 2027: Vùng I tăng lên 5.700.000 đồng/tháng theo Nghị định 399/2026/NĐ-CP",
+    excerpt:
+      "Từ ngày 01/01/2027, Nghị định 399/2026/NĐ-CP nâng lương tối thiểu vùng: Vùng I lên 5.700.000 đồng/tháng, Vùng II 5.080.000, Vùng III 4.450.000, Vùng IV 4.040.000 đồng/tháng, tăng thêm từ 310.000 đến 390.000 đồng so với trước.",
+    content:
+      "Ngày 02/11/2026, Chính phủ ban hành Nghị định số 399/2026/NĐ-CP quy định mức lương tối thiểu đối với người lao động làm việc theo hợp đồng lao động, có hiệu lực thi hành từ ngày 01/01/2027 và thay thế Nghị định số 293/2025/NĐ-CP. Theo đó, mức lương tối thiểu tháng và mức lương tối thiểu giờ ở cả bốn vùng đều được điều chỉnh tăng.\n\n## Nội dung mới đáng chú ý\n\nMức lương tối thiểu áp dụng từ ngày 01/01/2027 như sau:\n\n- Vùng I: 5.700.000 đồng/tháng; lương tối thiểu giờ 27.400 đồng/giờ.\n- Vùng II: 5.080.000 đồng/tháng; lương tối thiểu giờ 24.400 đồng/giờ.\n- Vùng III: 4.450.000 đồng/tháng; lương tối thiểu giờ 21.400 đồng/giờ.\n- Vùng IV: 4.040.000 đồng/tháng; lương tối thiểu giờ 19.400 đồng/giờ.\n\nSo với mức cũ, lương tối thiểu tháng tăng thêm từ 310.000 đồng đến 390.000 đồng tùy theo vùng.\n\n## Đối tượng & phạm vi áp dụng\n\n- Áp dụng đối với người lao động làm việc theo hợp đồng lao động theo quy định của Bộ luật Lao động và người sử dụng lao động, bao gồm doanh nghiệp, cơ quan, tổ chức, hợp tác xã, hộ gia đình, cá nhân có thuê mướn, sử dụng lao động.\n- Mức lương tối thiểu tháng là mức thấp nhất làm cơ sở để người sử dụng lao động và người lao động thỏa thuận, trả lương; mức lương tối thiểu giờ áp dụng đối với người lao động hưởng lương theo giờ.\n- Danh mục địa bàn áp dụng theo từng vùng được quy định cụ thể tại phụ lục ban hành kèm theo Nghị định. Doanh nghiệp cần đối chiếu địa bàn nơi hoạt động để xác định đúng vùng áp dụng.\n\n## Khuyến nghị từ NTVLaw\n\nDoanh nghiệp nên cập nhật kịp thời mức lương tối thiểu vùng mới vào thang bảng lương, hợp đồng lao động và chính sách tiền lương năm 2027, đặc biệt đối với người lao động đang hưởng mức lương gần sát mức tối thiểu, nhằm tránh rủi ro vi phạm và bị xử phạt hành chính. NTVLaw hỗ trợ doanh nghiệp rà soát hệ thống tiền lương, hợp đồng lao động và nghĩa vụ đóng bảo hiểm xã hội bắt buộc phù hợp với quy định mới. Quý khách hàng cần tư vấn vui lòng liên hệ hotline 0938 676 864.",
+    category: "lao-dong",
+    author: "LS. Nguyễn Thế Vũ",
+    published_at: "2026-12-22",
+  },
+  {
     id: "22",
     slug: "giam-30-phan-tram-thue-tncn-tndn-2026-2027",
     title:
