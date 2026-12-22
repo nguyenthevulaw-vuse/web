@@ -3,6 +3,8 @@ import { PageHero } from "@/components/ui/page-hero";
 import { Container } from "@/components/ui/container";
 import { Button } from "@/components/ui/button";
 import { FaqAccordion } from "@/components/faq/faq-accordion";
+import { JsonLd } from "@/components/seo/json-ld";
+import { faqLd } from "@/lib/structured-data";
 import { getFaqs } from "@/lib/queries";
 import { ArrowRight } from "lucide-react";
 
@@ -16,6 +18,7 @@ export default async function FaqPage() {
 
   return (
     <>
+      <JsonLd data={faqLd(faqs)} />
       <PageHero
         eyebrow="Giải đáp thắc mắc"
         title="Câu hỏi thường gặp"
