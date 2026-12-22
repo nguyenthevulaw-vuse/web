@@ -5,6 +5,7 @@ import { Header } from "@/components/layout/header";
 import { Footer } from "@/components/layout/footer";
 import { FloatingActions } from "@/components/layout/floating-actions";
 import { VideoGuideRail } from "@/components/layout/video-guide-rail";
+import { HtmlLangSync } from "@/components/layout/html-lang-sync";
 import { JsonLd } from "@/components/seo/json-ld";
 import { organizationLd } from "@/lib/structured-data";
 import { siteConfig } from "@/lib/site-config";
@@ -84,6 +85,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html lang="vi" className={`${beVietnamPro.variable} h-full antialiased`}>
       <body className="flex min-h-full flex-col font-sans">
         <JsonLd data={organizationLd()} />
+        <HtmlLangSync />
         <Header />
         <main className="flex-1">{children}</main>
         <Footer />

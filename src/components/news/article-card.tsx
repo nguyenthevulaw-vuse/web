@@ -4,6 +4,8 @@ import { ArrowRight, CalendarDays } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import type { Article } from "@/lib/types";
 import { categoryLabels } from "@/lib/types";
+import { categoryLabelsEn } from "@/lib/data-en";
+import { type Lang, localizedHref } from "@/lib/i18n";
 import { cn, formatDate } from "@/lib/utils";
 
 // Nền ảnh minh hoạ đổi màu lần lượt cam - xanh lá - xanh dương theo vị trí
@@ -16,6 +18,7 @@ export function ArticleCard({
   index = 0,
   href,
   articleCount,
+  lang = "vi",
 }: {
   article: Article;
   index?: number;
@@ -25,12 +28,18 @@ export function ArticleCard({
   // Số bài viết mà thẻ này đại diện — khi > 1 (thẻ đại diện cho một chủ đề
   // có nhiều bài viết), đổi nhãn "Đọc tiếp" thành "Xem tất cả X bài viết".
   articleCount?: number;
+  lang?: Lang;
 }) {
   const isTopicCard = articleCount !== undefined && articleCount > 1;
+  const categoryLabel =
+    lang === "en" ? categoryLabelsEn[article.category] : categoryLabels[article.category];
+  const readMore = lang === "en" ? "Read more" : "Đọc tiếp";
+  const viewAll =
+    lang === "en" ? `View all ${articleCount} articles` : `Xem tất cả ${articleCount} bài viết`;
 
   return (
     <Link
-      href={href ?? `/kien-thuc-phap-luat/${article.slug}`}
+      href={href ?? localizedHref(`/kien-thuc-phap-luat/${article.slug}`, lang)}
       className="group flex flex-col overflow-hidden rounded-2xl border border-ink/10 bg-white transition-all hover:-translate-y-1 hover:shadow-lg hover:shadow-primary/5"
     >
       {article.image ? (
@@ -51,12 +60,12 @@ export function ArticleCard({
           )}
         >
           <span className="text-sm font-semibold uppercase tracking-wide text-ink">
-            {categoryLabels[article.category]}
+            {categoryLabel}
           </span>
         </div>
       )}
       <div className="flex flex-1 flex-col p-5">
-        <Badge tone="primary">{categoryLabels[article.category]}</Badge>
+        <Badge tone="primary">{categoryLabel}</Badge>
         <h3 className="mt-3 line-clamp-2 text-base font-bold text-ink group-hover:text-primary-dark">
           {article.title}
         </h3>
@@ -69,7 +78,7 @@ export function ArticleCard({
             {formatDate(article.published_at)}
           </span>
           <span className="inline-flex items-center gap-1 font-semibold text-primary-dark opacity-0 transition-opacity group-hover:opacity-100">
-            {isTopicCard ? `Xem tất cả ${articleCount} bài viết` : "Đọc tiếp"}
+            {isTopicCard ? viewAll : readMore}
             <ArrowRight className="h-3.5 w-3.5" />
           </span>
         </div>

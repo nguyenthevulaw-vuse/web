@@ -2,11 +2,12 @@ import Image from "next/image";
 import Link from "next/link";
 import { Scale } from "lucide-react";
 import type { TeamMember } from "@/lib/types";
+import { type Lang, localizedHref } from "@/lib/i18n";
 
-export function TeamCard({ member }: { member: TeamMember }) {
+export function TeamCard({ member, lang = "vi" }: { member: TeamMember; lang?: Lang }) {
   return (
     <Link
-      href={`/doi-ngu/${member.slug}`}
+      href={localizedHref(`/doi-ngu/${member.slug}`, lang)}
       className="group block overflow-hidden rounded-2xl border border-ink/10 bg-white transition-all hover:-translate-y-1 hover:shadow-lg hover:shadow-primary/5"
     >
       {member.image ? (
