@@ -181,6 +181,20 @@ export const teamMembers: TeamMember[] = [
 
 export const articles: Article[] = [
   {
+    id: "39",
+    slug: "tang-thue-tieu-thu-dac-biet-ruou-bia-2027",
+    title:
+      "Từ 01/01/2027: Tăng thuế tiêu thụ đặc biệt với rượu, bia theo lộ trình (Luật số 66/2025/QH15)",
+    excerpt:
+      "Theo Luật Thuế tiêu thụ đặc biệt số 66/2025/QH15, từ ngày 01/01/2027 thuế suất thuế tiêu thụ đặc biệt đối với bia và rượu từ 20 độ trở lên tăng từ 65% lên 70%; rượu dưới 20 độ tăng từ 35% lên 40%, theo lộ trình tăng dần đến năm 2031.",
+    content:
+      "Theo Luật Thuế tiêu thụ đặc biệt số 66/2025/QH15 được Quốc hội thông qua ngày 14/6/2025 (có hiệu lực thi hành từ ngày 01/01/2026), thuế suất thuế tiêu thụ đặc biệt (TTĐB) đối với rượu, bia được điều chỉnh tăng theo lộ trình từng năm. Từ ngày 01/01/2027, thuế suất TTĐB đối với bia và rượu từ 20 độ trở lên tăng từ 65% lên 70%; đối với rượu dưới 20 độ tăng từ 35% lên 40%. Đây là bước tăng tiếp theo trong lộ trình kéo dài đến năm 2031.\n\n![Rót rượu vang đỏ vào ly, minh họa mặt hàng rượu thuộc diện chịu thuế tiêu thụ đặc biệt](/kien-thuc/tang-thue-tieu-thu-dac-biet-ruou-bia-2027-mh.jpg =1200x675)\n\n## Nội dung mới đáng chú ý\n\n- Lộ trình thuế suất TTĐB đối với rượu từ 20 độ trở lên và đối với bia: 65% (năm 2026) → 70% (2027) → 75% (2028) → 80% (2029) → 85% (2030) → 90% (từ năm 2031).\n- Lộ trình thuế suất TTĐB đối với rượu dưới 20 độ: 35% (năm 2026) → 40% (2027) → 45% (2028) → 50% (2029) → 55% (2030) → 60% (từ năm 2031).\n- Như vậy, kể từ ngày 01/01/2027, mỗi năm thuế suất TTĐB đối với rượu, bia tăng thêm 5 điểm phần trăm cho đến khi đạt mức cao nhất vào năm 2031.\n- Đối với thuốc lá: thuế suất theo tỷ lệ phần trăm được giữ ở mức 75%, đồng thời bổ sung mức thuế tuyệt đối tăng dần theo lộ trình. Riêng thuốc lá điếu, mức thuế tuyệt đối áp dụng từ năm 2027 là 2.000 đồng/bao (loại 20 điếu) và tăng dần đến 10.000 đồng/bao vào năm 2031.\n- Thuế TTĐB là thuế gián thu, cấu thành trong giá bán; việc tăng thuế suất theo lộ trình dự kiến làm tăng giá thành và giá bán lẻ của rượu, bia, thuốc lá qua từng năm.\n\n## Đối tượng & phạm vi áp dụng\n\n- Doanh nghiệp sản xuất, nhập khẩu rượu, bia, thuốc lá và các cơ sở kinh doanh dịch vụ ăn uống, giải trí có liên quan.\n- Người tiêu dùng chịu tác động gián tiếp thông qua giá bán sản phẩm.\n- Lưu ý: thuế suất và mức thuế tuyệt đối cụ thể cho từng mặt hàng, từng năm được xác định theo đúng Điều 8 của Luật số 66/2025/QH15. Ngoài rượu, bia, thuốc lá, Luật còn điều chỉnh nhiều nhóm hàng hóa, dịch vụ khác thuộc diện chịu thuế TTĐB; doanh nghiệp cần đối chiếu toàn văn để áp dụng chính xác.\n\n## Khuyến nghị từ NTVLaw\n\nDoanh nghiệp sản xuất, nhập khẩu và kinh doanh rượu, bia, thuốc lá nên chủ động cập nhật lộ trình tăng thuế để điều chỉnh kế hoạch giá, hợp đồng cung ứng và nghĩa vụ kê khai thuế áp dụng từ ngày 01/01/2027. Việc rà soát các hợp đồng dài hạn, chính sách giá và hồ sơ kê khai TTĐB sẽ giúp hạn chế rủi ro tranh chấp và bị truy thu. NTVLaw hỗ trợ doanh nghiệp rà soát hợp đồng, tư vấn tuân thủ nghĩa vụ thuế và xử lý vướng mắc với cơ quan thuế. Quý khách hàng cần tư vấn vui lòng liên hệ hotline 0938 676 864.",
+    category: "thue",
+    author: "LS. Nguyễn Thế Vũ",
+    published_at: "2026-12-23",
+    image: "/kien-thuc/tang-thue-tieu-thu-dac-biet-ruou-bia-2027.jpg",
+  },
+  {
     id: "38",
     slug: "nghi-dinh-401-2026-xu-phat-cong-nghiep-cong-nghe-so",
     title:
