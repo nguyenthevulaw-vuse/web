@@ -76,11 +76,26 @@ export type ContactSubmission = {
 export type GuideVideo = {
   id: string;
   title: string;
-  // ID video trên YouTube — phần sau "watch?v=" hoặc sau "youtu.be/".
-  youtubeId: string;
   // Chủ đề ngắn hiển thị dạng nhãn (ví dụ "Sở hữu trí tuệ") — không bắt buộc.
   topic?: string;
-};
+  // Căn cứ pháp lý và lưu ý, hiện dưới trình phát — không bắt buộc.
+  note?: string;
+  // Bản tiếng Anh của phần chữ, dùng cho các trang /en — không bắt buộc.
+  en?: { title: string; topic?: string; note?: string };
+} & (
+  | {
+      // ID video trên YouTube — phần sau "watch?v=" hoặc sau "youtu.be/".
+      youtubeId: string;
+      src?: undefined;
+      poster?: undefined;
+    }
+  | {
+      // Video lưu ngay trên website: file mp4 và ảnh bìa trong public/video/.
+      src: string;
+      poster: string;
+      youtubeId?: undefined;
+    }
+);
 
 // Thuế đặt đầu tiên vì là chủ đề được khách hàng quan tâm, tìm đọc nhiều
 // nhất — thứ tự khai báo ở đây quyết định thứ tự hiển thị của tab lọc danh
