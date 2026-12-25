@@ -5,7 +5,7 @@ import { usePathname } from "next/navigation";
 import { Play, Video, X } from "lucide-react";
 import { guideVideos } from "@/lib/data";
 import type { GuideVideo } from "@/lib/types";
-import { langFromPathname, dict } from "@/lib/i18n";
+import { langFromPathname, dict, type Lang } from "@/lib/i18n";
 import { cn } from "@/lib/utils";
 
 /**
@@ -15,18 +15,21 @@ import { cn } from "@/lib/utils";
  * - Màn hình ≥1280px: hộp cố định LUÔN hiển thị ở bên phải, nằm trong khoảng
  *   lề đã chừa sẵn (xem .video-rail trong globals.css) nên không đè nội dung.
  * - Màn hình nhỏ hơn: nút nhỏ ở cạnh phải, bấm để mở hộp dạng trượt.
- * - Bấm một video sẽ mở trình phát YouTube dạng cửa sổ nổi; iframe chỉ tải
- *   khi người xem bấm phát (dùng youtube-nocookie).
+ * - Bấm một video sẽ mở trình phát dạng cửa sổ nổi, chỉ tải khi người xem bấm
+ *   phát: iframe youtube-nocookie với video YouTube, thẻ <video> với file mp4
+ *   lưu trong public/video/.
  * - Hộp tự ẩn khi cuộn tới Footer để không che chân trang.
  */
 export function VideoGuideRail() {
   const pathname = usePathname();
-  const t = dict[langFromPathname(pathname)].videoRail;
+  const lang = langFromPathname(pathname);
+  const t = dict[lang].videoRail;
   const [open, setOpen] = useState(false); // hộp trượt ở màn hình nhỏ
   const [activeId, setActiveId] = useState<string | null>(null);
   const [hidden, setHidden] = useState(false); // ẩn khi tới Footer
 
-  const activeVideo = guideVideos.find((v) => v.youtubeId === activeId) ?? null;
+  const videos = guideVideos.map((v) => localize(v, lang));
+  const activeVideo = videos.find((v) => v.id === activeId) ?? null;
 
   useEffect(() => {
     function onKey(e: KeyboardEvent) {
@@ -63,7 +66,7 @@ export function VideoGuideRail() {
         )}
       >
         <PanelHeader title={t.title} />
-        <VideoBox videos={guideVideos} onPlay={setActiveId} />
+        <VideoBox videos={videos} onPlay={setActiveId} />
       </aside>
 
       {/* ===== Màn hình nhỏ: nút mở + hộp trượt ===== */}
@@ -101,7 +104,7 @@ export function VideoGuideRail() {
         )}
       >
         <PanelHeader title={t.title} closeLabel={t.close} onClose={() => setOpen(false)} />
-        <VideoBox videos={guideVideos} onPlay={setActiveId} />
+        <VideoBox videos={videos} onPlay={setActiveId} />
       </aside>
 
       {/* ===== Trình phát video (mọi kích thước) ===== */}
@@ -123,22 +126,42 @@ export function VideoGuideRail() {
               <X className="h-5 w-5" />
             </button>
             <div className="aspect-video w-full">
-              <iframe
-                src={`https://www.youtube-nocookie.com/embed/${activeVideo.youtubeId}?autoplay=1&rel=0`}
-                title={activeVideo.title}
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                allowFullScreen
-                className="h-full w-full"
-              />
+              {activeVideo.src ? (
+                <video
+                  src={activeVideo.src}
+                  poster={activeVideo.poster}
+                  aria-label={activeVideo.title}
+                  controls
+                  autoPlay
+                  playsInline
+                  className="h-full w-full"
+                />
+              ) : (
+                <iframe
+                  src={`https://www.youtube-nocookie.com/embed/${activeVideo.youtubeId}?autoplay=1&rel=0`}
+                  title={activeVideo.title}
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  allowFullScreen
+                  className="h-full w-full"
+                />
+              )}
             </div>
-            <p className="bg-white px-4 py-3 text-sm font-semibold text-ink">
-              {activeVideo.title}
-            </p>
+            <div className="bg-white px-4 py-3">
+              <p className="text-sm font-semibold text-ink">{activeVideo.title}</p>
+              {activeVideo.note ? (
+                <p className="mt-1 text-xs leading-relaxed text-ink/70">{activeVideo.note}</p>
+              ) : null}
+            </div>
           </div>
         </div>
       ) : null}
     </>
   );
+}
+
+/** Lấy phần chữ theo ngôn ngữ của trang; thiếu bản tiếng Anh thì giữ tiếng Việt. */
+function localize(video: GuideVideo, lang: Lang): GuideVideo {
+  return lang === "en" && video.en ? { ...video, ...video.en } : video;
 }
 
 function PanelHeader({
@@ -178,18 +201,18 @@ function VideoBox({
   onPlay,
 }: {
   videos: GuideVideo[];
-  onPlay: (youtubeId: string) => void;
+  onPlay: (id: string) => void;
 }): ReactNode {
   const [featured, ...rest] = videos;
 
   return (
     <div className="flex flex-col gap-3 overflow-y-auto p-3">
       {/* Video nổi bật */}
-      <button type="button" onClick={() => onPlay(featured.youtubeId)} className="group text-left">
+      <button type="button" onClick={() => onPlay(featured.id)} className="group text-left">
         <span className="relative block overflow-hidden rounded-xl ring-1 ring-ink/10">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src={`https://img.youtube.com/vi/${featured.youtubeId}/hqdefault.jpg`}
+            src={featured.poster ?? `https://img.youtube.com/vi/${featured.youtubeId}/hqdefault.jpg`}
             alt={featured.title}
             loading="lazy"
             className="aspect-video w-full object-cover transition-transform duration-300 group-hover:scale-105"
@@ -217,7 +240,7 @@ function VideoBox({
             <li key={video.id}>
               <button
                 type="button"
-                onClick={() => onPlay(video.youtubeId)}
+                onClick={() => onPlay(video.id)}
                 className="group flex w-full items-start gap-2 py-2.5 text-left"
               >
                 <Video className="mt-0.5 h-4 w-4 shrink-0 text-primary" />

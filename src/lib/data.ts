@@ -1968,9 +1968,23 @@ Chuyển đổi từ hộ kinh doanh thành doanh nghiệp là bước đi phù 
 ];
 
 // Video hướng dẫn pháp luật — hiển thị ở bảng video dọc bên phải mọi trang.
-// Video mới thêm vào đầu danh sách sẽ hiện lên trước. Mỗi mục chỉ cần ID
-// video trên YouTube (phần sau "youtu.be/" hoặc "watch?v=").
+// Video mới thêm vào đầu danh sách sẽ hiện lên trước. Mỗi mục dùng một trong hai:
+// - youtubeId: ID video trên YouTube (phần sau "youtu.be/" hoặc "watch?v=");
+// - src + poster: file mp4 và ảnh bìa đặt trong public/video/.
 export const guideVideos: GuideVideo[] = [
+  {
+    id: "2",
+    title: "Hộ kinh doanh từ 2027: nên tính thuế theo doanh thu hay theo lãi?",
+    src: "/video/thue-ho-kinh-doanh-2027.mp4",
+    poster: "/video/thue-ho-kinh-doanh-2027.jpg",
+    topic: "Thuế",
+    note: "Căn cứ: Luật 33/2026/QH16; Luật 109/2025/QH15; Nghị quyết 43/2026/QH16; Nghị định 68/2026, 141/2026, 398/2026/NĐ-CP. Các số đã trừ phần giảm 30% của năm 2026 và 2027. Ví dụ giả định, chưa gồm thuế GTGT. Nội dung cung cấp thông tin chung, không thay cho tư vấn từng trường hợp cụ thể. Video có sự hỗ trợ của AI.",
+    en: {
+      title: "Business households from 2027: pay tax on revenue or on profit?",
+      topic: "Tax",
+      note: "Video in Vietnamese. Legal basis: Law 33/2026/QH16; Law 109/2025/QH15; Resolution 43/2026/QH16; Decrees 68/2026, 141/2026 and 398/2026/ND-CP. Figures already include the 30% reduction for 2026 and 2027. Hypothetical example, VAT not included. General information only, not a substitute for advice on a specific case. Made with the help of AI.",
+    },
+  },
   {
     id: "1",
     title: "Luật Sở hữu trí tuệ",
