@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState, type ReactNode } from "react";
+import { useEffect, useState, useSyncExternalStore, type ReactNode } from "react";
 import { usePathname } from "next/navigation";
 import { Play, Video, X } from "lucide-react";
 import { guideVideos } from "@/lib/data";
@@ -28,7 +28,10 @@ export function VideoGuideRail() {
   const [activeId, setActiveId] = useState<string | null>(null);
   const [hidden, setHidden] = useState(false); // ẩn khi tới Footer
 
-  const videos = guideVideos.map((v) => localize(v, lang));
+  const published = useSyncExternalStore(subscribeClock, publishedCount, () => 0);
+  const videos = guideVideos
+    .filter((v) => !v.publishAt || (published > 0 && isPublished(v)))
+    .map((v) => localize(v, lang));
   const activeVideo = videos.find((v) => v.id === activeId) ?? null;
 
   useEffect(() => {
@@ -53,7 +56,7 @@ export function VideoGuideRail() {
     return () => observer.disconnect();
   }, []);
 
-  if (guideVideos.length === 0) return null;
+  if (videos.length === 0) return null;
 
   return (
     <>
@@ -157,6 +160,20 @@ export function VideoGuideRail() {
       ) : null}
     </>
   );
+}
+
+/** Video hẹn giờ: trang tĩnh không biết giờ hiện tại nên chỉ xét ở trình duyệt. */
+function isPublished(video: GuideVideo): boolean {
+  return !video.publishAt || Date.parse(video.publishAt) <= Date.now();
+}
+
+function publishedCount(): number {
+  return guideVideos.filter((v) => v.publishAt && isPublished(v)).length;
+}
+
+function subscribeClock(onChange: () => void): () => void {
+  const timer = setInterval(onChange, 60_000);
+  return () => clearInterval(timer);
 }
 
 /** Lấy phần chữ theo ngôn ngữ của trang; thiếu bản tiếng Anh thì giữ tiếng Việt. */

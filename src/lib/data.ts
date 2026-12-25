@@ -1971,12 +1971,25 @@ Chuyển đổi từ hộ kinh doanh thành doanh nghiệp là bước đi phù 
 // Video mới thêm vào đầu danh sách sẽ hiện lên trước. Mỗi mục dùng một trong hai:
 // - youtubeId: ID video trên YouTube (phần sau "youtu.be/" hoặc "watch?v=");
 // - src + poster: file mp4 và ảnh bìa đặt trong public/video/.
+// Thêm publishAt để hẹn giờ: video tự hiện khi tới giờ, không cần đăng lại web.
 export const guideVideos: GuideVideo[] = [
+  {
+    id: "3",
+    title: "Thu nhập 6,8 triệu một tháng vẫn có thể dưới lương tối thiểu 2027",
+    youtubeId: "d5D_M0akbRM",
+    topic: "Lao động",
+    publishAt: "2026-12-30T09:00:00+07:00",
+    note: "Căn cứ: Điều 90 Bộ luật Lao động 2019; Nghị định 399/2026/NĐ-CP; Nghị định 283/2026/NĐ-CP. Ví dụ giả định, áp dụng cho vùng I từ 01/01/2027, người lao động làm đủ giờ và đủ định mức. Nội dung cung cấp thông tin chung, không thay cho tư vấn từng trường hợp cụ thể. Video có sự hỗ trợ của AI.",
+    en: {
+      title: "Earning VND 6.8 million a month can still be below the 2027 minimum wage",
+      topic: "Labor",
+      note: "Video in Vietnamese. Legal basis: Article 90 of the 2019 Labor Code; Decree 399/2026/ND-CP; Decree 283/2026/ND-CP. Hypothetical example for Region I from January 1, 2027, for an employee working full hours and meeting work norms. General information only, not a substitute for advice on a specific case. Made with the help of AI.",
+    },
+  },
   {
     id: "2",
     title: "Hộ kinh doanh từ 2027: nên tính thuế theo doanh thu hay theo lãi?",
-    src: "/video/thue-ho-kinh-doanh-2027.mp4",
-    poster: "/video/thue-ho-kinh-doanh-2027.jpg",
+    youtubeId: "6OC1BE_pTw0",
     topic: "Thuế",
     note: "Căn cứ: Luật 33/2026/QH16; Luật 109/2025/QH15; Nghị quyết 43/2026/QH16; Nghị định 68/2026, 141/2026, 398/2026/NĐ-CP. Các số đã trừ phần giảm 30% của năm 2026 và 2027. Ví dụ giả định, chưa gồm thuế GTGT. Nội dung cung cấp thông tin chung, không thay cho tư vấn từng trường hợp cụ thể. Video có sự hỗ trợ của AI.",
     en: {
