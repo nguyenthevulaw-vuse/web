@@ -78,6 +78,9 @@ export type GuideVideo = {
   title: string;
   // Chủ đề ngắn hiển thị dạng nhãn (ví dụ "Sở hữu trí tuệ") — không bắt buộc.
   topic?: string;
+  // Hẹn giờ đăng, dạng "2026-12-30T09:00:00+07:00": trước giờ này video chưa
+  // hiện trong khung (bản trên YouTube không bị ảnh hưởng) — không bắt buộc.
+  publishAt?: string;
   // Căn cứ pháp lý và lưu ý, hiện dưới trình phát — không bắt buộc.
   note?: string;
   // Bản tiếng Anh của phần chữ, dùng cho các trang /en — không bắt buộc.
