@@ -8,6 +8,7 @@ import { Container } from "@/components/ui/container";
 import { Badge } from "@/components/ui/badge";
 import { ArticleCard } from "@/components/news/article-card";
 import { RichText } from "@/components/ui/rich-text";
+import { ArticleComments } from "@/components/comments/article-comments";
 import { JsonLd } from "@/components/seo/json-ld";
 import { articleLd, breadcrumbLd } from "@/lib/structured-data";
 import { getArticle, getArticles } from "@/lib/queries";
@@ -144,6 +145,8 @@ export default async function ArticleDetailPage({
               Quay lại danh sách bài viết
             </Link>
           </div>
+
+          <ArticleComments slug={article.slug} lang="vi" />
 
           {related.length > 0 ? (
             <div className="mx-auto mt-16 max-w-5xl border-t border-ink/10 pt-12">
