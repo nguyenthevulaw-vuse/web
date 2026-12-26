@@ -18,15 +18,14 @@ const T = {
   vi: {
     heading: "Bình luận",
     privacy:
-      "Lưu ý: vui lòng không chia sẻ thông tin cá nhân hay chi tiết vụ việc riêng của bạn trong phần bình luận công khai. Bình luận sẽ hiển thị sau khi được kiểm duyệt.",
+      "Lưu ý: vui lòng không chia sẻ thông tin cá nhân hay chi tiết vụ việc riêng của bạn trong phần bình luận công khai.",
     placeholder: "Chia sẻ ý kiến của bạn về bài viết...",
     replyPlaceholder: "Viết trả lời...",
     submit: "Gửi bình luận",
     sending: "Đang gửi...",
     reply: "Trả lời",
     cancel: "Huỷ",
-    pending:
-      "Cảm ơn bạn! Bình luận đang chờ kiểm duyệt và sẽ hiển thị sau khi được duyệt.",
+    posted: "Cảm ơn bạn! Bình luận của bạn đã được đăng.",
     error: "Có lỗi xảy ra, vui lòng thử lại.",
     notReady: "Tính năng bình luận sẽ sớm có mặt.",
     empty: "Chưa có bình luận nào. Hãy là người đầu tiên chia sẻ ý kiến.",
@@ -38,15 +37,14 @@ const T = {
   en: {
     heading: "Comments",
     privacy:
-      "Note: please do not share personal information or private details of your case in this public comment section. Comments appear after moderation.",
+      "Note: please do not share personal information or private details of your case in this public comment section.",
     placeholder: "Share your thoughts on this article...",
     replyPlaceholder: "Write a reply...",
     submit: "Post comment",
     sending: "Sending...",
     reply: "Reply",
     cancel: "Cancel",
-    pending:
-      "Thank you! Your comment is awaiting moderation and will appear once approved.",
+    posted: "Thank you! Your comment has been posted.",
     error: "Something went wrong, please try again.",
     notReady: "Comments are coming soon.",
     empty: "No comments yet. Be the first to share your thoughts.",
@@ -80,14 +78,14 @@ function CommentForm({
   parentId,
   lang,
   compact,
-  onPending,
+  onPosted,
   onCancel,
 }: {
   slug: string;
   parentId?: string | null;
   lang: Lang;
   compact?: boolean;
-  onPending: () => void;
+  onPosted: () => void;
   onCancel?: () => void;
 }) {
   const t = T[lang];
@@ -118,7 +116,7 @@ function CommentForm({
       }
       setContent("");
       setStatus("idle");
-      onPending();
+      onPosted();
     } catch {
       setStatus("error");
     }
@@ -182,7 +180,7 @@ function CommentItem({
   lang,
   liked,
   onLike,
-  onPending,
+  onPosted,
 }: {
   comment: Comment;
   replies: Comment[];
@@ -190,11 +188,10 @@ function CommentItem({
   lang: Lang;
   liked: Set<string>;
   onLike: (id: string) => void;
-  onPending: (msg: string) => void;
+  onPosted: () => void;
 }) {
   const t = T[lang];
   const [showReply, setShowReply] = useState(false);
-  const [replyPending, setReplyPending] = useState(false);
   const isLiked = liked.has(comment.id);
 
   return (
@@ -234,23 +231,17 @@ function CommentItem({
           </div>
 
           {showReply ? (
-            replyPending ? (
-              <p className="mt-3 rounded-lg bg-primary/5 px-3 py-2 text-xs text-ink/70">
-                {t.pending}
-              </p>
-            ) : (
-              <CommentForm
-                slug={slug}
-                parentId={comment.id}
-                lang={lang}
-                compact
-                onCancel={() => setShowReply(false)}
-                onPending={() => {
-                  setReplyPending(true);
-                  onPending(t.pending);
-                }}
-              />
-            )
+            <CommentForm
+              slug={slug}
+              parentId={comment.id}
+              lang={lang}
+              compact
+              onCancel={() => setShowReply(false)}
+              onPosted={() => {
+                setShowReply(false);
+                onPosted();
+              }}
+            />
           ) : null}
 
           {replies.length > 0 ? (
@@ -369,7 +360,14 @@ export function ArticleComments({ slug, lang = "vi" }: { slug: string; lang?: La
         {t.privacy}
       </p>
 
-      <CommentForm slug={slug} lang={lang} onPending={() => setFlash(t.pending)} />
+      <CommentForm
+        slug={slug}
+        lang={lang}
+        onPosted={() => {
+          setFlash(t.posted);
+          load();
+        }}
+      />
 
       {flash ? (
         <p className="mt-3 rounded-lg bg-primary/5 px-4 py-3 text-sm text-ink/80">{flash}</p>
@@ -394,7 +392,10 @@ export function ArticleComments({ slug, lang = "vi" }: { slug: string; lang?: La
                 lang={lang}
                 liked={liked}
                 onLike={onLike}
-                onPending={(msg) => setFlash(msg)}
+                onPosted={() => {
+                  setFlash(t.posted);
+                  load();
+                }}
               />
             ))}
           </div>
