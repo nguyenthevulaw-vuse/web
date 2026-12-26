@@ -5,8 +5,9 @@
  * `supabase/migrations/0002_comments.sql`). Khi CHƯA cấu hình Supabase, các
  * hàm ở đây trả về rỗng / báo "chưa sẵn sàng" để trang không lỗi.
  *
- * Độc giả chỉ gửi NỘI DUNG (không tên, không email). Bình luận mặc định ở
- * trạng thái chờ duyệt và chỉ hiển thị khi đã được duyệt (approved = true).
+ * Độc giả chỉ gửi NỘI DUNG (không tên, không email). Bình luận được đăng công
+ * khai ngay (approved = true), không cần duyệt thủ công. Quản trị viên vẫn có
+ * thể ẩn/xoá một bình luận trong Supabase (đổi approved = false hoặc xoá dòng).
  */
 import { createSupabaseServerClient } from "./supabase/server";
 
@@ -53,7 +54,7 @@ export async function createComment(input: {
     article_slug: input.slug,
     content: input.content,
     parent_id: input.parentId ?? null,
-    approved: false,
+    approved: true, // đăng ngay, không cần duyệt
     likes: 0,
   });
 

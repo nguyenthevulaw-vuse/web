@@ -22,7 +22,7 @@ const createSchema = z.object({
   website: z.string().max(0).optional(),
 });
 
-// POST /api/comments → gửi một bình luận mới (chờ duyệt). Chỉ cần nội dung.
+// POST /api/comments → gửi một bình luận mới (đăng ngay). Chỉ cần nội dung.
 export async function POST(request: Request) {
   let body: unknown;
   try {
@@ -41,7 +41,7 @@ export async function POST(request: Request) {
 
   // Honeypot bị điền → coi như spam, trả về "thành công" giả để không lộ cơ chế.
   if (parsed.data.website) {
-    return NextResponse.json({ success: true, pending: true });
+    return NextResponse.json({ success: true, pending: false });
   }
 
   const result = await createComment({
@@ -63,6 +63,6 @@ export async function POST(request: Request) {
     );
   }
 
-  // pending = true: bình luận đã nhận nhưng đang chờ duyệt, chưa hiển thị công khai.
-  return NextResponse.json({ success: true, pending: true });
+  // pending = false: bình luận đã được đăng công khai ngay.
+  return NextResponse.json({ success: true, pending: false });
 }
