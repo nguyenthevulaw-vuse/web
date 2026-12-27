@@ -2352,6 +2352,18 @@ Chuyển đổi từ hộ kinh doanh thành doanh nghiệp là bước đi phù 
 // Thêm publishAt để hẹn giờ: video tự hiện khi tới giờ, không cần đăng lại web.
 export const guideVideos: GuideVideo[] = [
   {
+    id: "7",
+    title: "Thuế GTGT trở lại 10% từ 01/01/2027: người bán cần làm gì?",
+    youtubeId: "A9c84YXIXSk",
+    topic: "Thuế",
+    note: "Căn cứ: Nghị quyết 204/2025/QH15; Nghị định 174/2025/NĐ-CP; Điều 8, Điều 9 Luật Thuế GTGT 48/2024/QH15; Điều 9 Nghị định 254/2026/NĐ-CP; Công văn 20931/BTC-CST ngày 22/12/2026. Ví dụ giả định. Nội dung cung cấp thông tin chung, không thay cho tư vấn từng trường hợp cụ thể. Video có sự hỗ trợ của AI.",
+    en: {
+      title: "VAT returns to 10% from January 1, 2027: what should sellers do?",
+      topic: "Tax",
+      note: "Video in Vietnamese. Legal basis: Resolution 204/2025/QH15; Decree 174/2025/ND-CP; Articles 8 and 9 of the VAT Law 48/2024/QH15; Article 9 of Decree 254/2026/ND-CP; Official Letter 20931/BTC-CST dated December 22, 2026. Hypothetical example. General information only, not a substitute for advice on a specific case. Made with the help of AI.",
+    },
+  },
+  {
     id: "4",
     title: "Còn nợ thuế, ra sân bay có bị chặn không?",
     youtubeId: "9QmGJDEB32I",
