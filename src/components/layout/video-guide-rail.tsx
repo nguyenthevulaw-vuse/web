@@ -64,7 +64,7 @@ export function VideoGuideRail() {
       <aside
         aria-label={t.title}
         className={cn(
-          "video-rail hidden max-h-[84vh] flex-col overflow-hidden rounded-2xl bg-white shadow-xl shadow-ink/15 ring-1 ring-ink/10 transition-opacity duration-300 xl:flex",
+          "video-rail hidden max-h-[max(20rem,calc(100vh-21rem))] flex-col overflow-hidden rounded-2xl bg-white shadow-xl shadow-ink/15 ring-1 ring-ink/10 transition-opacity duration-300 xl:flex",
           hidden ? "pointer-events-none opacity-0" : "opacity-100",
         )}
       >
