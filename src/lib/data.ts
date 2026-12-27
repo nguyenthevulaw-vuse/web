@@ -2198,6 +2198,18 @@ Chuyển đổi từ hộ kinh doanh thành doanh nghiệp là bước đi phù 
 // Thêm publishAt để hẹn giờ: video tự hiện khi tới giờ, không cần đăng lại web.
 export const guideVideos: GuideVideo[] = [
   {
+    id: "4",
+    title: "Còn nợ thuế, ra sân bay có bị chặn không?",
+    youtubeId: "9QmGJDEB32I",
+    topic: "Thuế",
+    note: "Căn cứ: Điều 1, Điều 6, Điều 8 Nghị quyết số 51/2026/NQ-CP, áp dụng từ 25/12/2026 đến hết ngày 30/6/2028. Tạm ngưng không phải là xóa nợ, số thuế còn nợ vẫn phải nộp. Nội dung cung cấp thông tin chung, không thay cho tư vấn từng trường hợp cụ thể. Video có sự hỗ trợ của AI.",
+    en: {
+      title: "Owing tax in Vietnam: will you be stopped at the airport?",
+      topic: "Tax",
+      note: "Video in Vietnamese. Legal basis: Articles 1, 6 and 8 of Resolution No. 51/2026/NQ-CP, applied from December 25, 2026 to the end of June 30, 2028. Putting exit suspension on hold does not write off the tax debt; the outstanding tax must still be paid. General information only, not a substitute for advice on a specific case. Made with the help of AI.",
+    },
+  },
+  {
     id: "3",
     title: "Thu nhập 6,8 triệu một tháng vẫn có thể dưới lương tối thiểu 2027",
     youtubeId: "d5D_M0akbRM",
