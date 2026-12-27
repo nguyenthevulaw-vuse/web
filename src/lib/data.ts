@@ -181,6 +181,20 @@ export const teamMembers: TeamMember[] = [
 
 export const articles: Article[] = [
   {
+    id: "20",
+    slug: "thue-gtgt-8-phan-tram-het-hieu-luc-2026",
+    title:
+      "Thuế GTGT trở lại 10% từ ngày 01/01/2027: Nội dung Công văn 20931/BTC-CST và việc cần làm trước 31/12/2026",
+    excerpt:
+      "Tại Công văn số 20931/BTC-CST ngày 22/12/2026, Bộ Tài chính nêu rõ hàng hóa, dịch vụ đang được giảm 2% thuế GTGT sẽ áp dụng thuế suất 10% từ ngày 01/01/2027. Doanh nghiệp, hộ kinh doanh cần rà soát hóa đơn, báo giá và hợp đồng chuyển tiếp qua hai năm.",
+    content:
+      "Từ ngày 01/01/2027, hàng hóa, dịch vụ đang được áp dụng thuế suất thuế giá trị gia tăng (GTGT) 8% trở lại mức 10%. Bộ Tài chính nêu rõ điều này tại Công văn số 20931/BTC-CST ngày 22/12/2026, trả lời kiến nghị gia hạn chính sách giảm thuế của Hiệp hội doanh nghiệp Châu Âu tại Việt Nam (EuroCham). Bài viết được NTVLaw cập nhật ngày 27/12/2026.\n\n![Nhân viên thu ngân trao hàng kèm hóa đơn cho khách](/kien-thuc/thue-gtgt-8-phan-tram-het-hieu-luc-2026-mh.jpg =1200x675)\n\n## Công văn 20931/BTC-CST nêu những gì\n\n- Thời hạn giảm thuế: Nghị quyết số 204/2025/QH15 giảm 2% thuế suất thuế GTGT từ ngày 01/7/2025 đến hết ngày 31/12/2026.\n- Từ ngày 01/01/2027: hàng hóa, dịch vụ được giảm thuế trong thời gian qua thực hiện theo đúng Luật Thuế GTGT số 48/2024/QH15, với thuế suất 10%.\n- Lý do: Luật đã quy định thống nhất mức 10% đối với hầu hết hàng hóa, dịch vụ. Việc giảm thuế đã kéo dài, trong khi biện pháp miễn, giảm thuế thường chỉ áp dụng trong thời gian ngắn.\n- Xăng, dầu, nhiên liệu bay: Bộ Tài chính đang lấy ý kiến dự thảo Nghị quyết riêng, trong đó dự kiến khôi phục thu thuế GTGT. Đây mới là dự thảo, cần theo dõi văn bản chính thức.\n\nCông văn là văn bản trả lời kiến nghị, không phải văn bản quy phạm pháp luật. Mức 8% chấm dứt vì Nghị quyết số 204/2025/QH15 và Nghị định số 174/2025/NĐ-CP hết thời hạn áp dụng, không phải do một chính sách tăng thuế mới.\n\n## Hàng hóa, dịch vụ nào thay đổi\n\n- Trở lại 10%: hàng hóa, dịch vụ thuộc diện chịu thuế suất 10% và đang được giảm còn 8%.\n- Không được giảm từ trước nên không thay đổi vì việc này: viễn thông; hoạt động tài chính, ngân hàng, chứng khoán, bảo hiểm; kinh doanh bất động sản; sản phẩm kim loại; sản phẩm khai khoáng (trừ than); hàng hóa, dịch vụ chịu thuế tiêu thụ đặc biệt (trừ xăng).\n- Không bị ảnh hưởng: hàng hóa, dịch vụ áp dụng thuế suất 0%, 5% hoặc thuộc đối tượng không chịu thuế GTGT.\n- Cơ sở kinh doanh tính thuế theo tỷ lệ % trên doanh thu, gồm cả hộ, cá nhân kinh doanh: không còn được giảm 20% mức tỷ lệ % khi xuất hóa đơn.\n\nVí dụ, món hàng có giá chưa thuế 10 triệu đồng: với thuế suất 8%, người mua trả 10,8 triệu đồng; với thuế suất 10%, người mua trả 11 triệu đồng.\n\n## Xác định thuế suất quanh ngày 31/12/2026\n\n- Giao hàng hoặc hoàn thành dịch vụ trong năm 2026: hóa đơn phải lập tại thời điểm chuyển giao hàng hóa hoặc hoàn thành dịch vụ, không phân biệt đã thu được tiền hay chưa (khoản 1, khoản 2 Điều 9 Nghị định số 254/2026/NĐ-CP). Hàng hóa, dịch vụ thuộc diện được giảm áp dụng mức 8%.\n- Giao hàng từ ngày 01/01/2027: áp dụng thuế suất 10%, kể cả khi hợp đồng đã ký trong năm 2026.\n- Giao hàng nhiều lần hoặc bàn giao từng hạng mục: mỗi lần giao, bàn giao phải lập hóa đơn cho phần tương ứng (khoản 3 Điều 9 Nghị định số 254/2026/NĐ-CP). Vì vậy một hợp đồng có thể phát sinh cả hai mức thuế suất.\n- Thu tiền trước cho dịch vụ kéo dài sang năm 2027: không nên mặc định toàn bộ khoản thu được áp dụng 8%. Trong một trả lời đăng trên Báo Điện tử Chính phủ ngày 28/10/2026, Thuế cơ sở 2 thành phố Hà Nội nêu rằng công ty thu tiền trước cho cả hai năm được giảm thuế đối với doanh thu dịch vụ của năm 2026, đến hết ngày 31/12/2026. Đây là trả lời cho một trường hợp cụ thể, người nộp thuế nên hỏi cơ quan thuế quản lý trực tiếp.\n\n## Việc nên làm trước ngày 31/12/2026\n\n- Lập hóa đơn cho hàng đã giao, dịch vụ đã hoàn thành trong năm 2026, không để sang năm sau.\n- Lập danh sách mặt hàng, dịch vụ đang áp dụng 8% và cập nhật thuế suất trên phần mềm hóa đơn, kế toán, bán hàng cho giao dịch từ ngày 01/01/2027.\n- Rà soát báo giá, hợp đồng còn thực hiện sang năm 2027, ghi rõ giá đã gồm hay chưa gồm thuế GTGT và bên nào chịu phần chênh lệch khi thuế suất thay đổi.\n- Lưu biên bản giao hàng, nghiệm thu để chứng minh thời điểm chuyển giao hoặc hoàn thành.\n\n## Khuyến nghị từ NTVLaw\n\nVới hợp đồng ghi giá đã gồm thuế, thuế suất tăng thêm 2 điểm phần trăm có thể làm giảm phần doanh thu của bên bán nếu các bên không thỏa thuận lại. Doanh nghiệp, hộ kinh doanh nên trao đổi với đối tác và lập phụ lục trước khi giao hàng trong năm 2027. NTVLaw hỗ trợ rà soát điều khoản giá, thuế và hồ sơ chuyển tiếp cuối năm. Quý khách hàng cần tư vấn vui lòng liên hệ hotline 0938 676 864. Bài viết cung cấp thông tin chung, không thay cho tư vấn từng trường hợp cụ thể.",
+    category: "thue",
+    author: "LS. Nguyễn Thế Vũ",
+    published_at: "2026-12-27",
+    image: "/kien-thuc/thue-gtgt-8-phan-tram-het-hieu-luc-2026.jpg",
+  },
+  {
     id: "78",
     slug: "nghi-dinh-444-2026-xu-phat-hang-gia-hang-cam-bao-ve-nguoi-tieu-dung",
     title:
@@ -851,20 +865,6 @@ export const articles: Article[] = [
     author: "LS. Nguyễn Thế Vũ",
     published_at: "2026-12-22",
     image: "/kien-thuc/giam-30-phan-tram-thue-tncn-tndn-2026-2027.jpg",
-  },
-  {
-    id: "20",
-    slug: "thue-gtgt-8-phan-tram-het-hieu-luc-2026",
-    title:
-      "Thuế GTGT 8% kết thúc ngày 31/12/2026: Doanh nghiệp cần chuẩn bị gì cho năm 2027?",
-    excerpt:
-      "Chính sách giảm thuế GTGT xuống 8% theo Nghị quyết 204/2025/QH15 chỉ áp dụng đến hết ngày 31/12/2026; nếu không gia hạn, thuế suất trở lại 10% từ ngày 01/01/2027.",
-    content:
-      "Chính sách giảm thuế giá trị gia tăng (GTGT) từ 10% xuống 8% theo Nghị quyết số 204/2025/QH15 của Quốc hội chỉ được áp dụng đến hết ngày 31/12/2026. Nếu Quốc hội không ban hành chính sách gia hạn, từ ngày 01/01/2027 các hàng hóa, dịch vụ đang được giảm sẽ trở lại mức thuế suất 10%.\n\n![Nhân viên thu ngân trao hàng kèm hóa đơn cho khách](/kien-thuc/thue-gtgt-8-phan-tram-het-hieu-luc-2026-mh.jpg =1200x675)\n\n## Căn cứ pháp lý\nNghị quyết số 204/2025/QH15 giảm 2% thuế suất thuế GTGT đối với các nhóm hàng hóa, dịch vụ đang áp dụng mức 10% theo Luật Thuế giá trị gia tăng số 48/2024/QH15, có hiệu lực từ ngày 01/7/2025 đến hết ngày 31/12/2026. Chính phủ đã ban hành Nghị định số 174/2025/NĐ-CP ngày 30/6/2025 để hướng dẫn thực hiện.\n\n## Những nhóm không được giảm\nMột số nhóm hàng hóa, dịch vụ không thuộc diện được giảm và vẫn giữ mức 10%, trong đó có: viễn thông, hoạt động tài chính, ngân hàng, chứng khoán, bảo hiểm, kinh doanh bất động sản, kim loại và sản phẩm từ kim loại, sản phẩm khai khoáng, và hàng hóa, dịch vụ chịu thuế tiêu thụ đặc biệt (trừ xăng).\n\n## Doanh nghiệp cần chuẩn bị gì\n- Rà soát hợp đồng, báo giá và đơn hàng có thời điểm xuất hóa đơn chuyển tiếp qua mốc 31/12/2026 để áp dụng đúng thuế suất\n- Cập nhật phần mềm kế toán, hóa đơn điện tử về mức 10% cho giao dịch phát sinh từ ngày 01/01/2027 nếu không có chính sách gia hạn\n- Lưu ý nguyên tắc thuế suất áp dụng theo thời điểm xuất hóa đơn; hóa đơn lập trong thời gian được giảm thì áp dụng 8%\n- Theo dõi văn bản mới của Quốc hội, Chính phủ về khả năng gia hạn chính sách cho năm 2027\n\n## Khuyến nghị từ NTVLaw\nViệc xác định đúng thời điểm và đối tượng áp dụng thuế suất GTGT ảnh hưởng trực tiếp đến nghĩa vụ thuế và giá trị hợp đồng. NTVLaw hỗ trợ doanh nghiệp rà soát hợp đồng, điều khoản giá và thuế, cũng như xử lý các tình huống hóa đơn chuyển tiếp cuối năm. Quý khách hàng cần tư vấn vui lòng liên hệ hotline 0938 676 864.",
-    category: "thue",
-    author: "LS. Nguyễn Thế Vũ",
-    published_at: "2026-12-20",
-    image: "/kien-thuc/thue-gtgt-8-phan-tram-het-hieu-luc-2026.jpg",
   },
   {
     id: "21",
