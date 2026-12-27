@@ -2210,6 +2210,30 @@ export const guideVideos: GuideVideo[] = [
     },
   },
   {
+    id: "6",
+    title: "Từ 2027, mua nhà đất khỏi công chứng? Hiểu vậy là sai",
+    youtubeId: "ql0pJkM22Ak",
+    topic: "Nhà đất",
+    note: "Căn cứ: Luật 04/2026/QH16; khoản 3 Điều 27 Luật Đất đai 2024; Điều 164 Luật Nhà ở 2023; khoản 4 Điều 21 Luật Đất đai 47/2026/QH16. Nội dung cung cấp thông tin chung, không thay cho tư vấn từng trường hợp cụ thể. Video có sự hỗ trợ của AI.",
+    en: {
+      title: "No more notarization for home and land purchases from 2027? That is a misunderstanding",
+      topic: "Real estate",
+      note: "Video in Vietnamese. Legal basis: Law 04/2026/QH16; Clause 3, Article 27 of the 2024 Land Law; Article 164 of the 2023 Housing Law; Clause 4, Article 21 of Land Law 47/2026/QH16. General information only, not a substitute for advice on a specific case. Made with the help of AI.",
+    },
+  },
+  {
+    id: "5",
+    title: "Nghỉ việc trước Tết có mất thưởng không?",
+    youtubeId: "qbq4yUEBptY",
+    topic: "Lao động",
+    note: "Căn cứ: Điều 48, Điều 104 Bộ luật Lao động 2019. Nội dung cung cấp thông tin chung, không thay cho tư vấn từng trường hợp cụ thể. Video có sự hỗ trợ của AI.",
+    en: {
+      title: "Do you lose your Tet bonus if you resign before Tet?",
+      topic: "Labor",
+      note: "Video in Vietnamese. Legal basis: Articles 48 and 104 of the 2019 Labor Code. General information only, not a substitute for advice on a specific case. Made with the help of AI.",
+    },
+  },
+  {
     id: "3",
     title: "Thu nhập 6,8 triệu một tháng vẫn có thể dưới lương tối thiểu 2027",
     youtubeId: "d5D_M0akbRM",
