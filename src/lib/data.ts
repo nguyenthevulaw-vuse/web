@@ -2202,7 +2202,6 @@ export const guideVideos: GuideVideo[] = [
     title: "Thu nhập 6,8 triệu một tháng vẫn có thể dưới lương tối thiểu 2027",
     youtubeId: "d5D_M0akbRM",
     topic: "Lao động",
-    publishAt: "2026-12-30T09:00:00+07:00",
     note: "Căn cứ: Điều 90 Bộ luật Lao động 2019; Nghị định 399/2026/NĐ-CP; Nghị định 283/2026/NĐ-CP. Ví dụ giả định, áp dụng cho vùng I từ 01/01/2027, người lao động làm đủ giờ và đủ định mức. Nội dung cung cấp thông tin chung, không thay cho tư vấn từng trường hợp cụ thể. Video có sự hỗ trợ của AI.",
     en: {
       title: "Earning VND 6.8 million a month can still be below the 2027 minimum wage",
