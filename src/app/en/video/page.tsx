@@ -17,7 +17,7 @@ export const metadata: Metadata = {
 
 export default function VideoPageEn() {
   return (
-    <>
+    <div className="no-video-rail">
       <PageHero
         eyebrow="Legal insights on video"
         title={title}
@@ -33,6 +33,6 @@ export default function VideoPageEn() {
       </section>
 
       <CtaBanner lang="en" />
-    </>
+    </div>
   );
 }

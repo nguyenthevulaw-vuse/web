@@ -6,7 +6,7 @@ import { Play, Video, X } from "lucide-react";
 import { useGuideVideos } from "@/components/video/use-guide-videos";
 import { VideoPlayerModal } from "@/components/video/video-player-modal";
 import type { GuideVideo } from "@/lib/types";
-import { langFromPathname, dict } from "@/lib/i18n";
+import { langFromPathname, localizedHref, dict } from "@/lib/i18n";
 import { cn } from "@/lib/utils";
 
 /**
@@ -19,6 +19,7 @@ import { cn } from "@/lib/utils";
  * - Bấm một video sẽ mở trình phát dạng cửa sổ nổi, chỉ tải khi người xem bấm
  *   phát: iframe youtube-nocookie với video YouTube, thẻ <video> với file mp4
  *   lưu trong public/video/.
+ * - Không hiện ở trang Video (/video, /en/video).
  * - Hộp tự ẩn khi cuộn tới Footer để không che chân trang.
  */
 export function VideoGuideRail() {
@@ -54,7 +55,9 @@ export function VideoGuideRail() {
     return () => observer.disconnect();
   }, []);
 
-  if (videos.length === 0) return null;
+  // Trang Video đã liệt kê đủ video nên không hiện thêm khung này.
+  const onVideoPage = pathname === localizedHref("/video", lang);
+  if (videos.length === 0 || onVideoPage) return null;
 
   return (
     <>
