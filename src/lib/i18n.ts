@@ -67,6 +67,7 @@ const navVi = [
   { href: "/dich-vu", label: "Dịch vụ pháp lý" },
   { href: "/doi-ngu", label: "Đội ngũ luật sư" },
   { href: "/kien-thuc-phap-luat", label: "Kiến thức pháp luật" },
+  { href: "/video", label: "Video" },
   { href: "/hoi-dap", label: "Hỏi đáp" },
   { href: "/lien-he", label: "Liên hệ" },
 ];
@@ -77,6 +78,7 @@ const navEn = [
   { href: "/dich-vu", label: "Legal Services" },
   { href: "/doi-ngu", label: "Our Team" },
   { href: "/kien-thuc-phap-luat", label: "Legal Knowledge" },
+  { href: "/video", label: "Videos" },
   { href: "/hoi-dap", label: "FAQ" },
   { href: "/lien-he", label: "Contact" },
 ];
