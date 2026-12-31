@@ -66,7 +66,9 @@ export function VideoLibrary({ lang = "vi" }: { lang?: Lang }) {
           <VideoThumb video={featured} large />
           <div className="flex flex-col justify-center p-5 sm:p-8">
             <div className="flex flex-wrap gap-2">
-              <Badge className="bg-primary text-white">{t.newest}</Badge>
+              <span className="inline-flex items-center rounded-full bg-primary px-3 py-1 text-xs font-semibold text-white">
+                {t.newest}
+              </span>
               {featured.topic ? <Badge>{featured.topic}</Badge> : null}
             </div>
             <VideoTitle
@@ -160,7 +162,7 @@ function VideoThumb({ video, large = false }: { video: GuideVideo; large?: boole
   }
 
   return (
-    <div className="relative aspect-video overflow-hidden bg-ink/5">
+    <div className={cn("relative aspect-video overflow-hidden bg-ink/5", large && "lg:h-full lg:w-full")}>
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
         ref={swapIfMissing}
