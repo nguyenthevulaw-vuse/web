@@ -3059,7 +3059,8 @@ Chuyển đổi từ hộ kinh doanh thành doanh nghiệp là bước đi phù 
   },
 ];
 
-// Video hướng dẫn pháp luật — hiển thị ở bảng video dọc bên phải mọi trang.
+// Video hướng dẫn pháp luật — hiển thị ở bảng video dọc bên phải mọi trang và
+// ở trang /video (bản Anh /en/video).
 // Video mới thêm vào đầu danh sách sẽ hiện lên trước. Mỗi mục dùng một trong hai:
 // - youtubeId: ID video trên YouTube (phần sau "youtu.be/" hoặc "watch?v=");
 // - src + poster: file mp4 và ảnh bìa đặt trong public/video/.
@@ -3142,6 +3143,11 @@ export const guideVideos: GuideVideo[] = [
     title: "Luật Sở hữu trí tuệ",
     youtubeId: "zDyGMqf9E-Y",
     topic: "Sở hữu trí tuệ",
+    en: {
+      title: "Intellectual Property Law",
+      topic: "Intellectual property",
+      note: "Video in Vietnamese.",
+    },
   },
 ];
 

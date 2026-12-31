@@ -43,6 +43,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   // Trang danh sách Kiến thức pháp luật có cả bản tiếng Việt và tiếng Anh.
   staticRoutes.push(...bilingual("/kien-thuc-phap-luat", now, 0.9, "daily"));
+  staticRoutes.push(...bilingual("/video", now, 0.8, "weekly"));
 
   const serviceRoutes: MetadataRoute.Sitemap = areas.flatMap((area) =>
     bilingual(`/dich-vu/${area.slug}`, now, 0.8, "monthly"),

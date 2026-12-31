@@ -71,7 +71,7 @@ export function Header() {
       {/* Thanh menu: chữ đậm, cỡ lớn, rõ ràng */}
       <div className="border-b border-ink/10 bg-white shadow-sm">
         <Container className="flex h-16 items-center justify-between sm:h-[4.5rem]">
-          <nav className="hidden items-center gap-1 lg:flex">
+          <nav className="hidden items-center lg:flex xl:gap-1">
             {t.nav.map((item) => {
               const href = localizedHref(item.href, lang);
               const active = pathname === href;
@@ -82,7 +82,7 @@ export function Header() {
                     <Link
                       href={href}
                       className={cn(
-                        "flex items-center gap-1 rounded-lg px-3.5 py-2.5 text-[15px] font-bold uppercase tracking-wide transition-colors",
+                        "flex items-center gap-1 rounded-lg px-1.5 py-2.5 text-[13px] font-bold uppercase transition-colors xl:px-2.5 xl:text-[15px] xl:tracking-wide 2xl:px-3.5",
                         active
                           ? "text-primary-dark"
                           : "text-ink/80 hover:text-primary-dark",
@@ -117,7 +117,7 @@ export function Header() {
                   key={item.href}
                   href={href}
                   className={cn(
-                    "rounded-lg px-3.5 py-2.5 text-[15px] font-bold uppercase tracking-wide transition-colors",
+                    "rounded-lg px-1.5 py-2.5 text-[13px] font-bold uppercase transition-colors xl:px-2.5 xl:text-[15px] xl:tracking-wide 2xl:px-3.5",
                     active ? "text-primary-dark" : "text-ink/80 hover:text-primary-dark",
                   )}
                 >

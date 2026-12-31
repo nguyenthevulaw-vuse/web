@@ -113,6 +113,14 @@ body {
   }
 }
 
+/* Trang Video không có cột video: trả lại bề rộng cho nội dung, chỉ chừa chỗ
+   cho các nút nổi (gọi điện, Zalo, đặt lịch) khi lề màn hình không đủ rộng. */
+@media (min-width: 1280px) {
+  .no-video-rail .container-page {
+    padding-inline-end: max(2rem, calc(8.5rem - max(0px, (100vw - var(--page-max)) / 2)));
+  }
+}
+
 /* Vị trí cột video: cố định, canh giữa chiều dọc, nằm sát mép phải của
    khung nội dung (container) để luôn thẳng hàng với phần chữ. */
 .video-rail {

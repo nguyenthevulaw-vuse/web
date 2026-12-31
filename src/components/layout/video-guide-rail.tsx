@@ -1,11 +1,12 @@
 "use client";
 
-import { useEffect, useState, useSyncExternalStore, type ReactNode } from "react";
+import { useEffect, useState, type ReactNode } from "react";
 import { usePathname } from "next/navigation";
 import { Play, Video, X } from "lucide-react";
-import { guideVideos } from "@/lib/data";
+import { useGuideVideos } from "@/components/video/use-guide-videos";
+import { VideoPlayerModal } from "@/components/video/video-player-modal";
 import type { GuideVideo } from "@/lib/types";
-import { langFromPathname, dict, type Lang } from "@/lib/i18n";
+import { langFromPathname, localizedHref, dict } from "@/lib/i18n";
 import { cn } from "@/lib/utils";
 
 /**
@@ -18,6 +19,7 @@ import { cn } from "@/lib/utils";
  * - Bấm một video sẽ mở trình phát dạng cửa sổ nổi, chỉ tải khi người xem bấm
  *   phát: iframe youtube-nocookie với video YouTube, thẻ <video> với file mp4
  *   lưu trong public/video/.
+ * - Không hiện ở trang Video (/video, /en/video).
  * - Hộp tự ẩn khi cuộn tới Footer để không che chân trang.
  */
 export function VideoGuideRail() {
@@ -28,10 +30,7 @@ export function VideoGuideRail() {
   const [activeId, setActiveId] = useState<string | null>(null);
   const [hidden, setHidden] = useState(false); // ẩn khi tới Footer
 
-  const published = useSyncExternalStore(subscribeClock, publishedCount, () => 0);
-  const videos = guideVideos
-    .filter((v) => !v.publishAt || (published > 0 && isPublished(v)))
-    .map((v) => localize(v, lang));
+  const videos = useGuideVideos(lang);
   const activeVideo = videos.find((v) => v.id === activeId) ?? null;
 
   useEffect(() => {
@@ -56,7 +55,9 @@ export function VideoGuideRail() {
     return () => observer.disconnect();
   }, []);
 
-  if (videos.length === 0) return null;
+  // Trang Video đã liệt kê đủ video nên không hiện thêm khung này.
+  const onVideoPage = pathname === localizedHref("/video", lang);
+  if (videos.length === 0 || onVideoPage) return null;
 
   return (
     <>
@@ -112,73 +113,14 @@ export function VideoGuideRail() {
 
       {/* ===== Trình phát video (mọi kích thước) ===== */}
       {activeVideo ? (
-        <div
-          onClick={() => setActiveId(null)}
-          className="fixed inset-0 z-[60] flex items-center justify-center bg-ink/70 p-4"
-        >
-          <div
-            onClick={(e) => e.stopPropagation()}
-            className="relative w-full max-w-3xl overflow-hidden rounded-2xl bg-black shadow-2xl"
-          >
-            <button
-              type="button"
-              onClick={() => setActiveId(null)}
-              aria-label={t.close}
-              className="absolute right-2 top-2 z-10 flex h-9 w-9 items-center justify-center rounded-full bg-white/90 text-ink shadow transition-colors hover:bg-white"
-            >
-              <X className="h-5 w-5" />
-            </button>
-            <div className="aspect-video w-full">
-              {activeVideo.src ? (
-                <video
-                  src={activeVideo.src}
-                  poster={activeVideo.poster}
-                  aria-label={activeVideo.title}
-                  controls
-                  autoPlay
-                  playsInline
-                  className="h-full w-full"
-                />
-              ) : (
-                <iframe
-                  src={`https://www.youtube-nocookie.com/embed/${activeVideo.youtubeId}?autoplay=1&rel=0`}
-                  title={activeVideo.title}
-                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                  allowFullScreen
-                  className="h-full w-full"
-                />
-              )}
-            </div>
-            <div className="bg-white px-4 py-3">
-              <p className="text-sm font-semibold text-ink">{activeVideo.title}</p>
-              {activeVideo.note ? (
-                <p className="mt-1 text-xs leading-relaxed text-ink/70">{activeVideo.note}</p>
-              ) : null}
-            </div>
-          </div>
-        </div>
+        <VideoPlayerModal
+          video={activeVideo}
+          closeLabel={t.close}
+          onClose={() => setActiveId(null)}
+        />
       ) : null}
     </>
   );
-}
-
-/** Video hẹn giờ: trang tĩnh không biết giờ hiện tại nên chỉ xét ở trình duyệt. */
-function isPublished(video: GuideVideo): boolean {
-  return !video.publishAt || Date.parse(video.publishAt) <= Date.now();
-}
-
-function publishedCount(): number {
-  return guideVideos.filter((v) => v.publishAt && isPublished(v)).length;
-}
-
-function subscribeClock(onChange: () => void): () => void {
-  const timer = setInterval(onChange, 60_000);
-  return () => clearInterval(timer);
-}
-
-/** Lấy phần chữ theo ngôn ngữ của trang; thiếu bản tiếng Anh thì giữ tiếng Việt. */
-function localize(video: GuideVideo, lang: Lang): GuideVideo {
-  return lang === "en" && video.en ? { ...video, ...video.en } : video;
 }
 
 function PanelHeader({
