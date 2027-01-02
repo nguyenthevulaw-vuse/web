@@ -24,6 +24,7 @@ export function Footer() {
     { href: siteConfig.social.facebook, short: "FB", label: "Facebook" },
     { href: siteConfig.social.linkedin, short: "in", label: "LinkedIn" },
     { href: siteConfig.social.youtube, short: "YT", label: "YouTube" },
+    { href: siteConfig.social.tiktok, short: "TikTok", label: "TikTok" },
     { href: siteConfig.social.zalo, short: "Za", label: "Zalo" },
     { href: siteConfig.social.viber, short: "Vi", label: "Viber" },
     { href: siteConfig.social.whatsapp, short: "WA", label: "WhatsApp" },
@@ -53,10 +54,11 @@ export function Footer() {
                   rel="noopener noreferrer"
                   aria-label={label}
                   className={cn(
-                    "flex h-9 w-9 items-center justify-center overflow-hidden rounded-full shadow-sm transition-colors",
+                    "flex h-9 min-w-9 items-center justify-center overflow-hidden rounded-full shadow-sm transition-colors",
                     label === "Zalo"
                       ? ""
                       : "bg-white text-ink/70 hover:bg-primary hover:text-white",
+                    short.length > 2 && "px-3",
                   )}
                 >
                   {label === "Zalo" ? <ZaloIcon className="h-9 w-9" /> : <SocialIcon label={short} />}

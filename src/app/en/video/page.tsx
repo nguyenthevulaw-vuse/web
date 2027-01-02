@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { PageHero } from "@/components/ui/page-hero";
 import { Container } from "@/components/ui/container";
 import { CtaBanner } from "@/components/home/cta-banner";
+import { TikTokBanner } from "@/components/video/tiktok-banner";
 import { VideoLibrary } from "@/components/video/video-library";
 
 const title = "Legal Guidance Videos";
@@ -29,6 +30,7 @@ export default function VideoPageEn() {
       <section className="pt-16 sm:pt-20">
         <Container>
           <VideoLibrary lang="en" />
+          <TikTokBanner lang="en" />
         </Container>
       </section>
 

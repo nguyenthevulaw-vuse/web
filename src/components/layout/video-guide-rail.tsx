@@ -2,10 +2,11 @@
 
 import { useEffect, useState, type ReactNode } from "react";
 import { usePathname } from "next/navigation";
-import { Play, Video, X } from "lucide-react";
+import { ArrowUpRight, Play, Video, X } from "lucide-react";
 import { useGuideVideos } from "@/components/video/use-guide-videos";
 import { VideoPlayerModal } from "@/components/video/video-player-modal";
 import type { GuideVideo } from "@/lib/types";
+import { siteConfig } from "@/lib/site-config";
 import { langFromPathname, localizedHref, dict } from "@/lib/i18n";
 import { cn } from "@/lib/utils";
 
@@ -71,6 +72,7 @@ export function VideoGuideRail() {
       >
         <PanelHeader title={t.title} />
         <VideoBox videos={videos} onPlay={setActiveId} />
+        <TikTokLink label={dict[lang].tiktok.follow} />
       </aside>
 
       {/* ===== Màn hình nhỏ: nút mở + hộp trượt ===== */}
@@ -109,6 +111,7 @@ export function VideoGuideRail() {
       >
         <PanelHeader title={t.title} closeLabel={t.close} onClose={() => setOpen(false)} />
         <VideoBox videos={videos} onPlay={setActiveId} />
+        <TikTokLink label={dict[lang].tiktok.follow} />
       </aside>
 
       {/* ===== Trình phát video (mọi kích thước) ===== */}
@@ -120,6 +123,22 @@ export function VideoGuideRail() {
         />
       ) : null}
     </>
+  );
+}
+
+/** Lời mời theo dõi kênh TikTok, ghim ở đáy hộp video. Tự ẩn khi chưa khai báo kênh. */
+function TikTokLink({ label }: { label: string }): ReactNode {
+  if (!siteConfig.social.tiktok) return null;
+  return (
+    <a
+      href={siteConfig.social.tiktok}
+      target="_blank"
+      rel="noopener noreferrer"
+      className="flex shrink-0 items-center gap-1.5 border-t border-ink/10 bg-primary/5 px-4 py-3 text-sm font-semibold text-primary-dark transition-colors hover:bg-primary hover:text-white"
+    >
+      {label}
+      <ArrowUpRight className="h-4 w-4" />
+    </a>
   );
 }
 

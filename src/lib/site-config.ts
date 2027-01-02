@@ -66,6 +66,7 @@ export const siteConfig = {
     facebook: "",
     linkedin: "",
     youtube: "",
+    tiktok: "https://www.tiktok.com/@ntvlaw",
     zalo: "https://zalo.me/84938676864",
     viber: "viber://chat?number=%2B84938676864",
     whatsapp: "https://wa.me/84938676864",
