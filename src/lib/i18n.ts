@@ -59,6 +59,7 @@ type Dict = {
   floating: { call: string; zalo: string; book: string; top: string };
   pageHero: { home: string };
   videoRail: { title: string; short: string; open: string; close: string };
+  tiktok: { title: string; description: string; follow: string };
 };
 
 const navVi = [
@@ -119,6 +120,11 @@ export const dict: Record<Lang, Dict> = {
       open: "Mở danh sách video hướng dẫn pháp luật",
       close: "Đóng",
     },
+    tiktok: {
+      title: "Theo dõi kênh TikTok của NTVLaw",
+      description: "Video ngắn về quy định mới và tình huống pháp lý thường gặp.",
+      follow: "Theo dõi trên TikTok",
+    },
   },
   en: {
     nav: navEn,
@@ -154,6 +160,11 @@ export const dict: Record<Lang, Dict> = {
       short: "Legal Videos",
       open: "Open the legal guidance video list",
       close: "Close",
+    },
+    tiktok: {
+      title: "Follow NTVLaw on TikTok",
+      description: "Short videos on new regulations and common legal issues. In Vietnamese.",
+      follow: "Follow on TikTok",
     },
   },
 };
